@@ -14,7 +14,7 @@ contributor:
   - value: "[[Alfred Systermans]]"
     role: "[[composer]]"
 has_version:
-  - permalink: https://strutture-provincia.primo.exlibrisgroup.com/permalink/39SBT_INST/116i12g/alma991012399599706186
+  - permalink: https://strutture-provincia.primo.exlibrisgroup.com/permalink/39SBT_INST/116i12g/alma991016162259706186
     holding_institution: "[[Municipal Library of Trento]]"
     place_of_publication: ["[[Paris]]"]
     publication_date: 1863

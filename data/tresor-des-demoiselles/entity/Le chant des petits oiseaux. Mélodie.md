@@ -3,7 +3,7 @@ class: Manifestation
 label:
 aliases:
 description:
-local_asset_path:
+local_asset_path: ./assets/IT-ALA_a.Mus.83_10
 instance_of:
   - "[[notated music]]"
 has_part:
@@ -18,7 +18,8 @@ contributor:
 has_version:
   - permalink: https://strutture-provincia.primo.exlibrisgroup.com/permalink/39SBT_INST/116i12g/alma991012400539706186
     holding_institution: "[[Biblioteca comunale di Ala]]"
-    place_of_publication: ["[[Paris]]"]
+    place_of_publication:
+      - "[[Paris]]"
     publication_date: 1868
 title: "Le chant des petits oiseaux : mélodie paroles de M.me C. J. de Camaret ; musique de Henri Varlet."
 instrumentation:

@@ -3,7 +3,7 @@ class: Manifestation
 label:
 aliases:
 description:
-local_asset_path:
+local_asset_path: ./assets/IT-ALA_a.Mus.83_18
 instance_of:
   - "[[notated music]]"
 has_part:
@@ -16,7 +16,8 @@ contributor:
 has_version:
   - permalink: https://strutture-provincia.primo.exlibrisgroup.com/permalink/39SBT_INST/116i12g/alma991012402019706186
     holding_institution: "[[Biblioteca comunale di Ala]]"
-    place_of_publication: ["[[Paris]]"]
+    place_of_publication:
+      - "[[Paris]]"
     publication_date: 1869
 title: "Janine : valse par A. Marquerie."
 instrumentation:
@@ -27,6 +28,6 @@ about:
 language:
 based_on:
 form_of_creative_work:
-  - "[[waltz]]]"
+  - "[[waltz]]"
 image:
 ---

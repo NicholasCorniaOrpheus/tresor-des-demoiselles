@@ -3,7 +3,7 @@ class: Manifestation
 label:
 aliases:
 description:
-local_asset_path:
+local_asset_path: ./assets/IT-TN0249_APTN_BibThun_XXI_0605_02
 instance_of:
   - "[[notated music]]"
 has_part:

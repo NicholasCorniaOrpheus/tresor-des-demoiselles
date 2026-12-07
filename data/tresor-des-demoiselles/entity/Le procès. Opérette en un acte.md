@@ -3,7 +3,7 @@ class: Manifestation
 label:
 aliases:
 description:
-local_asset_path:
+local_asset_path: ./assets/IT-ALA_a.Mus.100_01
 instance_of:
   - "[[notated music]]"
 has_part:
@@ -17,7 +17,7 @@ contributor:
   - value: "[[Élisa Adam-Boisgontier]]"
     role: "[[librettist]]"
 has_version:
-  - permalink: https://strutture-provincia.primo.exlibrisgroup.com/permalink/39SBT_INST/116i12g/alma991012401879706186
+  - permalink: https://strutture-provincia.primo.exlibrisgroup.com/permalink/39SBT_INST/116i12g/alma991012446609706186
     holding_institution: "[[Biblioteca comunale di Ala]]"
     place_of_publication:
       - "[[Paris]]"

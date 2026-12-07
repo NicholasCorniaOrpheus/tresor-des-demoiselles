@@ -3,7 +3,7 @@ class: Manifestation
 label:
 aliases:
 description:
-local_asset_path:
+local_asset_path: ./assets/IT-ALA_a.Mus.83_09
 instance_of:
   - "[[notated music]]"
 has_part:
@@ -19,7 +19,7 @@ has_version:
     place_of_publication:
       - "[[Paris]]"
     publication_date: 1868
-    note: "Romance tirée de L'operette La Bohémienne"
+    note: Romance tirée de L'operette La Bohémienne
 title: "Le sommeil de l'enfant : duettino concertant pour piano et violon par A. Henry."
 instrumentation:
   - value: "[[violin]]]"

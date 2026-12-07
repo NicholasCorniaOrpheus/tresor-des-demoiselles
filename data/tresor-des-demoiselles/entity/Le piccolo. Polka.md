@@ -3,7 +3,7 @@ class: Manifestation
 label:
 aliases:
 description: Dediée à M.me Denise
-local_asset_path:
+local_asset_path: ./assets/IT-ALA_a.Mus.83_11
 instance_of:
   - "[[notated music]]"
 has_part:

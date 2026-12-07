@@ -3,7 +3,7 @@ class: Manifestation
 label:
 aliases:
 description:
-local_asset_path:
+local_asset_path: ./assets/IT-ALA_a.Mus.83_13
 instance_of:
   - "[[notated music]]"
 has_part:
@@ -11,6 +11,8 @@ part_of:
   - value: "[[Journal des demoiselles]]"
     publication_date: 1868-11
 contributor:
+  - value: "[[Adelina Patti]]"
+    role: "[[dedicatee]]"
   - value: "[[Jules ten Brink]]"
     role: "[[composer]]"
 has_version:

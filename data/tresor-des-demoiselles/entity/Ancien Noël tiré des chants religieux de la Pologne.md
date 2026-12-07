@@ -3,7 +3,7 @@ class: Manifestation
 label:
 aliases:
 description:
-local_asset_path:
+local_asset_path: ./assets/BCTN_M941_ZZ
 instance_of:
   - "[[notated music]]"
 has_part:

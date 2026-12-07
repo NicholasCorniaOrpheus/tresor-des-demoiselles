@@ -3,13 +3,14 @@ class: Manifestation
 label:
 aliases:
 description:
-local_asset_path:
+local_asset_path: ./assets/IT-ROVERETO_SM2246
 instance_of:
   - "[[notated music]]"
 has_part:
 part_of:
   - value: "[[Journal des demoiselles]]"
     publication_date: 1897
+    volume: 65
 contributor:
   - value: "[[Théodore Botrel]]"
     role: "[[lyricist]]"

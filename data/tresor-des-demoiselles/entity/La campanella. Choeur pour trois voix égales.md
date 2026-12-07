@@ -2,8 +2,8 @@
 class: Manifestation
 label:
 aliases:
-description:
-local_asset_path:
+description: For 3-voice choir and "clochette" (some sort of bell percussion) ad libitum.
+local_asset_path: ./assets/IT-ALA_a.Mus.83_08
 instance_of:
   - "[[notated music]]"
 has_part:
@@ -23,6 +23,8 @@ has_version:
     publication_date: 1868
 title: "La campanella : choeur pour trois voix égales : accompagnement de piano ad lib. paroles de M.me Adam Boisgontier ; musique de A. Rocheblave ."
 instrumentation:
+  - value: "[[percussion instrument]]"
+    quantity: 1
   - value: "[[voice]]"
     quantity: 3
   - value: "[[choir]"

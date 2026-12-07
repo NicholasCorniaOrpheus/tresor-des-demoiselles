@@ -3,7 +3,7 @@ class: Manifestation
 label:
 aliases:
 description:
-local_asset_path:
+local_asset_path: ./assets/IT-ALA_a.Mus.83_24
 instance_of:
   - "[[notated music]]"
 has_part:
@@ -16,9 +16,10 @@ contributor:
 has_version:
   - permalink: https://strutture-provincia.primo.exlibrisgroup.com/permalink/39SBT_INST/116i12g/alma991012402829706186
     holding_institution: "[[Biblioteca comunale di Ala]]"
-    place_of_publication: ["[[Paris]]"]
+    place_of_publication:
+      - "[[Paris]]"
     publication_date: 1870
-title: "Adagio de la sonate op. 13 Beethoven."
+title: Adagio de la sonate op. 13 Beethoven.
 instrumentation:
   - value: "[[piano]]"
     quantity: 1
@@ -26,7 +27,8 @@ depicts:
 about:
 language:
 based_on:
+  - value: "[[Piano Sonata No. 8 Op. 13]]"
 form_of_creative_work:
-  - "[[piano sonata]]]"
+  - "[[piano sonata]]"
 image:
 ---

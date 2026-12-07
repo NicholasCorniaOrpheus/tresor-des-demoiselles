@@ -3,7 +3,7 @@ class: Manifestation
 label:
 aliases:
 description:
-local_asset_path:
+local_asset_path: ./assets/IT-ROVERETO_SM2247
 instance_of:
   - "[[notated music]]"
 has_part:
@@ -21,7 +21,7 @@ has_version:
     place_of_publication:
       - "[[Paris]]"
     publication_date: 1896
-title: "La leçon de Pierre paroles de André Lénéka ; musique de Georges Douay."
+title: La leçon de Pierre paroles de André Lénéka ; musique de Georges Douay.
 instrumentation:
   - value: "[[voice]]"
     quantity: 1
@@ -29,7 +29,7 @@ instrumentation:
     quantity: 1
 depicts:
 about:
-language:
+language: "[[French]]"
 based_on:
 form_of_creative_work:
   - "[[song]]"

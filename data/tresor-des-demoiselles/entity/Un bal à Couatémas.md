@@ -3,7 +3,7 @@ class: Manifestation
 label:
 aliases:
 description: Dediée à M.me Denise
-local_asset_path:
+local_asset_path: ./assets/IT-ALA_a.Mus.83_25
 instance_of:
   - "[[notated music]]"
 has_part:
@@ -21,12 +21,12 @@ has_version:
     place_of_publication:
       - "[[Paris]]"
     publication_date: 1870
-title: "Un bal à Couatémas par Julien Poncabaré."
+title: Un bal à Couatémas par Julien Poncabaré.
 instrumentation:
   - value: "[[piano]]"
     quantity: 1
 depicts:
-about: 
+about:
 language:
 based_on:
 form_of_creative_work:

@@ -8,6 +8,7 @@
     "form_of_creative_work": "multitext",
     "country_of_citizenship": "multitext",
     "about": "multitext",
-    "depicts": "multitext"
+    "depicts": "multitext",
+    "described_by_source": "multitext"
   }
 }

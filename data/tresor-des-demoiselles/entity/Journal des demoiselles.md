@@ -13,6 +13,8 @@ inception:
 image: https://upload.wikimedia.org/wikipedia/commons/7/7b/Mazurka_1845.jpg
 location:
   - value: "[[Paris]]"
+    address: 14, Rue Drouot
+  - value: "[[Paris]]"
     address: Boulevard des Italiens, 1
 country:
   - value: "[[France]]"
