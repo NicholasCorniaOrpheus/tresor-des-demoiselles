@@ -7,41 +7,41 @@
 @prefix wdt: <http://wikidata.org/entity/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-tdd:fZckAh7Xyvr6-6B2JhYoePwy9 a rdf:Statement ;
-    wdt:P1114 "1" ;
-    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/cyw32uWwiuUQ" ;
-    rdf:predicate wdt:P870 ;
-    rdf:subject tdd:fZckAh7Xyvr6 .
-
-tdd:fZckAh7Xyvr6-ARKPY6jU2iKT a rdf:Statement ;
+tdd:fZckAh7Xyvr6-HSLrQrtgdBH3 a rdf:Statement ;
     bf:Role tdd:PGagqrY8C5Aa ;
     rdf:object tdd:iqUisMc9DuzZ ;
     rdf:predicate dcterms:contributor ;
     rdf:subject tdd:fZckAh7Xyvr6 .
 
-tdd:fZckAh7Xyvr6-CBoywS53nAGs a rdf:Statement ;
-    wdt:P1114 "1" ;
-    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
-    rdf:predicate wdt:P870 ;
-    rdf:subject tdd:fZckAh7Xyvr6 .
-
-tdd:fZckAh7Xyvr6-CbBaNWobqGkA a rdf:Statement ;
+tdd:fZckAh7Xyvr6-HckLZR9kv5xf a rdf:Statement ;
     rdf:object tdd:NS7S3TJjbHvU ;
     rdf:predicate dcterms:isPartOf ;
     rdf:subject tdd:fZckAh7Xyvr6 ;
     schema:datePublished "1856-11-01" ;
     schema:volumeNumber 24 .
 
-tdd:fZckAh7Xyvr6-VMCLQuJAoFYD a rdf:Statement ;
+tdd:fZckAh7Xyvr6-J9QUBckpXEB7 a rdf:Statement ;
+    wdt:P1114 "1" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/cyw32uWwiuUQ" ;
+    rdf:predicate wdt:P870 ;
+    rdf:subject tdd:fZckAh7Xyvr6 .
+
+tdd:fZckAh7Xyvr6-LmuWYJE2c2ay a rdf:Statement ;
+    wdt:P1114 "1" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
+    rdf:predicate wdt:P870 ;
+    rdf:subject tdd:fZckAh7Xyvr6 .
+
+tdd:fZckAh7Xyvr6-XYy2VBrbpAGQ a rdf:Statement ;
     bf:Role tdd:9Y8pKvFMJST5 ;
     rdf:object tdd:9ePx7t3aBbVw ;
     rdf:predicate dcterms:contributor ;
     rdf:subject tdd:fZckAh7Xyvr6 .
 
-tdd:fZckAh7Xyvr6-mqXuE5kCcWya a rdf:Statement ;
+tdd:fZckAh7Xyvr6-du2Z52Y5NLXU a rdf:Statement ;
     bf:heldBy tdd:nvkQnSyBbvsT ;
     wdt:P291 tdd:7VQdaj7JW86d ;
-    rdf:object "Nd147776fa086432e8ae44cad693ff41a" ;
+    rdf:object "Ndc7f873d831e4e65a2f1eabb67a686d5" ;
     rdf:predicate wdt:P747 ;
     rdf:subject tdd:fZckAh7Xyvr6 ;
     schema:datePublished "1856-11-01" ;

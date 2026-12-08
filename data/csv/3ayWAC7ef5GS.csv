@@ -1,0 +1,5 @@
+class,description,aliases,label,base_name,filename,id,n_id,property,instance_of_value,subclass_of_value,subclass_of_label,described_by_source_value,identifier_value
+Concept,,"['songbird', 'oiseaux']",bird,bird,bird.md,3ayWAC7ef5GS,32573432909148337389,instance_of,,,,,
+Concept,,"['songbird', 'oiseaux']",bird,bird,bird.md,3ayWAC7ef5GS,32573432909148337389,subclass_of,,https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/dpzDXsEMfXLV,animal,,
+Concept,,"['songbird', 'oiseaux']",bird,bird,bird.md,3ayWAC7ef5GS,32573432909148337389,described_by_source,,,,,
+Concept,,"['songbird', 'oiseaux']",bird,bird,bird.md,3ayWAC7ef5GS,32573432909148337389,identifier,,,,,http://www.wikidata.org/entity/Q5113

@@ -1,6 +1,6 @@
 ---
 class: Manifestation
-image:
+image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-TN0249_APTN_BibThun_XXI_0605_01/IT-TN0249_APTN_BibThun_XXI_0605_001.jpg
 local_asset_path: ./assets/IT-TN0249_APTN_BibThun_XXI_0605_01
 instance_of:
   - "[[notated music]]"

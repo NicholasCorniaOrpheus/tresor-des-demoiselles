@@ -1,0 +1,5 @@
+class,description,aliases,label,base_name,filename,id,n_id,property,instance_of_value,subclass_of_value,described_by_source_value,identifier_value
+Concept,,,manuscript,manuscript,manuscript.md,8MTYJFdYJKWw,130856193825128329664,instance_of,,,,
+Concept,,,manuscript,manuscript,manuscript.md,8MTYJFdYJKWw,130856193825128329664,subclass_of,,,,
+Concept,,,manuscript,manuscript,manuscript.md,8MTYJFdYJKWw,130856193825128329664,described_by_source,,,,
+Concept,,,manuscript,manuscript,manuscript.md,8MTYJFdYJKWw,130856193825128329664,identifier,,,,http://www.wikidata.org/entity/Q87167

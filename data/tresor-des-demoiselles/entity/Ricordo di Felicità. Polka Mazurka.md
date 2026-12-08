@@ -27,10 +27,11 @@ instrumentation:
     quantity: 1
 depicts:
 about:
+  - "[[longing]]"
 language:
 based_on:
 form_of_creative_work:
   - "[[polka]]"
   - "[[mazurka]]"
-image:
+image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.100_07/IMG20261109091526.jpg
 ---

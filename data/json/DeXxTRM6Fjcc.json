@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "class": "Organisation",
+    "label": "Biblioteca italiana delle Donne",
+    "aliases": null,
+    "description": null,
+    "base_name": "Biblioteca italiana delle Donne",
+    "filename": "Biblioteca italiana delle Donne.md",
+    "id": "DeXxTRM6Fjcc",
+    "n_id": 240218357999841616123
+  },
+  "statements": {
+    "instance_of": [
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/TKzN8Z8ZP45J",
+        "label": "public library"
+      }
+    ],
+    "described_by_source": null,
+    "inception": null,
+    "location": [
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/LXzBMMTJ73RC",
+        "label": "Bologna"
+      }
+    ],
+    "dissolved": null,
+    "contributor": null,
+    "official_website": [
+      "https://women.it/centro-di-documentazione-delle-donne/biblioteca-italiana-delle-donne/"
+    ],
+    "identifier": null,
+    "country": [
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/VAvBZjyK4s8B",
+        "label": "Italy"
+      }
+    ],
+    "member": null
+  }
+}

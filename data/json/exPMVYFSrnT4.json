@@ -1,0 +1,77 @@
+{
+  "metadata": {
+    "class": "Organisation",
+    "label": "Corriere delle dame",
+    "aliases": null,
+    "description": null,
+    "base_name": "Corriere delle dame",
+    "filename": "Corriere delle dame.md",
+    "id": "exPMVYFSrnT4",
+    "n_id": 762577747722471271703
+  },
+  "statements": {
+    "instance_of": null,
+    "described_by_source": null,
+    "inception": [
+      {
+        "value": 1804
+      }
+    ],
+    "location": [
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/GuSrgxhzDCRB",
+        "label": "Milano"
+      }
+    ],
+    "dissolved": null,
+    "contributor": [
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/kK2P3yHrGFRm",
+        "role": {
+          "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/nQTxNAy4WtLK",
+          "label": "editor"
+        },
+        "label": "Giuditta Rezzonico Lampugnani"
+      },
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/kK2P3yHrGFRm",
+        "role": {
+          "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/nQTxNAy4WtLK",
+          "label": "editor"
+        },
+        "label": "Giuditta Rezzonico Lampugnani"
+      }
+    ],
+    "official_website": null,
+    "identifier": [
+      "http://www.wikidata.org/entity/Q21425083",
+      "http://id.sbn.it/bid/RMR0257013",
+      "http://id.sbn.it/bid/MUS0058689"
+    ],
+    "country": [
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/VAvBZjyK4s8B",
+        "label": "Italy"
+      }
+    ],
+    "member": [
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/DNbjhdepJFTd",
+        "role": {
+          "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/nQTxNAy4WtLK",
+          "label": "editor"
+        },
+        "start_date": 1804,
+        "label": "Carolina Arienti Lattanzi"
+      },
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/kK2P3yHrGFRm",
+        "role": {
+          "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/nQTxNAy4WtLK",
+          "label": "editor"
+        },
+        "label": "Giuditta Rezzonico Lampugnani"
+      }
+    ]
+  }
+}

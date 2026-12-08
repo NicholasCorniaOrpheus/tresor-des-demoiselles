@@ -1,0 +1,5 @@
+class,description,aliases,label,base_name,filename,id,n_id,property,instance_of_value,subclass_of_value,subclass_of_label,described_by_source_value,identifier_value
+Concept,,,longing,longing,longing.md,j4vD3F5PxDqs,847127466422864932897,instance_of,,,,,
+Concept,,,longing,longing,longing.md,j4vD3F5PxDqs,847127466422864932897,subclass_of,,https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/76VJ8r68FZ9j,emotion,,
+Concept,,,longing,longing,longing.md,j4vD3F5PxDqs,847127466422864932897,described_by_source,,,,,
+Concept,,,longing,longing,longing.md,j4vD3F5PxDqs,847127466422864932897,identifier,,,,,http://www.wikidata.org/entity/Q16513670

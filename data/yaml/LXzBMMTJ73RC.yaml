@@ -1,0 +1,22 @@
+metadata:
+  class: Place
+  label: Bologna
+  aliases:
+  description:
+  base_name: Bologna
+  filename: Bologna.md
+  id: LXzBMMTJ73RC
+  n_id: 382301887228832779270
+statements:
+  identifier:
+    - http://www.wikidata.org/entity/Q1891
+  country:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/VAvBZjyK4s8B
+      label: Italy
+assets:
+  iiif:
+  bibtex: ""
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/place.png
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/graph/LXzBMMTJ73RC.json
+content:
+  markdown_content: ""

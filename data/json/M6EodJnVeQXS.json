@@ -65,7 +65,10 @@
     "language": null,
     "based_on": null,
     "form_of_creative_work": [
-      "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/LTZ2PAutKcZC]"
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/LTZ2PAutKcZC",
+        "label": "waltz"
+      }
     ]
   }
 }

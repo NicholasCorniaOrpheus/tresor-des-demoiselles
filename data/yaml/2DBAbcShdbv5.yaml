@@ -50,10 +50,14 @@ statements:
     - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/Mj6hzfVSHHew
       label: classical dance music
 assets:
-  local_asset_path:
-  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/manifestation.png
-  iiif: []
-  bibtex: ""
+  local_asset_path: ./assets/IT-ALA_a.Mus.83_25
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.83_25/IMG20261028150425.jpg
+  jpg:
+    - IMG20261028150425.jpg
+    - IMG20261028150431.jpg
+    - IMG20261028150451.jpg
+    - IMG20261028150501.jpg
+    - IMG20261028150510.jpg
   graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/graph/2DBAbcShdbv5.json
 content:
   markdown_content: According to [Women, Pianos, and the Parisian Periodical Press, 1850-1875](https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/XfLx7jGjFr7V), the piece has been written by Juline Poncabaré, rather than Julien as the metadata of [Biblioteca comunale di Ala](https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/WYNgoYLdzNNR) suggest.

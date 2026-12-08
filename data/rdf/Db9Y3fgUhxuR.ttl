@@ -1,0 +1,46 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix tdd: <https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/> .
+@prefix wdt: <http://wikidata.org/entity/> .
+
+tdd:Db9Y3fgUhxuR-PXiiyCRRygXp a rdf:Statement ;
+    bf:heldBy tdd:WYNgoYLdzNNR ;
+    wdt:P291 tdd:GuSrgxhzDCRB ;
+    rdf:object "N00cec30625cb4efc8b406d9718af246d" ;
+    rdf:predicate wdt:P747 ;
+    rdf:subject tdd:Db9Y3fgUhxuR ;
+    schema:datePublished "1871-08" ;
+    schema:url <https://strutture-provincia.primo.exlibrisgroup.com/permalink/39SBT_INST/116i12g/alma991012447509706186> .
+
+tdd:Db9Y3fgUhxuR-YLAUvyMhyzpr a rdf:Statement ;
+    wdt:P1114 "1" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
+    rdf:predicate wdt:P870 ;
+    rdf:subject tdd:Db9Y3fgUhxuR .
+
+tdd:Db9Y3fgUhxuR-gvKxJrZ7y5iW a rdf:Statement ;
+    rdf:object tdd:PfFwbkAMA4Wu ;
+    rdf:predicate dcterms:isPartOf ;
+    rdf:subject tdd:Db9Y3fgUhxuR ;
+    schema:datePublished "1871-08" .
+
+tdd:Db9Y3fgUhxuR-nMYknSZTqkEJ a rdf:Statement ;
+    bf:Role tdd:9Y8pKvFMJST5 ;
+    rdf:object tdd:kfwEfhH9xBTX ;
+    rdf:predicate dcterms:contributor ;
+    rdf:subject tdd:Db9Y3fgUhxuR .
+
+tdd:Db9Y3fgUhxuR a rdfs:Resource ;
+    rdfs:label "Ricordo di Felicità. Polka Mazurka" ;
+    dcterms:contributor tdd:kfwEfhH9xBTX ;
+    dcterms:isPartOf tdd:NS7S3TJjbHvU,
+        tdd:PfFwbkAMA4Wu ;
+    dcterms:type "Manifestation" ;
+    wdt:P31 tdd:PoUD3gvUcVyr ;
+    wdt:P7937 tdd:U66A6PCCFAfU,
+        tdd:aRNbPTwmsbtP ;
+    schema:about tdd:j4vD3F5PxDqs .
+

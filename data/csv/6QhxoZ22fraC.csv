@@ -1,0 +1,12 @@
+class,label,aliases,description,base_name,filename,id,n_id,property,instance_of_value,instance_of_label,date_of_birth_value,described_by_source_value,date_of_death_value,place_of_birth_value,place_of_death_value,sex_or_gender_value,sex_or_gender_label,identifier_value,occupation_value,related_to_value,related_to_label,member_of_value
+Agent,Berta Rousselot,,,Berta Rousselot,Berta Rousselot.md,6QhxoZ22fraC,90762146088550906858,instance_of,https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/TudsDJnQvonk,human,,,,,,,,,,,,
+Agent,Berta Rousselot,,,Berta Rousselot,Berta Rousselot.md,6QhxoZ22fraC,90762146088550906858,date_of_birth,,,,,,,,,,,,,,
+Agent,Berta Rousselot,,,Berta Rousselot,Berta Rousselot.md,6QhxoZ22fraC,90762146088550906858,described_by_source,,,,,,,,,,,,,,
+Agent,Berta Rousselot,,,Berta Rousselot,Berta Rousselot.md,6QhxoZ22fraC,90762146088550906858,date_of_death,,,,,,,,,,,,,,
+Agent,Berta Rousselot,,,Berta Rousselot,Berta Rousselot.md,6QhxoZ22fraC,90762146088550906858,place_of_birth,,,,,,,,,,,,,,
+Agent,Berta Rousselot,,,Berta Rousselot,Berta Rousselot.md,6QhxoZ22fraC,90762146088550906858,place_of_death,,,,,,,,,,,,,,
+Agent,Berta Rousselot,,,Berta Rousselot,Berta Rousselot.md,6QhxoZ22fraC,90762146088550906858,sex_or_gender,,,,,,,,https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/6vopxa7szAQ4,female,,,,,
+Agent,Berta Rousselot,,,Berta Rousselot,Berta Rousselot.md,6QhxoZ22fraC,90762146088550906858,identifier,,,,,,,,,,,,,,
+Agent,Berta Rousselot,,,Berta Rousselot,Berta Rousselot.md,6QhxoZ22fraC,90762146088550906858,occupation,,,,,,,,,,,,,,
+Agent,Berta Rousselot,,,Berta Rousselot,Berta Rousselot.md,6QhxoZ22fraC,90762146088550906858,related_to,,,,,,,,,,,,https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/34GDxGGBMztL,James Rousselot,
+Agent,Berta Rousselot,,,Berta Rousselot,Berta Rousselot.md,6QhxoZ22fraC,90762146088550906858,member_of,,,,,,,,,,,,,,

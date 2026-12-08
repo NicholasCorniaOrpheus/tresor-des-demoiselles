@@ -36,7 +36,7 @@
     ],
     "has_version": [
       {
-        "permalink": "https://strutture-provincia.primo.exlibrisgroup.com/permalink/39SBT_INST/116i12g/alma991012402209706186",
+        "permalink": "https://strutture-provincia.primo.exlibrisgroup.com/permalink/39SBT_INST/116i12g/alma991012400279706186",
         "holding_institution": {
           "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/WYNgoYLdzNNR",
           "label": "Biblioteca comunale di Ala"
@@ -65,7 +65,10 @@
     "language": null,
     "based_on": null,
     "form_of_creative_work": [
-      "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/5GQCpP8JBfZH]"
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/5GQCpP8JBfZH",
+        "label": "piano sonata"
+      }
     ]
   }
 }

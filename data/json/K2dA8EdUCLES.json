@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "class": "Concept",
+    "description": null,
+    "aliases": [
+      "music composition"
+    ],
+    "label": "musical work",
+    "base_name": "musical work",
+    "filename": "musical work.md",
+    "id": "K2dA8EdUCLES",
+    "n_id": 351033502945700873571
+  },
+  "statements": {
+    "instance_of": null,
+    "subclass_of": null,
+    "described_by_source": null,
+    "identifier": [
+      "http://www.wikidata.org/entity/Q2188189"
+    ]
+  }
+}

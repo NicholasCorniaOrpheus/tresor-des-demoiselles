@@ -42,12 +42,14 @@ statements:
   language:
   based_on:
   form_of_creative_work:
-    - https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/LTZ2PAutKcZC]
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/LTZ2PAutKcZC
+      label: waltz
 assets:
-  local_asset_path:
-  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/manifestation.png
-  iiif: []
-  bibtex: ""
+  local_asset_path: ./assets/IT-ALA_a.Mus.83_18
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.83_18/IMG20261028145738.jpg
+  jpg:
+    - IMG20261028145738.jpg
+    - IMG20261028145751.jpg
   graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/graph/M6EodJnVeQXS.json
 content:
   markdown_content: ""

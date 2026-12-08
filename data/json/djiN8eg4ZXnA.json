@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "class": "Manifestation",
+    "label": "Vals. Est.a dal J.l Des Demoiselles",
+    "aliases": null,
+    "description": null,
+    "base_name": "Vals. Est.a dal J.l Des Demoiselles",
+    "filename": "Vals. Est.a dal J.l Des Demoiselles.md",
+    "id": "djiN8eg4ZXnA",
+    "n_id": 737356162894536493274
+  },
+  "statements": {
+    "instance_of": [
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/PoUD3gvUcVyr",
+        "label": "notated music"
+      }
+    ],
+    "has_part": null,
+    "part_of": [
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/PfFwbkAMA4Wu",
+        "publication_date": 1863,
+        "label": "Giornale delle famiglie"
+      }
+    ],
+    "contributor": null,
+    "has_version": null,
+    "title": [
+      "Vals. Est.a dal J.l Des Demoiselles"
+    ],
+    "instrumentation": [
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8",
+        "quantity": 1,
+        "label": "piano"
+      }
+    ],
+    "depicts": null,
+    "about": null,
+    "language": null,
+    "based_on": [
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/NS7S3TJjbHvU",
+        "note": "The original French publication issue has not been retrieved yet.",
+        "label": "Journal des demoiselles"
+      }
+    ],
+    "form_of_creative_work": [
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/LTZ2PAutKcZC",
+        "label": "waltz"
+      }
+    ]
+  }
+}

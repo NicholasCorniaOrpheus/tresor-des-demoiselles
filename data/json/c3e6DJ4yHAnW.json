@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "class": "Agent",
+    "label": "Paul Avy",
+    "aliases": [
+      "Paolo Avy"
+    ],
+    "description": null,
+    "base_name": "Paul Avy",
+    "filename": "Paul Avy.md",
+    "id": "c3e6DJ4yHAnW",
+    "n_id": 702211750096336757566
+  },
+  "statements": {
+    "instance_of": [
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/TudsDJnQvonk",
+        "label": "human"
+      }
+    ],
+    "date_of_birth": null,
+    "described_by_source": null,
+    "date_of_death": [
+      {
+        "value": 1919
+      }
+    ],
+    "place_of_birth": null,
+    "place_of_death": null,
+    "sex_or_gender": [
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/hkA3uvTGSDnD",
+        "label": "male"
+      }
+    ],
+    "identifier": null,
+    "occupation": [
+      "http://www.wikidata.org/entity/Q142406734"
+    ],
+    "related_to": null,
+    "member_of": null
+  }
+}

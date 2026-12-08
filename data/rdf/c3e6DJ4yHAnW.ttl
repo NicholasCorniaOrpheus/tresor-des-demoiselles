@@ -1,0 +1,16 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tdd: <https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/> .
+@prefix wdt: <http://wikidata.org/entity/> .
+
+tdd:c3e6DJ4yHAnW a rdfs:Resource ;
+    rdfs:label "Paul Avy" ;
+    dcterms:type "Agent" ;
+    wdt:P31 tdd:TudsDJnQvonk ;
+    skos:altLabel "Paolo Avy" ;
+    schema:deathDate "1919" ;
+    schema:gender tdd:hkA3uvTGSDnD ;
+    schema:hasOccupation "http://www.wikidata.org/entity/Q142406734" .
+

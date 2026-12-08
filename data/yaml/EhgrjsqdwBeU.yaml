@@ -1,0 +1,46 @@
+metadata:
+  class: Agent
+  label: Alaide Gualberta Beccari
+  aliases:
+    - Gualberta Beccari
+    - Flaviana Flaviani
+  description:
+  base_name: Alaide Gualberta Beccari
+  filename: Alaide Gualberta Beccari.md
+  id: EhgrjsqdwBeU
+  n_id: 261996884657160312617
+statements:
+  instance_of:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/TudsDJnQvonk
+      label: human
+  date_of_birth:
+    - value: 1842
+  described_by_source:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/XP2eoc3jqCp2
+      label: Wikidata
+  date_of_death:
+    - value: 1906
+  place_of_birth:
+  place_of_death:
+  sex_or_gender:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/6vopxa7szAQ4
+      label: female
+  identifier:
+    - http://www.wikidata.org/entity/Q4705611
+  occupation:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/nQTxNAy4WtLK
+      label: editor
+  related_to:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/Lj4LrXPFJgHq
+      relationship:
+        value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/nQTxNAy4WtLK
+        label: editor
+      label: Il tesoro delle giovani madri. Giornale illustrato delle spose e delle famiglie
+  member_of:
+assets:
+  image: https://upload.wikimedia.org/wikipedia/commons/6/63/Lapide_gualberta_alaide_beccari_certosa_di_Bologna_dett.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original
+  iiif:
+  bibtex: ""
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/graph/EhgrjsqdwBeU.json
+content:
+  markdown_content: Italian feminist, according to this [online article](http://dbe.editricebibliografica.it/cgi-bin/dbe/Scheda?205) she has been the founder and main editor of [Il tesoro delle giovani madri. Giornale illustrato delle spose e delle famiglie](https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/Lj4LrXPFJgHq) between 1875 and 1876.

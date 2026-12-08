@@ -3,7 +3,7 @@
     "class": "Manifestation",
     "label": "La campanella. Choeur pour trois voix égales",
     "aliases": null,
-    "description": null,
+    "description": "For 3-voice choir and \"clochette\" (some sort of bell percussion) ad libitum.",
     "base_name": "La campanella. Choeur pour trois voix égales",
     "filename": "La campanella. Choeur pour trois voix égales.md",
     "id": "aAwRBxbZtQ2U",
@@ -62,6 +62,11 @@
       "La campanella : choeur pour trois voix égales : accompagnement de piano ad lib. paroles de M.me Adam Boisgontier ; musique de A. Rocheblave ."
     ],
     "instrumentation": [
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/YCoVe8nKpota",
+        "quantity": 1,
+        "label": "percussion instrument"
+      },
       {
         "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/cyw32uWwiuUQ",
         "quantity": 3,

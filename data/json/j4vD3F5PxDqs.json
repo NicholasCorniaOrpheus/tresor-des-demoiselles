@@ -1,0 +1,25 @@
+{
+  "metadata": {
+    "class": "Concept",
+    "description": null,
+    "aliases": null,
+    "label": "longing",
+    "base_name": "longing",
+    "filename": "longing.md",
+    "id": "j4vD3F5PxDqs",
+    "n_id": 847127466422864932897
+  },
+  "statements": {
+    "instance_of": null,
+    "subclass_of": [
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/76VJ8r68FZ9j",
+        "label": "emotion"
+      }
+    ],
+    "described_by_source": null,
+    "identifier": [
+      "http://www.wikidata.org/entity/Q16513670"
+    ]
+  }
+}

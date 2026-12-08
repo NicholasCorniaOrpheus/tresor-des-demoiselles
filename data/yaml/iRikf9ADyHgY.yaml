@@ -43,17 +43,26 @@ statements:
       quantity: 1
       label: piano
   depicts:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/aGuSqY7GXiRM
+      label: spring season
   about:
   language:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/fcrABEiDKbza
+      label: French
   based_on:
   form_of_creative_work:
     - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HSET3ivinxzc
       label: rondeau
 assets:
-  local_asset_path:
-  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/manifestation.png
-  iiif: []
-  bibtex: ""
+  local_asset_path: ./assets/IT-ALA_a.Mus.83_17
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.83_17/IMG20261028145632.jpg
+  jpg:
+    - IMG20261028145632.jpg
+    - IMG20261028145645.jpg
+    - IMG20261028145654.jpg
+    - IMG20261028145705.jpg
+    - IMG20261028145715.jpg
+    - IMG20261028145729.jpg
   graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/graph/iRikf9ADyHgY.json
 content:
   markdown_content: ""

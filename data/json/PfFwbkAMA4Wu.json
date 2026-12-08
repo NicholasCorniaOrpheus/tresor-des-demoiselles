@@ -1,0 +1,58 @@
+{
+  "metadata": {
+    "class": "Organisation",
+    "label": "Giornale delle famiglie",
+    "aliases": [
+      "La ricamatrice"
+    ],
+    "description": null,
+    "base_name": "Giornale delle famiglie",
+    "filename": "Giornale delle famiglie.md",
+    "id": "PfFwbkAMA4Wu",
+    "n_id": 446837671725634380051
+  },
+  "statements": {
+    "instance_of": [
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/Ue6ZuYvAVpqW",
+        "label": "periodical"
+      }
+    ],
+    "described_by_source": null,
+    "inception": [
+      {
+        "value": 1863
+      }
+    ],
+    "location": [
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/GuSrgxhzDCRB",
+        "address": "Cont S. Paolo, 7",
+        "label": "Milano"
+      },
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/GuSrgxhzDCRB",
+        "address": "Via Pietro Verri, 12",
+        "label": "Milano"
+      },
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/GuSrgxhzDCRB",
+        "address": "Via St. Vittore 40, Martiri N. 9 (rosso)",
+        "label": "Milano"
+      }
+    ],
+    "dissolved": null,
+    "contributor": null,
+    "official_website": null,
+    "identifier": [
+      "https://id.sbn.it/bid/PUV0534697"
+    ],
+    "country": [
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/VAvBZjyK4s8B",
+        "label": "Italy"
+      }
+    ],
+    "member": null
+  }
+}

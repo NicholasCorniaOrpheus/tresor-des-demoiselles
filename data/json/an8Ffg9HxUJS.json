@@ -1,0 +1,20 @@
+{
+  "metadata": {
+    "class": "Concept",
+    "description": null,
+    "aliases": null,
+    "label": "fictional character",
+    "base_name": "fictional character",
+    "filename": "fictional character.md",
+    "id": "an8Ffg9HxUJS",
+    "n_id": 676317894151100127336
+  },
+  "statements": {
+    "instance_of": null,
+    "subclass_of": null,
+    "described_by_source": null,
+    "identifier": [
+      "http://www.wikidata.org/entity/Q95074"
+    ]
+  }
+}

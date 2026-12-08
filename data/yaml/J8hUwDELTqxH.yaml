@@ -38,6 +38,8 @@ statements:
       quantity: 1
       label: piano
   depicts:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/o5r76p7RqEjJ
+      label: night
   about:
     - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/BCSvsKmuf8u3
       label: exoticism
@@ -47,10 +49,14 @@ statements:
     - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HKt9yvCZmpw6
       label: quadrille
 assets:
-  local_asset_path:
-  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/manifestation.png
-  iiif: []
-  bibtex: ""
+  local_asset_path: ./assets/IT-ALA_a.Mus.83_22
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.83_22/IMG20261028150243.jpg
+  jpg:
+    - IMG20261028150243.jpg
+    - IMG20261028150254.jpg
+    - IMG20261028150301.jpg
+    - IMG20261028150311.jpg
+    - IMG20261028150317.jpg
   graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/graph/J8hUwDELTqxH.json
 content:
   markdown_content: ""

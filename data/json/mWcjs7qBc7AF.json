@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "class": "Place",
+    "label": "Spain",
+    "aliases": null,
+    "description": null,
+    "base_name": "Spain",
+    "filename": "Spain.md",
+    "id": "mWcjs7qBc7AF",
+    "n_id": 897701242973398302916
+  },
+  "statements": {
+    "identifier": [
+      "http://www.wikidata.org/entity/Q29"
+    ],
+    "country": null
+  }
+}

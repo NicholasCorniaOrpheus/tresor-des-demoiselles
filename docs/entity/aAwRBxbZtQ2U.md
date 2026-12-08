@@ -4,12 +4,14 @@
 [JSON :material-code-json:](https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/json/aAwRBxbZtQ2U.json){ .md-button }
 [RDF :material-vector-link:](https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/rdf/aAwRBxbZtQ2U.ttl){ .md-button }
 [CSV :material-table:](https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/csv/aAwRBxbZtQ2U.csv){ .md-button }
+[:material-github: assets folder](https://github.com/NicholasCorniaOrpheus/tresor-des-demoiselles/tree/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.83_08){ .md-button }
 
 
-<img src="https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/manifestation.png" width="200" height="300" style="float:left; margin-right:20px; border: 1px solid #eee;">
+<img src="https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.83_08/IMG20261027141143.jpg" width="200" height="300" style="float:left; margin-right:20px; border: 1px solid #eee;">
 !!! note "metadata"
     - class: Manifestation
     - label: La campanella. Choeur pour trois voix égales
+    - description: For 3-voice choir and "clochette" (some sort of bell percussion) ad libitum.
     - id: aAwRBxbZtQ2U
     <div style="clear:both;"></div>
 
@@ -94,6 +96,8 @@
     - La campanella : choeur pour trois voix égales : accompagnement de piano ad lib. paroles de M.me Adam Boisgontier ; musique de A. Rocheblave .
 
 ???+ abstract "instrumentation"
+    - [percussion instrument](https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/YCoVe8nKpota)
+        * quantity: 1
     - [voice](https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/cyw32uWwiuUQ)
         * quantity: 3
     - [[choir]
@@ -111,4 +115,24 @@
 
 
 
+
+## Digital Assets
+
+??? abstract "Digitised images"
+    <div id="openseadragon-container" style="height: 800px; border: 1px solid #ddd; border-radius: 8px; overflow: hidden; background: #333;">
+        <div id="osd-viewer" style="width: 100%; height: 100%;"></div>
+    </div>
+
+    <!-- Configure OpenSeadragon -->
+    <script>
+      window.kbGraphConfig = window.kbGraphConfig || {};
+      window.kbGraphConfig.assets = {
+        base_github_url: "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/",
+        local_path: "assets/IT-ALA_a.Mus.83_08/",
+        images: ["IMG20261027141143.jpg", "IMG20261027141151.jpg", "IMG20261027141221.jpg"],
+        iiif: ""
+      };
+    </script>
+
+    
 

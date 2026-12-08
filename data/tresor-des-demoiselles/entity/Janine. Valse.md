@@ -29,5 +29,5 @@ language:
 based_on:
 form_of_creative_work:
   - "[[waltz]]"
-image:
+image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.83_18/IMG20261028145738.jpg
 ---

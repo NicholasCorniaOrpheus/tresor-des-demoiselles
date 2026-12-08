@@ -1,0 +1,25 @@
+metadata:
+  class: Concept
+  description:
+  aliases:
+    - printemps
+  label: spring season
+  base_name: spring season
+  filename: spring season.md
+  id: aGuSqY7GXiRM
+  n_id: 665743954989498734320
+statements:
+  instance_of:
+  subclass_of:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/8vRCdiKDq32K
+      label: season
+  described_by_source:
+  identifier:
+    - http://www.wikidata.org/entity/Q1312
+assets:
+  iiif:
+  bibtex: ""
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/concept.png
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/graph/aGuSqY7GXiRM.json
+content:
+  markdown_content: ""

@@ -33,5 +33,5 @@ language: "[[French]]"
 based_on:
 form_of_creative_work:
   - "[[mélodie]]"
-image:
+image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.83_14/IMG20261027141648.jpg
 ---

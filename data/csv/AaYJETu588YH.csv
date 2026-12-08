@@ -1,0 +1,5 @@
+class,description,aliases,label,base_name,filename,id,n_id,property,instance_of_value,instance_of_label,subclass_of_value,described_by_source_value,identifier_value
+Concept,,['fuga'],fugue,fugue,fugue.md,AaYJETu588YH,176864616823038438066,instance_of,https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/dfucaD9GdueP,type of musical work,,,
+Concept,,['fuga'],fugue,fugue,fugue.md,AaYJETu588YH,176864616823038438066,subclass_of,,,,,
+Concept,,['fuga'],fugue,fugue,fugue.md,AaYJETu588YH,176864616823038438066,described_by_source,,,,,
+Concept,,['fuga'],fugue,fugue,fugue.md,AaYJETu588YH,176864616823038438066,identifier,,,,,http://www.wikidata.org/entity/Q181014

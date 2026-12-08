@@ -1,0 +1,46 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix tdd: <https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/> .
+@prefix wdt: <http://wikidata.org/entity/> .
+
+tdd:exPMVYFSrnT4-JZbSNKJxUHUx a rdf:Statement ;
+    rdf:object tdd:DNbjhdepJFTd ;
+    rdf:predicate <> ;
+    rdf:subject tdd:exPMVYFSrnT4 ;
+    schema:OrganizationRole tdd:nQTxNAy4WtLK ;
+    schema:startDate "1804" .
+
+tdd:exPMVYFSrnT4-LcH4hK3dzTTY a rdf:Statement ;
+    bf:Role tdd:nQTxNAy4WtLK ;
+    rdf:object tdd:kK2P3yHrGFRm ;
+    rdf:predicate dcterms:contributor ;
+    rdf:subject tdd:exPMVYFSrnT4 .
+
+tdd:exPMVYFSrnT4-Lov36KvWd5io a rdf:Statement ;
+    bf:Role tdd:nQTxNAy4WtLK ;
+    rdf:object tdd:kK2P3yHrGFRm ;
+    rdf:predicate dcterms:contributor ;
+    rdf:subject tdd:exPMVYFSrnT4 .
+
+tdd:exPMVYFSrnT4-nqX9ZPnbnfXw a rdf:Statement ;
+    rdf:object tdd:kK2P3yHrGFRm ;
+    rdf:predicate <> ;
+    rdf:subject tdd:exPMVYFSrnT4 ;
+    schema:OrganizationRole tdd:nQTxNAy4WtLK .
+
+tdd:exPMVYFSrnT4 a rdfs:Resource ;
+    rdfs:label "Corriere delle dame" ;
+    <> tdd:DNbjhdepJFTd,
+        tdd:kK2P3yHrGFRm ;
+    dcterms:contributor tdd:kK2P3yHrGFRm ;
+    dcterms:created "1804" ;
+    dcterms:identifier <http://id.sbn.it/bid/MUS0058689>,
+        <http://id.sbn.it/bid/RMR0257013>,
+        <http://www.wikidata.org/entity/Q21425083> ;
+    dcterms:type "Organisation" ;
+    wdt:P131 tdd:GuSrgxhzDCRB ;
+    wdt:P17 tdd:VAvBZjyK4s8B .
+

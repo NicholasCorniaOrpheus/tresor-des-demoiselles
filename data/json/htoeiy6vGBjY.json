@@ -1,0 +1,77 @@
+{
+  "metadata": {
+    "class": "Manifestation",
+    "label": "L'Estasi. Mazurka per Piano Forte",
+    "aliases": null,
+    "description": "Dedicated to his friend Luigi Pellizzi",
+    "base_name": "L'Estasi. Mazurka per Piano Forte",
+    "filename": "L'Estasi. Mazurka per Piano Forte.md",
+    "id": "htoeiy6vGBjY",
+    "n_id": 823191669724324754583
+  },
+  "statements": {
+    "instance_of": [
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/PoUD3gvUcVyr",
+        "label": "notated music"
+      }
+    ],
+    "has_part": null,
+    "part_of": [
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/PfFwbkAMA4Wu",
+        "publication_date": "1871-08",
+        "label": "Giornale delle famiglie"
+      }
+    ],
+    "contributor": [
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/nFzhHvanJmxC",
+        "role": {
+          "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/9Y8pKvFMJST5",
+          "label": "composer"
+        },
+        "label": "Clodoveo Predelli"
+      }
+    ],
+    "has_version": [
+      {
+        "permalink": "https://strutture-provincia.primo.exlibrisgroup.com/permalink/39SBT_INST/116i12g/alma991012447489706186",
+        "holding_institution": {
+          "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/WYNgoYLdzNNR",
+          "label": "Biblioteca comunale di Ala"
+        },
+        "place_of_publication": [
+          {
+            "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/GuSrgxhzDCRB",
+            "label": "Milano"
+          }
+        ],
+        "publisher": {
+          "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/PfFwbkAMA4Wu",
+          "label": "Giornale delle famiglie"
+        }
+      }
+    ],
+    "title": [
+      "L'estasi : mazurka per piano forte di Clodoveo Predelli."
+    ],
+    "instrumentation": [
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8",
+        "quantity": 1,
+        "label": "piano"
+      }
+    ],
+    "depicts": null,
+    "about": null,
+    "language": null,
+    "based_on": null,
+    "form_of_creative_work": [
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/aRNbPTwmsbtP",
+        "label": "mazurka"
+      }
+    ]
+  }
+}

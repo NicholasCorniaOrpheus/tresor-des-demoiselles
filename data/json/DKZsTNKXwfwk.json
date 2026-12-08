@@ -1,0 +1,60 @@
+{
+  "metadata": {
+    "class": "Agent",
+    "label": "Adelina Patti",
+    "aliases": null,
+    "description": null,
+    "base_name": "Adelina Patti",
+    "filename": "Adelina Patti.md",
+    "id": "DKZsTNKXwfwk",
+    "n_id": 233351870376464460480
+  },
+  "statements": {
+    "instance_of": [
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/TudsDJnQvonk",
+        "label": "human"
+      }
+    ],
+    "date_of_birth": [
+      {
+        "value": "1843-02-10"
+      }
+    ],
+    "described_by_source": [
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/XP2eoc3jqCp2",
+        "label": "Wikidata"
+      }
+    ],
+    "date_of_death": [
+      {
+        "value": "1919-09-27"
+      }
+    ],
+    "place_of_birth": [
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/PzvdPnzDa4it",
+        "label": "Madrid"
+      }
+    ],
+    "place_of_death": null,
+    "sex_or_gender": [
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/6vopxa7szAQ4",
+        "label": "female"
+      }
+    ],
+    "identifier": [
+      "http://www.wikidata.org/entity/Q234166"
+    ],
+    "occupation": [
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/VMZCquADC29J",
+        "label": "opera singer"
+      }
+    ],
+    "related_to": null,
+    "member_of": null
+  }
+}

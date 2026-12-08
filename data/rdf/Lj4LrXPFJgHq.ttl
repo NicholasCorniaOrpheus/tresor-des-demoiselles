@@ -1,0 +1,27 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tdd: <https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/> .
+@prefix wdt: <http://wikidata.org/entity/> .
+
+tdd:Lj4LrXPFJgHq-kkiJQxPnAv7V a rdf:Statement ;
+    bf:Role tdd:nQTxNAy4WtLK ;
+    rdf:object tdd:EhgrjsqdwBeU ;
+    rdf:predicate dcterms:contributor ;
+    rdf:subject tdd:Lj4LrXPFJgHq .
+
+tdd:Lj4LrXPFJgHq a rdfs:Resource ;
+    rdfs:label "Il tesoro delle giovani madri. Giornale illustrato delle spose e delle famiglie" ;
+    dc:description "Italian periodical founded by Alaide Gualberta Beccari in 1875." ;
+    dcterms:contributor tdd:EhgrjsqdwBeU ;
+    dcterms:created "1875" ;
+    dcterms:identifier <http://www.wikidata.org/entity/Q88568526> ;
+    dcterms:type "Organisation" ;
+    wdt:P131 tdd:GuSrgxhzDCRB ;
+    wdt:P17 tdd:VAvBZjyK4s8B ;
+    wdt:P31 tdd:Ue6ZuYvAVpqW ;
+    skos:altLabel "Il tesoro delle giovani madri" .
+

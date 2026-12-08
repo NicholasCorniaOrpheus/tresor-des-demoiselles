@@ -1,0 +1,20 @@
+{
+  "metadata": {
+    "class": "Concept",
+    "description": null,
+    "aliases": null,
+    "label": "emotion",
+    "base_name": "emotion",
+    "filename": "emotion.md",
+    "id": "76VJ8r68FZ9j",
+    "n_id": 104800918508437772528
+  },
+  "statements": {
+    "instance_of": null,
+    "subclass_of": null,
+    "described_by_source": null,
+    "identifier": [
+      "http://www.wikidata.org/entity/Q9415"
+    ]
+  }
+}

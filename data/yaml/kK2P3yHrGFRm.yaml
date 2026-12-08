@@ -1,0 +1,44 @@
+metadata:
+  class: Agent
+  label: Giuditta Rezzonico Lampugnani
+  aliases:
+  description:
+  base_name: Giuditta Rezzonico Lampugnani
+  filename: Giuditta Rezzonico Lampugnani.md
+  id: kK2P3yHrGFRm
+  n_id: 872864706005600950444
+statements:
+  instance_of:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/TudsDJnQvonk
+      label: human
+  date_of_birth:
+  described_by_source:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/S2Htsbzzq7aP
+      label: Agents of Change
+  date_of_death:
+    - value: 1862
+  place_of_birth:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/GuSrgxhzDCRB
+      label: Milano
+  place_of_death:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/GuSrgxhzDCRB
+      label: Milano
+  sex_or_gender:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/6vopxa7szAQ4
+      label: female
+  identifier:
+    - http://www.wikidata.org/entity/Q88469565
+  occupation:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/nQTxNAy4WtLK
+      label: editor
+  related_to:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/exPMVYFSrnT4
+      label: Corriere delle dame
+  member_of:
+assets:
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/agent.png
+  iiif:
+  bibtex: ""
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/graph/kK2P3yHrGFRm.json
+content:
+  markdown_content: ""

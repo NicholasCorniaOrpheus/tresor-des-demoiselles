@@ -65,7 +65,12 @@
         "label": "piano"
       }
     ],
-    "depicts": null,
+    "depicts": [
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/2GE39Ya3Ewvy",
+        "label": "child"
+      }
+    ],
     "about": null,
     "language": null,
     "based_on": null,

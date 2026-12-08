@@ -51,8 +51,18 @@
         "label": "piano"
       }
     ],
-    "depicts": null,
-    "about": null,
+    "depicts": [
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/CM3Ho2eenvoV",
+        "label": "Pulcinella"
+      }
+    ],
+    "about": [
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/96N7PZWiHt4k",
+        "label": "commedia dell'arte"
+      }
+    ],
     "language": null,
     "based_on": null,
     "form_of_creative_work": [

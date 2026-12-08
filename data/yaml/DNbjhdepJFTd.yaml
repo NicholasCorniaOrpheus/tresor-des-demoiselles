@@ -1,0 +1,43 @@
+metadata:
+  class: Agent
+  label: Carolina Arienti Lattanzi
+  aliases:
+  description:
+  base_name: Carolina Arienti Lattanzi
+  filename: Carolina Arienti Lattanzi.md
+  id: DNbjhdepJFTd
+  n_id: 234449809756105289150
+statements:
+  instance_of:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/TudsDJnQvonk
+      label: human
+  date_of_birth:
+    - value: 1771
+  described_by_source:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/S2Htsbzzq7aP
+      label: Agents of Change
+  date_of_death:
+    - value: 1818
+  place_of_birth:
+  place_of_death:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/GuSrgxhzDCRB
+      label: Milano
+  sex_or_gender:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/6vopxa7szAQ4
+      label: female
+  identifier:
+    - http://www.wikidata.org/entity/Q58819418
+  occupation:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/nQTxNAy4WtLK
+      label: editor
+  related_to:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/exPMVYFSrnT4
+      label: Corriere delle dame
+  member_of:
+assets:
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/agent.png
+  iiif:
+  bibtex: ""
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/graph/DNbjhdepJFTd.json
+content:
+  markdown_content: ""

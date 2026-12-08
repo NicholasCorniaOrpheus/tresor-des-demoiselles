@@ -1,0 +1,25 @@
+{
+  "metadata": {
+    "class": "Concept",
+    "description": null,
+    "aliases": null,
+    "label": "percussion instrument",
+    "base_name": "percussion instrument",
+    "filename": "percussion instrument.md",
+    "id": "YCoVe8nKpota",
+    "n_id": 622986225089838263804
+  },
+  "statements": {
+    "instance_of": [
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/e2BQmjur6FrK",
+        "label": "type of musical instrument"
+      }
+    ],
+    "subclass_of": null,
+    "described_by_source": null,
+    "identifier": [
+      "http://www.wikidata.org/entity/Q133163"
+    ]
+  }
+}

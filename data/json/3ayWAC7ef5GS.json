@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "class": "Concept",
+    "description": null,
+    "aliases": [
+      "songbird",
+      "oiseaux"
+    ],
+    "label": "bird",
+    "base_name": "bird",
+    "filename": "bird.md",
+    "id": "3ayWAC7ef5GS",
+    "n_id": 32573432909148337389
+  },
+  "statements": {
+    "instance_of": null,
+    "subclass_of": [
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/dpzDXsEMfXLV",
+        "label": "animal"
+      }
+    ],
+    "described_by_source": null,
+    "identifier": [
+      "http://www.wikidata.org/entity/Q5113"
+    ]
+  }
+}

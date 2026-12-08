@@ -1,0 +1,39 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/96N7PZWiHt4k",
+      "label": "commedia dell'arte",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/concept.png"
+    },
+    {
+      "id": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/gNKtgK86YmMY",
+      "label": "Pulcinella. Polka par M.me L. Lacombe",
+      "class": "Manifestation",
+      "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.83_04/IMG20261027140739.jpg"
+    },
+    {
+      "id": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/CM3Ho2eenvoV",
+      "label": "Pulcinella",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/concept.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/gNKtgK86YmMY",
+      "target": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/96N7PZWiHt4k",
+      "property": "about"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/CM3Ho2eenvoV",
+      "target": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/96N7PZWiHt4k",
+      "property": "subclass_of"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/gNKtgK86YmMY",
+      "target": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/CM3Ho2eenvoV",
+      "property": "depicts"
+    }
+  ]
+}

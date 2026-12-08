@@ -1,0 +1,26 @@
+metadata:
+  class: Concept
+  description:
+  aliases:
+    - songbird
+    - oiseaux
+  label: bird
+  base_name: bird
+  filename: bird.md
+  id: 3ayWAC7ef5GS
+  n_id: 32573432909148337389
+statements:
+  instance_of:
+  subclass_of:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/dpzDXsEMfXLV
+      label: animal
+  described_by_source:
+  identifier:
+    - http://www.wikidata.org/entity/Q5113
+assets:
+  iiif:
+  bibtex: ""
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/concept.png
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/graph/3ayWAC7ef5GS.json
+content:
+  markdown_content: ""

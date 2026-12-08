@@ -7,19 +7,19 @@
 @prefix wdt: <http://wikidata.org/entity/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-tdd:G3drbzHXXtxV-cjwdSECVsARk a rdf:Statement ;
+tdd:G3drbzHXXtxV-h6z58PEBKPN9 a rdf:Statement ;
     rdf:object tdd:NS7S3TJjbHvU ;
     rdf:predicate dcterms:isPartOf ;
     rdf:subject tdd:G3drbzHXXtxV ;
     schema:datePublished "1875-01-01" ;
     schema:volumeNumber 43 .
 
-tdd:G3drbzHXXtxV-nf864XSuSEtL a rdf:Statement ;
+tdd:G3drbzHXXtxV-mwQhyHfUyfSE a rdf:Statement ;
     bf:electronicLocator <https://www.digitale-sammlungen.de/en/view/bsb11308545> ;
     bf:heldBy tdd:PSaEANSLWUfh ;
     wdt:P291 tdd:7VQdaj7JW86d ;
     wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb11308545/manifest> ;
-    rdf:object "N679fdb6322014ea089fc846be40b4159" ;
+    rdf:object "Nfd82d470c38544b9a4fa9b406dff73be" ;
     rdf:predicate wdt:P747 ;
     rdf:subject tdd:G3drbzHXXtxV ;
     schema:datePublished "1875-01-01" ;

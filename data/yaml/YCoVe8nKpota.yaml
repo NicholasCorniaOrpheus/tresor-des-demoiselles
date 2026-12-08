@@ -1,0 +1,24 @@
+metadata:
+  class: Concept
+  description:
+  aliases:
+  label: percussion instrument
+  base_name: percussion instrument
+  filename: percussion instrument.md
+  id: YCoVe8nKpota
+  n_id: 622986225089838263804
+statements:
+  instance_of:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/e2BQmjur6FrK
+      label: type of musical instrument
+  subclass_of:
+  described_by_source:
+  identifier:
+    - http://www.wikidata.org/entity/Q133163
+assets:
+  iiif:
+  bibtex: ""
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/concept.png
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/graph/YCoVe8nKpota.json
+content:
+  markdown_content: ""

@@ -26,10 +26,11 @@ instrumentation:
   - value: "[[piano]]"
     quantity: 1
 depicts:
+  - "[[night]]"
 about:
 language:
 based_on:
 form_of_creative_work:
   - "[[waltz]]"
-image:
+image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.83_21/IMG20261028150221.jpg
 ---

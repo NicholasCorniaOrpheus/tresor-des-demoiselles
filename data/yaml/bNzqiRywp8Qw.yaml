@@ -1,0 +1,35 @@
+metadata:
+  class: Work
+  description:
+  aliases:
+    - BWV 847
+  label: Prelude and Fugue in C minor, BWV 847
+  base_name: Prelude and Fugue in C minor, BWV 847
+  filename: Prelude and Fugue in C minor, BWV 847.md
+  id: bNzqiRywp8Qw
+  n_id: 688586361157815120902
+statements:
+  instance_of:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/K2dA8EdUCLES
+      label: musical work
+  subclass_of:
+  described_by_source:
+  identifier:
+    - http://www.wikidata.org/entity/Q4376907
+  form_of_creative_work:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/AaYJETu588YH
+      label: fugue
+  contributor:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/nYyhwDGpgbCi
+      role:
+        value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/9Y8pKvFMJST5
+        label: composer
+      label: Johann Sebastian Bach
+  based_on:
+assets:
+  iiif:
+  bibtex: ""
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/work.png
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/graph/bNzqiRywp8Qw.json
+content:
+  markdown_content: ""

@@ -1,0 +1,24 @@
+metadata:
+  class: Concept
+  description:
+  aliases:
+    - soir
+    - evening
+  label: night
+  base_name: night
+  filename: night.md
+  id: o5r76p7RqEjJ
+  n_id: 930007031901427262119
+statements:
+  instance_of:
+  subclass_of:
+  described_by_source:
+  identifier:
+    - http://www.wikidata.org/entity/Q575
+assets:
+  iiif:
+  bibtex: ""
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/concept.png
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/graph/o5r76p7RqEjJ.json
+content:
+  markdown_content: ""

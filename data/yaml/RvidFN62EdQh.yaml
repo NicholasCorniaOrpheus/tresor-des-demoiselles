@@ -29,7 +29,7 @@ statements:
         label: librettist
       label: Élisa Adam-Boisgontier
   has_version:
-    - permalink: https://strutture-provincia.primo.exlibrisgroup.com/permalink/39SBT_INST/116i12g/alma991012401879706186
+    - permalink: https://strutture-provincia.primo.exlibrisgroup.com/permalink/39SBT_INST/116i12g/alma991012446609706186
       holding_institution:
         value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/WYNgoYLdzNNR
         label: Biblioteca comunale di Ala
@@ -62,10 +62,13 @@ statements:
     - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/GFGuESLqMKpn
       label: chamber opera
 assets:
-  local_asset_path:
-  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/manifestation.png
-  iiif: []
-  bibtex: ""
+  local_asset_path: ./assets/IT-ALA_a.Mus.100_01
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.100_01/IMG20261109090640.jpg
+  jpg:
+    - IMG20261109090640.jpg
+    - IMG20261109090705.jpg
+    - IMG20261109090722.jpg
+    - IMG20261109090744.jpg
   graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/graph/RvidFN62EdQh.json
 content:
   markdown_content: ""

@@ -1,0 +1,45 @@
+metadata:
+  class: Organisation
+  label: Il tesoro delle giovani madri. Giornale illustrato delle spose e delle famiglie
+  aliases:
+    - Il tesoro delle giovani madri
+  description: Italian periodical founded by Alaide Gualberta Beccari in 1875.
+  base_name: Il tesoro delle giovani madri. Giornale illustrato delle spose e delle famiglie
+  filename: Il tesoro delle giovani madri. Giornale illustrato delle spose e delle famiglie.md
+  id: Lj4LrXPFJgHq
+  n_id: 386304368155694238962
+statements:
+  instance_of:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/Ue6ZuYvAVpqW
+      label: periodical
+  described_by_source:
+  inception:
+    - value: 1875
+  location:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/GuSrgxhzDCRB
+      label: Milano
+  dissolved:
+  contributor:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/EhgrjsqdwBeU
+      role:
+        value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/nQTxNAy4WtLK
+        label: editor
+      label: Alaide Gualberta Beccari
+  official_website:
+  identifier:
+    - http://www.wikidata.org/entity/Q88568526
+  country:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/VAvBZjyK4s8B
+      label: Italy
+  member:
+assets:
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/organisation.png
+  iiif:
+  bibtex: ""
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/graph/Lj4LrXPFJgHq.json
+content:
+  markdown_content: |-
+    There are few surviving issues of this short-living periodical:
+
+    - [1876](http://opac.braidense.it/bid/LO10725851) Biblioteca nazionale Braidense
+    - [1875 n. 6](https://cloud.sbn.it/opac/LO1/dettaglio/documento/LO10725851) Biblioteca delle Civiche raccolte storiche

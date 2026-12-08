@@ -1,0 +1,25 @@
+{
+  "metadata": {
+    "class": "Place",
+    "label": "Milano",
+    "aliases": [
+      "Milan"
+    ],
+    "description": null,
+    "base_name": "Milano",
+    "filename": "Milano.md",
+    "id": "GuSrgxhzDCRB",
+    "n_id": 307524158255543353809
+  },
+  "statements": {
+    "identifier": [
+      "http://www.wikidata.org/entity/Q490"
+    ],
+    "country": [
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/VAvBZjyK4s8B",
+        "label": "Italy"
+      }
+    ]
+  }
+}

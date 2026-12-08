@@ -1,0 +1,59 @@
+metadata:
+  class: Manifestation
+  label: L'Estasi. Mazurka per Piano Forte
+  aliases:
+  description: Dedicated to his friend Luigi Pellizzi
+  base_name: L'Estasi. Mazurka per Piano Forte
+  filename: L'Estasi. Mazurka per Piano Forte.md
+  id: htoeiy6vGBjY
+  n_id: 823191669724324754583
+statements:
+  instance_of:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/PoUD3gvUcVyr
+      label: notated music
+  has_part:
+  part_of:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/PfFwbkAMA4Wu
+      publication_date: 1871-08
+      label: Giornale delle famiglie
+  contributor:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/nFzhHvanJmxC
+      role:
+        value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/9Y8pKvFMJST5
+        label: composer
+      label: Clodoveo Predelli
+  has_version:
+    - permalink: https://strutture-provincia.primo.exlibrisgroup.com/permalink/39SBT_INST/116i12g/alma991012447489706186
+      holding_institution:
+        value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/WYNgoYLdzNNR
+        label: Biblioteca comunale di Ala
+      place_of_publication:
+        - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/GuSrgxhzDCRB
+          label: Milano
+      publisher:
+        value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/PfFwbkAMA4Wu
+        label: Giornale delle famiglie
+  title:
+    - "L'estasi : mazurka per piano forte di Clodoveo Predelli."
+  instrumentation:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8
+      quantity: 1
+      label: piano
+  depicts:
+  about:
+  language:
+  based_on:
+  form_of_creative_work:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/aRNbPTwmsbtP
+      label: mazurka
+assets:
+  local_asset_path: ./assets/IT-ALA_a.Mus.100_06
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.100_06/IMG20261109091428.jpg
+  jpg:
+    - IMG20261109091428.jpg
+    - IMG20261109091456.jpg
+    - IMG20261109091509.jpg
+    - IMG20261109091521.jpg
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/graph/htoeiy6vGBjY.json
+content:
+  markdown_content: ""

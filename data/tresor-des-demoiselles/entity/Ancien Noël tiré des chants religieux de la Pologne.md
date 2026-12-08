@@ -32,5 +32,5 @@ about:
 language: "[[French]]"
 based_on:
 form_of_creative_work: "[[religious chant]]"
-image:
+image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/BCTN_M941_ZZ/BCTN_M941_0001R.jpg
 ---

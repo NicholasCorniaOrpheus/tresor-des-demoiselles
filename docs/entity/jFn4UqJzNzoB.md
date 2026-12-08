@@ -83,7 +83,7 @@
 
 ???+ abstract "has version"
     - 
-        * permalink: [alma991012399599706186](https://strutture-provincia.primo.exlibrisgroup.com/permalink/39SBT_INST/116i12g/alma991012399599706186)
+        * permalink: [alma991016162259706186](https://strutture-provincia.primo.exlibrisgroup.com/permalink/39SBT_INST/116i12g/alma991016162259706186)
         * holding institution: [Municipal Library of Trento](https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/koyArz5BTiZv)
         * place of publication: [Paris](https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/7VQdaj7JW86d)
         * publication date: 1863

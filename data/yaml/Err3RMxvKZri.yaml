@@ -1,0 +1,51 @@
+metadata:
+  class: Manifestation
+  label: Divina. Polka Mazurka
+  aliases:
+  description:
+  base_name: Divina. Polka Mazurka
+  filename: Divina. Polka Mazurka.md
+  id: Err3RMxvKZri
+  n_id: 265313425876778317081
+statements:
+  instance_of:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/PoUD3gvUcVyr
+      label: notated music
+  has_part:
+  part_of:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/NS7S3TJjbHvU
+      publication_date: 1869-01
+      label: Journal des demoiselles
+  contributor:
+  has_version:
+    - permalink: https://strutture-provincia.primo.exlibrisgroup.com/permalink/39SBT_INST/116i12g/alma991012403029706186
+      holding_institution:
+        value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/WYNgoYLdzNNR
+        label: Biblioteca comunale di Ala
+      place_of_publication:
+        - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/7VQdaj7JW86d
+          label: Paris
+      publication_date: 1869
+  title:
+    - Divina. Polka Mazurka
+  instrumentation:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8
+      quantity: 1
+      label: piano
+  depicts:
+  about:
+  language:
+  based_on:
+  form_of_creative_work:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/U66A6PCCFAfU
+      label: polka
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/aRNbPTwmsbtP
+      label: mazurka
+assets:
+  local_asset_path: ./assets/IT-ALA_a.Mus.83_16
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.83_16/IMG20261028145621.jpg
+  jpg:
+    - IMG20261028145621.jpg
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/graph/Err3RMxvKZri.json
+content:
+  markdown_content: The composer "Keller" could be referred to the German composer [Karl Keller](http://www.wikidata.org/entity/Q61606417).

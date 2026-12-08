@@ -63,9 +63,17 @@
     "depicts": null,
     "about": null,
     "language": null,
-    "based_on": null,
+    "based_on": [
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/dVY8tjHqxnNd",
+        "label": "Piano Sonata No. 8 Op. 13"
+      }
+    ],
     "form_of_creative_work": [
-      "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/5GQCpP8JBfZH]"
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/5GQCpP8JBfZH",
+        "label": "piano sonata"
+      }
     ]
   }
 }

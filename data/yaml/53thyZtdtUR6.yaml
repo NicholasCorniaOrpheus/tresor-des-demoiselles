@@ -41,6 +41,8 @@ statements:
       quantity: 1
       label: piano
   depicts:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/2GE39Ya3Ewvy
+      label: child
   about:
   language:
   based_on:
@@ -50,10 +52,15 @@ statements:
     - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/XRwJorUjHMLm
       label: chamber music
 assets:
-  local_asset_path:
-  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/manifestation.png
-  iiif: []
-  bibtex: ""
+  local_asset_path: ./assets/IT-ALA_a.Mus.83_09
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.83_09/IMG20261027141230.jpg
+  jpg:
+    - IMG20261027141230.jpg
+    - IMG20261027141249.jpg
+    - IMG20261027141314.jpg
+    - IMG20261027141333.jpg
+    - IMG20261027141341.jpg
+    - IMG20261027141359.jpg
   graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/graph/53thyZtdtUR6.json
 content:
   markdown_content: ""

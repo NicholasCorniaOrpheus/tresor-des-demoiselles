@@ -1,0 +1,23 @@
+metadata:
+  class: Concept
+  description:
+  aliases:
+    - music composition
+  label: musical work
+  base_name: musical work
+  filename: musical work.md
+  id: K2dA8EdUCLES
+  n_id: 351033502945700873571
+statements:
+  instance_of:
+  subclass_of:
+  described_by_source:
+  identifier:
+    - http://www.wikidata.org/entity/Q2188189
+assets:
+  iiif:
+  bibtex: ""
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/concept.png
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/graph/K2dA8EdUCLES.json
+content:
+  markdown_content: ""

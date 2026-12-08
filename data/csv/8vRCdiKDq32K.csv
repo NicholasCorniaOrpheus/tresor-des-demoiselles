@@ -1,0 +1,5 @@
+class,description,aliases,label,base_name,filename,id,n_id,property,instance_of_value,subclass_of_value,described_by_source_value,identifier_value
+Concept,,,season,season,season.md,8vRCdiKDq32K,142788400314183845459,instance_of,,,,
+Concept,,,season,season,season.md,8vRCdiKDq32K,142788400314183845459,subclass_of,,,,
+Concept,,,season,season,season.md,8vRCdiKDq32K,142788400314183845459,described_by_source,,,,
+Concept,,,season,season,season.md,8vRCdiKDq32K,142788400314183845459,identifier,,,,http://www.wikidata.org/entity/Q24384

@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "class": "Organisation",
+    "label": "Le ore casalinghe. Giornale mensile per le signore e per le fanciulle",
+    "aliases": [
+      "Giornale delle fanciulle e toeletta dei fanciulli"
+    ],
+    "description": null,
+    "base_name": "Le ore casalinghe. Giornale mensile per le signore e per le fanciulle",
+    "filename": "Le ore casalinghe. Giornale mensile per le signore e per le fanciulle.md",
+    "id": "hYRgZy27mqek",
+    "n_id": 815811476193507859125
+  },
+  "statements": {
+    "instance_of": [
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/Ue6ZuYvAVpqW",
+        "label": "periodical"
+      }
+    ],
+    "described_by_source": [
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/DeXxTRM6Fjcc",
+        "label": "Biblioteca italiana delle Donne"
+      }
+    ],
+    "inception": [
+      {
+        "value": 1851
+      }
+    ],
+    "location": [
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/GuSrgxhzDCRB",
+        "label": "Milano"
+      }
+    ],
+    "dissolved": null,
+    "contributor": null,
+    "official_website": null,
+    "identifier": [
+      "http://id.sbn.it/bid/TO00202412",
+      "http://id.sbn.it/bid/MIL0558116"
+    ],
+    "country": [
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/VAvBZjyK4s8B",
+        "label": "Italy"
+      }
+    ],
+    "member": null
+  }
+}

@@ -49,10 +49,22 @@
       "image": "https://upload.wikimedia.org/wikipedia/commons/0/04/Ambroise_Thomas_2.jpg"
     },
     {
+      "id": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/DKZsTNKXwfwk",
+      "label": "Adelina Patti",
+      "class": "Agent",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/20/Adelina_Patti_portrait_%2811063797055%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
+    },
+    {
       "id": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/S2Htsbzzq7aP",
       "label": "Agents of Change. Women Editors and Socio-Cultural Transformation in Europe 1710-1920",
       "class": "Organisation",
       "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/organisation.png"
+    },
+    {
+      "id": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/EhgrjsqdwBeU",
+      "label": "Alaide Gualberta Beccari",
+      "class": "Agent",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/63/Lapide_gualberta_alaide_beccari_certosa_di_Bologna_dett.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
     }
   ],
   "links": [
@@ -92,7 +104,17 @@
       "property": "described_by_source"
     },
     {
+      "source": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/DKZsTNKXwfwk",
+      "target": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/XP2eoc3jqCp2",
+      "property": "described_by_source"
+    },
+    {
       "source": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/S2Htsbzzq7aP",
+      "target": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/XP2eoc3jqCp2",
+      "property": "described_by_source"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/EhgrjsqdwBeU",
       "target": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/XP2eoc3jqCp2",
       "property": "described_by_source"
     }

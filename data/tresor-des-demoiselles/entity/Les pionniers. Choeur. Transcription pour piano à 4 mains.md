@@ -21,8 +21,6 @@ has_version:
     publication_date: 1869
 title: "Les pionniers : choeur de A. Rocheblave ; transcription pour piano à 4 mains."
 instrumentation:
-  - value: "[[choir]]"
-    quantity: 1
   - value: "[[piano four hands]]"
     quantity: 1
 depicts:
@@ -30,5 +28,5 @@ about:
 language: "[[French]]"
 based_on:
 form_of_creative_work:
-image:
+image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.83_15/IMG20261027141703.jpg
 ---

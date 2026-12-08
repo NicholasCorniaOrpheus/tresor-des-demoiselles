@@ -19,7 +19,7 @@ has_version:
     place_of_publication:
       - "[[Milano]]"
     publisher: "[[Giornale delle famiglie]]"
-title:
+title: "L'estasi : mazurka per piano forte di Clodoveo Predelli."
 instrumentation:
   - value: "[[piano]]"
     quantity: 1
@@ -29,5 +29,5 @@ language:
 based_on:
 form_of_creative_work:
   - "[[mazurka]]"
-image:
+image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.100_06/IMG20261109091428.jpg
 ---

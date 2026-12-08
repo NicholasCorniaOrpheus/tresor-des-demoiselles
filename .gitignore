@@ -13,4 +13,7 @@ wheels/
 site/
 data/config/credentials.json
 
+# backups high res images
+backup/
+
 

@@ -1,0 +1,58 @@
+{
+  "metadata": {
+    "class": "Manifestation",
+    "label": "Lucia. Scottisch di R. Negri",
+    "aliases": [
+      "Lugia. Scottisch di R. Negri"
+    ],
+    "description": null,
+    "base_name": "Lucia. Scottisch di R. Negri",
+    "filename": "Lucia. Scottisch di R. Negri.md",
+    "id": "XmzTbvBfRm5A",
+    "n_id": 614367064050159597713
+  },
+  "statements": {
+    "instance_of": [
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/PoUD3gvUcVyr",
+        "label": "notated music"
+      },
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/8MTYJFdYJKWw",
+        "label": "manuscript"
+      }
+    ],
+    "has_part": null,
+    "part_of": null,
+    "contributor": null,
+    "has_version": [
+      {
+        "permalink": "https://strutture-provincia.primo.exlibrisgroup.com/permalink/39SBT_INST/116i12g/alma991012447579706186",
+        "holding_institution": {
+          "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/WYNgoYLdzNNR",
+          "label": "Biblioteca comunale di Ala"
+        }
+      }
+    ],
+    "title": [
+      "Lugia : scottisch di R. Negri"
+    ],
+    "instrumentation": [
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8",
+        "quantity": 1,
+        "label": "piano"
+      }
+    ],
+    "depicts": null,
+    "about": null,
+    "language": null,
+    "based_on": null,
+    "form_of_creative_work": [
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/P3xwqK2mHjC7",
+        "label": "schottische"
+      }
+    ]
+  }
+}

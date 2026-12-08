@@ -26,8 +26,8 @@ instrumentation:
 depicts:
 about:
 language:
-based_on: "[[Grande valse brillante Op. 18]]"
+based_on:
 form_of_creative_work:
   - "[[classical dance music]]"
-image:
+image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.83_23/IMG20261028150330.jpg
 ---

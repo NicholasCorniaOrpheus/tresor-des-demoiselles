@@ -34,5 +34,5 @@ based_on:
 form_of_creative_work:
   - "[[rondeau]]"
   - "[[song]]"
-image:
+image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-TN0249_APTN_BibThun_XXI_0605_02/IT-TN0249_APTN_BibThun_XXI_0605_004.jpg
 ---

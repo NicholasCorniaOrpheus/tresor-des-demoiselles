@@ -7,23 +7,23 @@
 @prefix wdt: <http://wikidata.org/entity/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-tdd:AxTMBAqpRqVa-EjFsjgxydatW a rdf:Statement ;
+tdd:AxTMBAqpRqVa-DT4HzswVK5zN a rdf:Statement ;
+    bf:electronicLocator <https://www.digitale-sammlungen.de/en/view/bsb10359990> ;
+    bf:heldBy tdd:PSaEANSLWUfh ;
+    wdt:P291 tdd:7VQdaj7JW86d ;
+    wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10359990/manifest> ;
+    rdf:object "N1c988f84ba434813bdbb6f8d797188aa" ;
+    rdf:predicate wdt:P747 ;
+    rdf:subject tdd:AxTMBAqpRqVa ;
+    schema:datePublished "1839-01-01" ;
+    schema:url <https://mdz-nbn-resolving.de/details:bsb10359990> .
+
+tdd:AxTMBAqpRqVa-DegcZMDg4Lxo a rdf:Statement ;
     rdf:object tdd:NS7S3TJjbHvU ;
     rdf:predicate dcterms:isPartOf ;
     rdf:subject tdd:AxTMBAqpRqVa ;
     schema:datePublished "1839-01-01" ;
     schema:volumeNumber 7 .
-
-tdd:AxTMBAqpRqVa-LzBfQ438JRRb a rdf:Statement ;
-    bf:electronicLocator <https://www.digitale-sammlungen.de/en/view/bsb10359990> ;
-    bf:heldBy tdd:PSaEANSLWUfh ;
-    wdt:P291 tdd:7VQdaj7JW86d ;
-    wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10359990/manifest> ;
-    rdf:object "N0eec2403c83647e3b367eb694907dd1d" ;
-    rdf:predicate wdt:P747 ;
-    rdf:subject tdd:AxTMBAqpRqVa ;
-    schema:datePublished "1839-01-01" ;
-    schema:url <https://mdz-nbn-resolving.de/details:bsb10359990> .
 
 tdd:AxTMBAqpRqVa a rdfs:Resource ;
     rdfs:label "Journal des demoiselles (1839)" ;

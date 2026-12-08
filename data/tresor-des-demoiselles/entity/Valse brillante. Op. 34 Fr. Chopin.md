@@ -29,5 +29,5 @@ language:
 based_on: "[[Trois grandes valses brillantes, Op. 34]]"
 form_of_creative_work:
   - "[[waltz]]"
-image:
+image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.83_07/IMG20261027141034.jpg
 ---

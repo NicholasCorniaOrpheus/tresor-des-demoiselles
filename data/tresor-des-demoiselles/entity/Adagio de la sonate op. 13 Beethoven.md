@@ -30,5 +30,5 @@ based_on:
   - value: "[[Piano Sonata No. 8 Op. 13]]"
 form_of_creative_work:
   - "[[piano sonata]]"
-image:
+image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.83_24/IMG20261028150352.jpg
 ---

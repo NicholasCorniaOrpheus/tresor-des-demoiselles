@@ -1,4 +1,5 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
@@ -6,53 +7,60 @@
 @prefix tdd: <https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-tdd:aAwRBxbZtQ2U-2XwRWcapPZ4p a rdf:Statement ;
-    wdt:P1114 "1" ;
-    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
-    rdf:predicate wdt:P870 ;
-    rdf:subject tdd:aAwRBxbZtQ2U .
-
-tdd:aAwRBxbZtQ2U-3J3Ruxa968Ce a rdf:Statement ;
-    wdt:P1114 "3" ;
-    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/cyw32uWwiuUQ" ;
-    rdf:predicate wdt:P870 ;
-    rdf:subject tdd:aAwRBxbZtQ2U .
-
-tdd:aAwRBxbZtQ2U-7azX3AcsiWjt a rdf:Statement ;
-    wdt:P1114 "1" ;
-    rdf:object "[[choir]" ;
-    rdf:predicate wdt:P870 ;
-    rdf:subject tdd:aAwRBxbZtQ2U .
-
-tdd:aAwRBxbZtQ2U-QCFVNeNSRsyD a rdf:Statement ;
-    bf:Role tdd:PGagqrY8C5Aa ;
-    rdf:object tdd:bbp23eR4DnZs ;
-    rdf:predicate dcterms:contributor ;
-    rdf:subject tdd:aAwRBxbZtQ2U .
-
-tdd:aAwRBxbZtQ2U-SmCexYvuUzHt a rdf:Statement ;
-    bf:heldBy tdd:WYNgoYLdzNNR ;
-    wdt:P291 tdd:7VQdaj7JW86d ;
-    rdf:object "Na7546ca275794c0bba69c1ed1ef1cd75" ;
-    rdf:predicate wdt:P747 ;
-    rdf:subject tdd:aAwRBxbZtQ2U ;
-    schema:datePublished "1868" ;
-    schema:url <https://strutture-provincia.primo.exlibrisgroup.com/permalink/39SBT_INST/116i12g/alma991012399869706186> .
-
-tdd:aAwRBxbZtQ2U-UP55bwxY7bGu a rdf:Statement ;
-    rdf:object tdd:NS7S3TJjbHvU ;
-    rdf:predicate dcterms:isPartOf ;
-    rdf:subject tdd:aAwRBxbZtQ2U ;
-    schema:datePublished "1868-07" .
-
-tdd:aAwRBxbZtQ2U-eNGrRs86s7xx a rdf:Statement ;
+tdd:aAwRBxbZtQ2U-BEaWBDNC3eEp a rdf:Statement ;
     bf:Role tdd:9Y8pKvFMJST5 ;
     rdf:object tdd:dotvkxrkZXYu ;
     rdf:predicate dcterms:contributor ;
     rdf:subject tdd:aAwRBxbZtQ2U .
 
+tdd:aAwRBxbZtQ2U-J2VEd5w8N8nx a rdf:Statement ;
+    wdt:P1114 "1" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
+    rdf:predicate wdt:P870 ;
+    rdf:subject tdd:aAwRBxbZtQ2U .
+
+tdd:aAwRBxbZtQ2U-JU2ybhkgZwAt a rdf:Statement ;
+    bf:Role tdd:PGagqrY8C5Aa ;
+    rdf:object tdd:bbp23eR4DnZs ;
+    rdf:predicate dcterms:contributor ;
+    rdf:subject tdd:aAwRBxbZtQ2U .
+
+tdd:aAwRBxbZtQ2U-LWzCAwRvZWRU a rdf:Statement ;
+    rdf:object tdd:NS7S3TJjbHvU ;
+    rdf:predicate dcterms:isPartOf ;
+    rdf:subject tdd:aAwRBxbZtQ2U ;
+    schema:datePublished "1868-07" .
+
+tdd:aAwRBxbZtQ2U-UddDee7WYovZ a rdf:Statement ;
+    bf:heldBy tdd:WYNgoYLdzNNR ;
+    wdt:P291 tdd:7VQdaj7JW86d ;
+    rdf:object "Nfa65692a96e045aaa898d2c99652fdd4" ;
+    rdf:predicate wdt:P747 ;
+    rdf:subject tdd:aAwRBxbZtQ2U ;
+    schema:datePublished "1868" ;
+    schema:url <https://strutture-provincia.primo.exlibrisgroup.com/permalink/39SBT_INST/116i12g/alma991012399869706186> .
+
+tdd:aAwRBxbZtQ2U-aNXf5AqTMHuS a rdf:Statement ;
+    wdt:P1114 "1" ;
+    rdf:object "[[choir]" ;
+    rdf:predicate wdt:P870 ;
+    rdf:subject tdd:aAwRBxbZtQ2U .
+
+tdd:aAwRBxbZtQ2U-ajka2Sufjpz3 a rdf:Statement ;
+    wdt:P1114 "1" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/YCoVe8nKpota" ;
+    rdf:predicate wdt:P870 ;
+    rdf:subject tdd:aAwRBxbZtQ2U .
+
+tdd:aAwRBxbZtQ2U-oN5vZQqnXgNA a rdf:Statement ;
+    wdt:P1114 "3" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/cyw32uWwiuUQ" ;
+    rdf:predicate wdt:P870 ;
+    rdf:subject tdd:aAwRBxbZtQ2U .
+
 tdd:aAwRBxbZtQ2U a rdfs:Resource ;
     rdfs:label "La campanella. Choeur pour trois voix égales" ;
+    dc:description "For 3-voice choir and \"clochette\" (some sort of bell percussion) ad libitum." ;
     dcterms:contributor tdd:bbp23eR4DnZs,
         tdd:dotvkxrkZXYu ;
     dcterms:isPartOf tdd:NS7S3TJjbHvU ;

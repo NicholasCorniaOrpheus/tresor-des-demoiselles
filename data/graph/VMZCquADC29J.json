@@ -19,6 +19,12 @@
       "image": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Ernesto_Nicolini_by_August_Weger.jpg?utm_source=www.wikidata.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
+      "id": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/DKZsTNKXwfwk",
+      "label": "Adelina Patti",
+      "class": "Agent",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/20/Adelina_Patti_portrait_%2811063797055%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
+    },
+    {
       "id": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/mQD8LFQ4A2HJ",
       "label": "occupation",
       "class": "Concept",
@@ -44,6 +50,11 @@
     },
     {
       "source": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/iSimXAKtZnp4",
+      "target": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/VMZCquADC29J",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/DKZsTNKXwfwk",
       "target": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/VMZCquADC29J",
       "property": "occupation"
     },

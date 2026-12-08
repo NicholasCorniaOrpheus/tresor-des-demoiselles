@@ -1,0 +1,26 @@
+metadata:
+  class: Concept
+  description:
+  aliases:
+  label: Pulcinella
+  base_name: Pulcinella
+  filename: Pulcinella.md
+  id: CM3Ho2eenvoV
+  n_id: 213245743119857453538
+statements:
+  instance_of:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/an8Ffg9HxUJS
+      label: fictional character
+  subclass_of:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/96N7PZWiHt4k
+      label: commedia dell'arte
+  described_by_source:
+  identifier:
+    - http://www.wikidata.org/entity/Q1147934
+assets:
+  iiif:
+  bibtex: ""
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/concept.png
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/graph/CM3Ho2eenvoV.json
+content:
+  markdown_content: ""

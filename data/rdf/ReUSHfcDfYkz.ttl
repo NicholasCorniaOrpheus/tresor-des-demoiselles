@@ -7,48 +7,48 @@
 @prefix wdt: <http://wikidata.org/entity/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-tdd:ReUSHfcDfYkz-DsWPswEKpcvg a rdf:Statement ;
-    bf:heldBy tdd:7LoWAKaDbbUb ;
-    wdt:P291 tdd:7VQdaj7JW86d ;
-    rdf:object "N8b38435862d14065af3ffe04ea6d932f" ;
-    rdf:predicate wdt:P747 ;
-    rdf:subject tdd:ReUSHfcDfYkz ;
-    schema:datePublished "1857-01-01" ;
-    schema:url <http://id.sbn.it/bid/MUS0256990> .
-
-tdd:ReUSHfcDfYkz-MvTrYwaXAJSz a rdf:Statement ;
-    wdt:P1114 "1" ;
-    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
-    rdf:predicate wdt:P870 ;
-    rdf:subject tdd:ReUSHfcDfYkz .
-
-tdd:ReUSHfcDfYkz-SQTcSqPo7PaD a rdf:Statement ;
-    bf:heldBy tdd:nvkQnSyBbvsT ;
-    wdt:P291 tdd:7VQdaj7JW86d ;
-    rdf:object "Nc70f15b554ea4e329433d9d9203911b6" ;
-    rdf:predicate wdt:P747 ;
-    rdf:subject tdd:ReUSHfcDfYkz ;
-    schema:datePublished "1857-01-01" ;
-    schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22186> .
-
-tdd:ReUSHfcDfYkz-WnMV8CNHQjB9 a rdf:Statement ;
-    bf:Role tdd:9Y8pKvFMJST5 ;
-    rdf:object tdd:mFC9uMqxqNkK ;
-    rdf:predicate dcterms:contributor ;
-    rdf:subject tdd:ReUSHfcDfYkz .
-
-tdd:ReUSHfcDfYkz-i8g7bHPEZtQ8 a rdf:Statement ;
-    bf:Role tdd:FM6DzoKyNv6j ;
-    rdf:object tdd:inAaJFhDYvcx ;
-    rdf:predicate dcterms:contributor ;
-    rdf:subject tdd:ReUSHfcDfYkz .
-
-tdd:ReUSHfcDfYkz-kKvs4QWbXAns a rdf:Statement ;
+tdd:ReUSHfcDfYkz-5MAKejSDeUQ6 a rdf:Statement ;
     rdf:object tdd:NS7S3TJjbHvU ;
     rdf:predicate dcterms:isPartOf ;
     rdf:subject tdd:ReUSHfcDfYkz ;
     schema:datePublished "1857-01-01" ;
     schema:volumeNumber 25 .
+
+tdd:ReUSHfcDfYkz-QjT2FiboCCAF a rdf:Statement ;
+    bf:Role tdd:FM6DzoKyNv6j ;
+    rdf:object tdd:inAaJFhDYvcx ;
+    rdf:predicate dcterms:contributor ;
+    rdf:subject tdd:ReUSHfcDfYkz .
+
+tdd:ReUSHfcDfYkz-YioBgGAzFyVf a rdf:Statement ;
+    bf:heldBy tdd:7LoWAKaDbbUb ;
+    wdt:P291 tdd:7VQdaj7JW86d ;
+    rdf:object "Naf3222d330e444c3967b123ad236c8b3" ;
+    rdf:predicate wdt:P747 ;
+    rdf:subject tdd:ReUSHfcDfYkz ;
+    schema:datePublished "1857-01-01" ;
+    schema:url <http://id.sbn.it/bid/MUS0256990> .
+
+tdd:ReUSHfcDfYkz-bxA6Wvqw5N3u a rdf:Statement ;
+    bf:heldBy tdd:nvkQnSyBbvsT ;
+    wdt:P291 tdd:7VQdaj7JW86d ;
+    rdf:object "Nd2a420cc7bf74347aa3c68b2d57b8464" ;
+    rdf:predicate wdt:P747 ;
+    rdf:subject tdd:ReUSHfcDfYkz ;
+    schema:datePublished "1857-01-01" ;
+    schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22186> .
+
+tdd:ReUSHfcDfYkz-c6y9iYgfnrN7 a rdf:Statement ;
+    wdt:P1114 "1" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
+    rdf:predicate wdt:P870 ;
+    rdf:subject tdd:ReUSHfcDfYkz .
+
+tdd:ReUSHfcDfYkz-f3q4CbXKBheD a rdf:Statement ;
+    bf:Role tdd:9Y8pKvFMJST5 ;
+    rdf:object tdd:mFC9uMqxqNkK ;
+    rdf:predicate dcterms:contributor ;
+    rdf:subject tdd:ReUSHfcDfYkz .
 
 tdd:ReUSHfcDfYkz a rdfs:Resource ;
     rdfs:label "Herminie. Mazurka" ;

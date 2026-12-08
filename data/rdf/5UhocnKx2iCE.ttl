@@ -1,0 +1,44 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix tdd: <https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/> .
+@prefix wdt: <http://wikidata.org/entity/> .
+
+tdd:5UhocnKx2iCE-BhpEhsbf9gz5 a rdf:Statement ;
+    bf:Role tdd:FM6DzoKyNv6j ;
+    rdf:object tdd:6QhxoZ22fraC ;
+    rdf:predicate dcterms:contributor ;
+    rdf:subject tdd:5UhocnKx2iCE .
+
+tdd:5UhocnKx2iCE-JQQ2goVDu4U4 a rdf:Statement ;
+    bf:Role tdd:9Y8pKvFMJST5 ;
+    rdf:object tdd:34GDxGGBMztL ;
+    rdf:predicate dcterms:contributor ;
+    rdf:subject tdd:5UhocnKx2iCE .
+
+tdd:5UhocnKx2iCE-gYbCRgZe9E3A a rdf:Statement ;
+    wdt:P1114 "1" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
+    rdf:predicate wdt:P870 ;
+    rdf:subject tdd:5UhocnKx2iCE .
+
+tdd:5UhocnKx2iCE-oQ3sqV8eEPtg a rdf:Statement ;
+    bf:heldBy tdd:WYNgoYLdzNNR ;
+    wdt:P291 tdd:GuSrgxhzDCRB ;
+    rdf:object "N99c01f7da0224ff4ac4755a160de0889" ;
+    rdf:predicate wdt:P747 ;
+    rdf:subject tdd:5UhocnKx2iCE ;
+    schema:url <https://strutture-provincia.primo.exlibrisgroup.com/permalink/39SBT_INST/116i12g/alma991012447159706186> .
+
+tdd:5UhocnKx2iCE a rdfs:Resource ;
+    rdfs:label "Ebe-Polka" ;
+    dcterms:contributor tdd:34GDxGGBMztL,
+        tdd:6QhxoZ22fraC ;
+    dcterms:isPartOf tdd:PfFwbkAMA4Wu ;
+    dcterms:title "Ebe-Polka di J. Rousselot." ;
+    dcterms:type "Manifestation" ;
+    wdt:P31 tdd:PoUD3gvUcVyr ;
+    wdt:P7937 tdd:U66A6PCCFAfU .
+

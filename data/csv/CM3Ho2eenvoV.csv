@@ -1,0 +1,5 @@
+class,description,aliases,label,base_name,filename,id,n_id,property,instance_of_value,instance_of_label,subclass_of_value,subclass_of_label,described_by_source_value,identifier_value
+Concept,,,Pulcinella,Pulcinella,Pulcinella.md,CM3Ho2eenvoV,213245743119857453538,instance_of,https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/an8Ffg9HxUJS,fictional character,,,,
+Concept,,,Pulcinella,Pulcinella,Pulcinella.md,CM3Ho2eenvoV,213245743119857453538,subclass_of,,,https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/96N7PZWiHt4k,commedia dell'arte,,
+Concept,,,Pulcinella,Pulcinella,Pulcinella.md,CM3Ho2eenvoV,213245743119857453538,described_by_source,,,,,,
+Concept,,,Pulcinella,Pulcinella,Pulcinella.md,CM3Ho2eenvoV,213245743119857453538,identifier,,,,,,http://www.wikidata.org/entity/Q1147934

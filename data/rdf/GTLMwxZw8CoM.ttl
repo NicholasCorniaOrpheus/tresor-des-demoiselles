@@ -1,0 +1,21 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix tdd: <https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/> .
+@prefix wdt: <http://wikidata.org/entity/> .
+
+tdd:GTLMwxZw8CoM-j57nsfZuMnYN a rdf:Statement ;
+    bf:Role tdd:9Y8pKvFMJST5 ;
+    rdf:object tdd:V8FvqpV6QvB7 ;
+    rdf:predicate dcterms:contributor ;
+    rdf:subject tdd:GTLMwxZw8CoM .
+
+tdd:GTLMwxZw8CoM a rdfs:Resource ;
+    rdfs:label "Piano Sonata No.4 in E-flat major" ;
+    dcterms:contributor tdd:V8FvqpV6QvB7 ;
+    dcterms:identifier <http://www.wikidata.org/entity/Q3964687> ;
+    dcterms:type "Work" ;
+    wdt:P31 tdd:K2dA8EdUCLES ;
+    wdt:P7937 tdd:5GQCpP8JBfZH .
+

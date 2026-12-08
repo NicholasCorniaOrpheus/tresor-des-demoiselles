@@ -1,0 +1,5 @@
+class,description,aliases,label,base_name,filename,id,n_id,property,instance_of_value,instance_of_label,subclass_of_value,described_by_source_value,identifier_value
+Concept,,,percussion instrument,percussion instrument,percussion instrument.md,YCoVe8nKpota,622986225089838263804,instance_of,https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/e2BQmjur6FrK,type of musical instrument,,,
+Concept,,,percussion instrument,percussion instrument,percussion instrument.md,YCoVe8nKpota,622986225089838263804,subclass_of,,,,,
+Concept,,,percussion instrument,percussion instrument,percussion instrument.md,YCoVe8nKpota,622986225089838263804,described_by_source,,,,,
+Concept,,,percussion instrument,percussion instrument,percussion instrument.md,YCoVe8nKpota,622986225089838263804,identifier,,,,,http://www.wikidata.org/entity/Q133163

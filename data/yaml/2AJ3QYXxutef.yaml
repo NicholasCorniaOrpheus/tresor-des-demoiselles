@@ -1,0 +1,62 @@
+metadata:
+  class: Manifestation
+  label: Rimembranze del Cairo. Quadriglie di Luigi Biasi
+  aliases:
+  description:
+  base_name: Rimembranze del Cairo. Quadriglie di Luigi Biasi
+  filename: Rimembranze del Cairo. Quadriglie di Luigi Biasi.md
+  id: 2AJ3QYXxutef
+  n_id: 2998045526765357710
+statements:
+  instance_of:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/PoUD3gvUcVyr
+      label: notated music
+  has_part:
+  part_of:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/PfFwbkAMA4Wu
+      label: Giornale delle famiglie
+  contributor:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/kfwEfhH9xBTX
+      role:
+        value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/9Y8pKvFMJST5
+        label: composer
+      label: Luigi De Biasi
+  has_version:
+    - permalink: https://strutture-provincia.primo.exlibrisgroup.com/permalink/39SBT_INST/116i12g/alma991012446879706186
+      holding_institution:
+        value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/WYNgoYLdzNNR
+        label: Biblioteca comunale di Ala
+      place_of_publication:
+        - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/GuSrgxhzDCRB
+          label: Milano
+      publisher:
+        value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/PfFwbkAMA4Wu
+        label: Giornale delle famiglie
+  title:
+  instrumentation:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8
+      quantity: 1
+      label: piano
+  depicts:
+  about:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/BCSvsKmuf8u3
+      label: exoticism
+  language:
+  based_on:
+  form_of_creative_work:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HKt9yvCZmpw6
+      label: quadrille
+assets:
+  local_asset_path: ./assets/IT-ALA_a.Mus.100_02
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.100_02/IMG20261109090800.jpg
+  jpg:
+    - IMG20261109090800.jpg
+    - IMG20261109090819.jpg
+    - IMG20261109090843.jpg
+    - IMG20261109090857.jpg
+    - IMG20261109090918.jpg
+    - IMG20261109090930.jpg
+    - IMG20261109090944.jpg
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/graph/2AJ3QYXxutef.json
+content:
+  markdown_content: ""

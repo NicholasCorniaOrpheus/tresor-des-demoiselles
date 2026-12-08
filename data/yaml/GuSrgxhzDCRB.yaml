@@ -1,0 +1,23 @@
+metadata:
+  class: Place
+  label: Milano
+  aliases:
+    - Milan
+  description:
+  base_name: Milano
+  filename: Milano.md
+  id: GuSrgxhzDCRB
+  n_id: 307524158255543353809
+statements:
+  identifier:
+    - http://www.wikidata.org/entity/Q490
+  country:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/VAvBZjyK4s8B
+      label: Italy
+assets:
+  iiif:
+  bibtex: ""
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/place.png
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/graph/GuSrgxhzDCRB.json
+content:
+  markdown_content: ""

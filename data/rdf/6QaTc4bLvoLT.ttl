@@ -1,0 +1,28 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tdd: <https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/> .
+@prefix wdt: <http://wikidata.org/entity/> .
+
+tdd:6QaTc4bLvoLT-VNdA93wjBFWx a rdf:Statement ;
+    bf:Role tdd:Tk5wRTQJ7aUs ;
+    rdf:object tdd:FqAmKhQrbf5Q ;
+    rdf:predicate dcterms:contributor ;
+    rdf:subject tdd:6QaTc4bLvoLT .
+
+tdd:6QaTc4bLvoLT a rdfs:Resource ;
+    rdfs:label "Il tesoro delle famiglie. Giornale bimensile istruttivo, pittoresco, di mode, lavori femminili" ;
+    dcterms:contributor tdd:FqAmKhQrbf5Q ;
+    dcterms:created "1867" ;
+    dcterms:identifier <http://id.sbn.it/bid/MUS0058249>,
+        <http://id.sbn.it/bid/TO00196537>,
+        <http://id.sbn.it/bid/VIA0451523> ;
+    dcterms:type "Organisation" ;
+    wdt:P131 tdd:GuSrgxhzDCRB ;
+    wdt:P17 tdd:VAvBZjyK4s8B ;
+    wdt:P31 tdd:Ue6ZuYvAVpqW ;
+    skos:altLabel "Almanacco illustrato del tesoro delle famiglie",
+        "Il tesoro delle famiglie" .
+

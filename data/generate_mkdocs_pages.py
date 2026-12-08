@@ -30,6 +30,10 @@ assets.add_local_graph_to_assets(
 print("Generating advanced search index...")
 advanced_search.generate_advanced_search_index()
 
+# clean up folder first
+for file in Path("../docs/entity").glob("*.md"):
+    file.unlink()
+
 print("Generating Markdown pages...")
 jinja.generate_mkdocs_pages(
     GITHUB_RAW_BASE=credentials["kblight"]["vault_url"],

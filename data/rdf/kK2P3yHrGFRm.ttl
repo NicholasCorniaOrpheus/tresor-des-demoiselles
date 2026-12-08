@@ -1,0 +1,20 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix gnd: <https://d-nb.info/standards/elementset/gnd#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix tdd: <https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/> .
+@prefix wdt: <http://wikidata.org/entity/> .
+
+tdd:kK2P3yHrGFRm a rdfs:Resource ;
+    rdfs:label "Giuditta Rezzonico Lampugnani" ;
+    dcterms:identifier <http://www.wikidata.org/entity/Q88469565> ;
+    dcterms:type "Agent" ;
+    wdt:P1343 tdd:S2Htsbzzq7aP ;
+    wdt:P31 tdd:TudsDJnQvonk ;
+    gnd:relatedTerm tdd:exPMVYFSrnT4 ;
+    schema:birthPlace tdd:GuSrgxhzDCRB ;
+    schema:deathDate "1862" ;
+    schema:deathPlace tdd:GuSrgxhzDCRB ;
+    schema:gender tdd:6vopxa7szAQ4 ;
+    schema:hasOccupation "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/nQTxNAy4WtLK" .
+

@@ -60,7 +60,12 @@
         "label": "piano"
       }
     ],
-    "depicts": null,
+    "depicts": [
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/o5r76p7RqEjJ",
+        "label": "night"
+      }
+    ],
     "about": [
       {
         "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/BCSvsKmuf8u3",

@@ -30,5 +30,5 @@ language:
 based_on:
 form_of_creative_work:
   - "[[redowa]]"
-image:
+image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.100_04/IMG20261109091327.jpg
 ---

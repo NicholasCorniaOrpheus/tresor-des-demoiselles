@@ -1,0 +1,44 @@
+{
+  "metadata": {
+    "class": "Agent",
+    "label": "Luigi De Biasi",
+    "aliases": [
+      "Luigi Biasi"
+    ],
+    "description": null,
+    "base_name": "Luigi De Biasi",
+    "filename": "Luigi De Biasi.md",
+    "id": "kfwEfhH9xBTX",
+    "n_id": 880441067083101320183
+  },
+  "statements": {
+    "instance_of": [
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/TudsDJnQvonk",
+        "label": "human"
+      }
+    ],
+    "date_of_birth": null,
+    "described_by_source": null,
+    "date_of_death": null,
+    "place_of_birth": null,
+    "place_of_death": null,
+    "sex_or_gender": [
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/hkA3uvTGSDnD",
+        "label": "male"
+      }
+    ],
+    "identifier": [
+      "https://rism.online/people/40203373"
+    ],
+    "occupation": [
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/9Y8pKvFMJST5",
+        "label": "composer"
+      }
+    ],
+    "related_to": null,
+    "member_of": null
+  }
+}

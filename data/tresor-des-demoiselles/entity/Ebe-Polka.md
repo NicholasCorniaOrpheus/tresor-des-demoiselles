@@ -20,7 +20,7 @@ has_version:
     place_of_publication:
       - "[[Milano]]"
     publisher: "[[Giornale delle famiglie]]"
-title:
+title: Ebe-Polka di J. Rousselot.
 instrumentation:
   - value: "[[piano]]"
     quantity: 1
@@ -30,5 +30,5 @@ language:
 based_on:
 form_of_creative_work:
   - "[[polka]]"
-image:
+image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.100_03/IMG20261109090956.jpg
 ---

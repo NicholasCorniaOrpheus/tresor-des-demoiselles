@@ -23,10 +23,10 @@ instrumentation:
   - value: "[[piano]]"
     quantity: 1
 depicts:
-about:
+about: "[[exoticism]]"
 language:
 based_on:
 form_of_creative_work:
   - "[[quadrille]]"
-image:
+image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.100_02/IMG20261109090800.jpg
 ---

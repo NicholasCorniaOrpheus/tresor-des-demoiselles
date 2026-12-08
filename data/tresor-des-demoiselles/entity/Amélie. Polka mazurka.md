@@ -29,5 +29,5 @@ language:
 based_on:
 form_of_creative_work:
   - "[[polka]]"
-image:
+image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-TN0249_APTN_BibThun_XXI_0605_03/IT-TN0249_APTN_BibThun_XXI_0605_006.jpg
 ---

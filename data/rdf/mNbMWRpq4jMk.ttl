@@ -1,0 +1,45 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix tdd: <https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/> .
+@prefix wdt: <http://wikidata.org/entity/> .
+
+tdd:mNbMWRpq4jMk-YiBLmXi5NSUR a rdf:Statement ;
+    bf:heldBy tdd:WYNgoYLdzNNR ;
+    wdt:P291 tdd:7VQdaj7JW86d ;
+    rdf:object "N8d6b5fddd68f48d395eafe682eb69051" ;
+    rdf:predicate wdt:P747 ;
+    rdf:subject tdd:mNbMWRpq4jMk ;
+    schema:datePublished "1868" ;
+    schema:url <https://strutture-provincia.primo.exlibrisgroup.com/permalink/39SBT_INST/116i12g/alma991012402209706186> .
+
+tdd:mNbMWRpq4jMk-g9ktZgMBTfLh a rdf:Statement ;
+    bf:Role tdd:9Y8pKvFMJST5 ;
+    rdf:object tdd:V8FvqpV6QvB7 ;
+    rdf:predicate dcterms:contributor ;
+    rdf:subject tdd:mNbMWRpq4jMk .
+
+tdd:mNbMWRpq4jMk-gfKW2DLPw57J a rdf:Statement ;
+    rdf:object tdd:NS7S3TJjbHvU ;
+    rdf:predicate dcterms:isPartOf ;
+    rdf:subject tdd:mNbMWRpq4jMk ;
+    schema:datePublished "1869-09" .
+
+tdd:mNbMWRpq4jMk-ixjGX4z33cSN a rdf:Statement ;
+    wdt:P1114 "1" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
+    rdf:predicate wdt:P870 ;
+    rdf:subject tdd:mNbMWRpq4jMk .
+
+tdd:mNbMWRpq4jMk a rdfs:Resource ;
+    rdfs:label "Sonate XII. Mozart" ;
+    dcterms:contributor tdd:V8FvqpV6QvB7 ;
+    dcterms:isPartOf tdd:NS7S3TJjbHvU ;
+    dcterms:title "Sonate XII Mozart." ;
+    dcterms:type "Manifestation" ;
+    wdt:P144 tdd:GTLMwxZw8CoM ;
+    wdt:P31 tdd:PoUD3gvUcVyr ;
+    wdt:P7937 tdd:5GQCpP8JBfZH .
+

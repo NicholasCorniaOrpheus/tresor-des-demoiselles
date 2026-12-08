@@ -6,32 +6,32 @@
 @prefix tdd: <https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-tdd:J8hUwDELTqxH-7cEMgFobQNGf a rdf:Statement ;
-    wdt:P1114 "1" ;
-    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
-    rdf:predicate wdt:P870 ;
-    rdf:subject tdd:J8hUwDELTqxH .
+tdd:J8hUwDELTqxH-4q4fqP8aauvU a rdf:Statement ;
+    bf:heldBy tdd:WYNgoYLdzNNR ;
+    wdt:P291 tdd:7VQdaj7JW86d ;
+    rdf:object "Nf3dd3049f5254544889f9d2eda027b2b" ;
+    rdf:predicate wdt:P747 ;
+    rdf:subject tdd:J8hUwDELTqxH ;
+    schema:datePublished "1869" ;
+    schema:url <https://strutture-provincia.primo.exlibrisgroup.com/permalink/39SBT_INST/116i12g/alma991012402569706186> .
 
-tdd:J8hUwDELTqxH-Sr7VjGWRJo8n a rdf:Statement ;
+tdd:J8hUwDELTqxH-GTVBjbLSe6xq a rdf:Statement ;
     rdf:object tdd:NS7S3TJjbHvU ;
     rdf:predicate dcterms:isPartOf ;
     rdf:subject tdd:J8hUwDELTqxH ;
     schema:datePublished "1869-09" .
 
-tdd:J8hUwDELTqxH-m43oSjmBw22v a rdf:Statement ;
+tdd:J8hUwDELTqxH-KhYj4tGLsnfB a rdf:Statement ;
+    wdt:P1114 "1" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
+    rdf:predicate wdt:P870 ;
+    rdf:subject tdd:J8hUwDELTqxH .
+
+tdd:J8hUwDELTqxH-mHaWbGKAwgwJ a rdf:Statement ;
     bf:Role tdd:9Y8pKvFMJST5 ;
     rdf:object tdd:k2g9gFcZkXp4 ;
     rdf:predicate dcterms:contributor ;
     rdf:subject tdd:J8hUwDELTqxH .
-
-tdd:J8hUwDELTqxH-o5xXW6ojwRyP a rdf:Statement ;
-    bf:heldBy tdd:WYNgoYLdzNNR ;
-    wdt:P291 tdd:7VQdaj7JW86d ;
-    rdf:object "N6c7c04d2a0cd4b4ebfee577626fbd0cb" ;
-    rdf:predicate wdt:P747 ;
-    rdf:subject tdd:J8hUwDELTqxH ;
-    schema:datePublished "1869" ;
-    schema:url <https://strutture-provincia.primo.exlibrisgroup.com/permalink/39SBT_INST/116i12g/alma991012402569706186> .
 
 tdd:J8hUwDELTqxH a rdfs:Resource ;
     rdfs:label "Soirées de Grenade. 2me quadrille" ;
@@ -39,6 +39,7 @@ tdd:J8hUwDELTqxH a rdfs:Resource ;
     dcterms:isPartOf tdd:NS7S3TJjbHvU ;
     dcterms:title "Soirées de Grenade : 2me quadrille par G. Marcailhou." ;
     dcterms:type "Manifestation" ;
+    wdt:P180 tdd:o5r76p7RqEjJ ;
     wdt:P31 tdd:PoUD3gvUcVyr ;
     wdt:P7937 tdd:HKt9yvCZmpw6 ;
     schema:about tdd:BCSvsKmuf8u3 .

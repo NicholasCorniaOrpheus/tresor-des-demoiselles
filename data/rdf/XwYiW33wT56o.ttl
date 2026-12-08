@@ -6,64 +6,64 @@
 @prefix tdd: <https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-tdd:XwYiW33wT56o-4oeY8qyepynf a rdf:Statement ;
-    bf:Note "Part of Le Mélomane, journal de chant No. 54, vol. 3" ;
-    bf:heldBy tdd:iKoQN6jW4jjj ;
-    wdt:P291 tdd:dcRsGEWm6xtE ;
-    rdf:object "N8e1b8d69fc7f4b14b52bfdde9cd89e22" ;
-    rdf:predicate wdt:P747 ;
-    rdf:subject tdd:XwYiW33wT56o ;
-    schema:datePublished "1852-01-01" ;
-    schema:url <https://catalog.b-bc.org/cgi-bin/koha/opac-detail.pl?biblionumber=183654> .
-
-tdd:XwYiW33wT56o-GiST6FWgyg4Z a rdf:Statement ;
-    wdt:P1114 "1" ;
-    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
-    rdf:predicate wdt:P870 ;
-    rdf:subject tdd:XwYiW33wT56o .
-
-tdd:XwYiW33wT56o-SJipgE9XrgDV a rdf:Statement ;
-    bf:heldBy tdd:nvkQnSyBbvsT ;
-    wdt:P291 tdd:BxHoLQMESXU2 ;
-    rdf:object "N89dfa6a676a948b78ecab569f6c10e71" ;
-    rdf:predicate wdt:P747 ;
-    rdf:subject tdd:XwYiW33wT56o ;
-    schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22186> .
-
-tdd:XwYiW33wT56o-SoT7FxLpEftV a rdf:Statement ;
-    wdt:P1114 "1" ;
-    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/cyw32uWwiuUQ" ;
-    rdf:predicate wdt:P870 ;
-    rdf:subject tdd:XwYiW33wT56o .
-
-tdd:XwYiW33wT56o-ZsvNhqWZgsoA a rdf:Statement ;
+tdd:XwYiW33wT56o-44Xna2kGxqcs a rdf:Statement ;
     bf:heldBy tdd:MzUK38XpCjqB ;
     wdt:P291 tdd:7VQdaj7JW86d ;
-    rdf:object "N136cba32d91546a7a72b1b6a7dcee007" ;
+    rdf:object "Nfee98e33475d4ccf9210d85be5a2f1ad" ;
     rdf:predicate wdt:P747 ;
     rdf:subject tdd:XwYiW33wT56o ;
     schema:datePublished "1851-01-01" ;
     schema:url <http://ark.bnf.fr/ark:/12148/cb42913217h> .
 
-tdd:XwYiW33wT56o-b4NBzcoD9FrZ a rdf:Statement ;
+tdd:XwYiW33wT56o-8jhqcGNrywXk a rdf:Statement ;
+    bf:Role tdd:PGagqrY8C5Aa ;
+    rdf:object tdd:CRKTdiKE8hR7 ;
+    rdf:predicate dcterms:contributor ;
+    rdf:subject tdd:XwYiW33wT56o .
+
+tdd:XwYiW33wT56o-JDo8YTtYWcmv a rdf:Statement ;
+    bf:heldBy tdd:nvkQnSyBbvsT ;
+    wdt:P291 tdd:BxHoLQMESXU2 ;
+    rdf:object "N95536563959f4f738d78f6780b3b3995" ;
+    rdf:predicate wdt:P747 ;
+    rdf:subject tdd:XwYiW33wT56o ;
+    schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22186> .
+
+tdd:XwYiW33wT56o-XVKGh8nDEUWL a rdf:Statement ;
+    bf:heldBy tdd:RYU7rRDeh5zs ;
+    wdt:P291 tdd:BxHoLQMESXU2 ;
+    rdf:object "N37c6f9d052c0406396970bc135085e14" ;
+    rdf:predicate wdt:P747 ;
+    rdf:subject tdd:XwYiW33wT56o ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:15287383> .
+
+tdd:XwYiW33wT56o-gbJbgmHoeUYW a rdf:Statement ;
+    wdt:P1114 "1" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/cyw32uWwiuUQ" ;
+    rdf:predicate wdt:P870 ;
+    rdf:subject tdd:XwYiW33wT56o .
+
+tdd:XwYiW33wT56o-ixLcuRammuXm a rdf:Statement ;
+    wdt:P1114 "1" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
+    rdf:predicate wdt:P870 ;
+    rdf:subject tdd:XwYiW33wT56o .
+
+tdd:XwYiW33wT56o-nHRvct49XG2F a rdf:Statement ;
     bf:Role tdd:9Y8pKvFMJST5 ;
     rdf:object tdd:mscfQWWqDRcw ;
     rdf:predicate dcterms:contributor ;
     rdf:subject tdd:XwYiW33wT56o .
 
-tdd:XwYiW33wT56o-bpEkSm438zSB a rdf:Statement ;
-    bf:heldBy tdd:RYU7rRDeh5zs ;
-    wdt:P291 tdd:BxHoLQMESXU2 ;
-    rdf:object "N64fcc32b8ae64abe85bf17faca34f26f" ;
+tdd:XwYiW33wT56o-oMnyA5C4BYEN a rdf:Statement ;
+    bf:Note "Part of Le Mélomane, journal de chant No. 54, vol. 3" ;
+    bf:heldBy tdd:iKoQN6jW4jjj ;
+    wdt:P291 tdd:dcRsGEWm6xtE ;
+    rdf:object "N1846991df03145e384909e2935126a5e" ;
     rdf:predicate wdt:P747 ;
     rdf:subject tdd:XwYiW33wT56o ;
-    schema:url <https://anet.be/record/opacdkvc/c:lvd:15287383> .
-
-tdd:XwYiW33wT56o-mG5cmSixyWPK a rdf:Statement ;
-    bf:Role tdd:PGagqrY8C5Aa ;
-    rdf:object tdd:CRKTdiKE8hR7 ;
-    rdf:predicate dcterms:contributor ;
-    rdf:subject tdd:XwYiW33wT56o .
+    schema:datePublished "1852-01-01" ;
+    schema:url <https://catalog.b-bc.org/cgi-bin/koha/opac-detail.pl?biblionumber=183654> .
 
 tdd:XwYiW33wT56o a rdfs:Resource ;
     rdfs:label "L'emploi de ma journée" ;

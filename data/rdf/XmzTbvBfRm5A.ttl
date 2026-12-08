@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tdd: <https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/> .
+@prefix wdt: <http://wikidata.org/entity/> .
+
+tdd:XmzTbvBfRm5A-8b9dQTze5VSV a rdf:Statement ;
+    wdt:P1114 "1" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
+    rdf:predicate wdt:P870 ;
+    rdf:subject tdd:XmzTbvBfRm5A .
+
+tdd:XmzTbvBfRm5A-DCS4FpZ4emyU a rdf:Statement ;
+    bf:heldBy tdd:WYNgoYLdzNNR ;
+    rdf:object "Nf4c7a874aab94a819cc27b2b53861c0b" ;
+    rdf:predicate wdt:P747 ;
+    rdf:subject tdd:XmzTbvBfRm5A ;
+    schema:url <https://strutture-provincia.primo.exlibrisgroup.com/permalink/39SBT_INST/116i12g/alma991012447579706186> .
+
+tdd:XmzTbvBfRm5A a rdfs:Resource ;
+    rdfs:label "Lucia. Scottisch di R. Negri" ;
+    dcterms:title "Lugia : scottisch di R. Negri" ;
+    dcterms:type "Manifestation" ;
+    wdt:P31 tdd:8MTYJFdYJKWw,
+        tdd:PoUD3gvUcVyr ;
+    wdt:P7937 tdd:P3xwqK2mHjC7 ;
+    skos:altLabel "Lugia. Scottisch di R. Negri" .
+

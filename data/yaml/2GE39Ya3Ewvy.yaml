@@ -1,0 +1,22 @@
+metadata:
+  class: Concept
+  description:
+  aliases:
+  label: child
+  base_name: child
+  filename: child.md
+  id: 2GE39Ya3Ewvy
+  n_id: 5144810345461167349
+statements:
+  instance_of:
+  subclass_of:
+  described_by_source:
+  identifier:
+    - http://www.wikidata.org/entity/Q7569
+assets:
+  iiif:
+  bibtex: ""
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/concept.png
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/graph/2GE39Ya3Ewvy.json
+content:
+  markdown_content: ""

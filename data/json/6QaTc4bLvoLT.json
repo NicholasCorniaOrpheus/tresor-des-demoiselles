@@ -1,0 +1,59 @@
+{
+  "metadata": {
+    "class": "Organisation",
+    "label": "Il tesoro delle famiglie. Giornale bimensile istruttivo, pittoresco, di mode, lavori femminili",
+    "aliases": [
+      "Il tesoro delle famiglie",
+      "Almanacco illustrato del tesoro delle famiglie"
+    ],
+    "description": null,
+    "base_name": "Il tesoro delle famiglie. Giornale bimensile istruttivo, pittoresco, di mode, lavori femminili",
+    "filename": "Il tesoro delle famiglie. Giornale bimensile istruttivo, pittoresco, di mode, lavori femminili.md",
+    "id": "6QaTc4bLvoLT",
+    "n_id": 90714431930886188350
+  },
+  "statements": {
+    "instance_of": [
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/Ue6ZuYvAVpqW",
+        "label": "periodical"
+      }
+    ],
+    "described_by_source": null,
+    "inception": [
+      {
+        "value": 1867
+      }
+    ],
+    "location": [
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/GuSrgxhzDCRB",
+        "label": "Milano"
+      }
+    ],
+    "dissolved": null,
+    "contributor": [
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/FqAmKhQrbf5Q",
+        "role": {
+          "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/Tk5wRTQJ7aUs",
+          "label": "publisher"
+        },
+        "label": "Edoardo Songozo"
+      }
+    ],
+    "official_website": null,
+    "identifier": [
+      "http://id.sbn.it/bid/TO00196537",
+      "http://id.sbn.it/bid/MUS0058249",
+      "http://id.sbn.it/bid/VIA0451523"
+    ],
+    "country": [
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/VAvBZjyK4s8B",
+        "label": "Italy"
+      }
+    ],
+    "member": null
+  }
+}

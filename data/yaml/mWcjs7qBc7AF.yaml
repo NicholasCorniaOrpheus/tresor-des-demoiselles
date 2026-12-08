@@ -1,0 +1,20 @@
+metadata:
+  class: Place
+  label: Spain
+  aliases:
+  description:
+  base_name: Spain
+  filename: Spain.md
+  id: mWcjs7qBc7AF
+  n_id: 897701242973398302916
+statements:
+  identifier:
+    - http://www.wikidata.org/entity/Q29
+  country:
+assets:
+  iiif:
+  bibtex: ""
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/place.png
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/graph/mWcjs7qBc7AF.json
+content:
+  markdown_content: ""

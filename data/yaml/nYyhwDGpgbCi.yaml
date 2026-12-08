@@ -1,0 +1,35 @@
+metadata:
+  class: Agent
+  label: Johann Sebastian Bach
+  aliases:
+  description:
+  base_name: Johann Sebastian Bach
+  filename: Johann Sebastian Bach.md
+  id: nYyhwDGpgbCi
+  n_id: 919194375378007950109
+statements:
+  instance_of:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/TudsDJnQvonk
+      label: human
+  date_of_birth:
+  described_by_source:
+  date_of_death:
+  place_of_birth:
+  place_of_death:
+  sex_or_gender:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/hkA3uvTGSDnD
+      label: male
+  identifier:
+    - http://www.wikidata.org/entity/Q1339
+  occupation:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/9Y8pKvFMJST5
+      label: composer
+  related_to:
+  member_of:
+assets:
+  image: https://upload.wikimedia.org/wikipedia/commons/5/5e/Johann_Sebastian_Bach.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original
+  iiif:
+  bibtex: ""
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/graph/nYyhwDGpgbCi.json
+content:
+  markdown_content: ""

@@ -1,0 +1,23 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tdd: <https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/> .
+@prefix wdt: <http://wikidata.org/entity/> .
+
+tdd:dVY8tjHqxnNd-7BhLd5SuUVA6 a rdf:Statement ;
+    bf:Role tdd:9Y8pKvFMJST5 ;
+    rdf:object tdd:btBQvoeEkgjR ;
+    rdf:predicate dcterms:contributor ;
+    rdf:subject tdd:dVY8tjHqxnNd .
+
+tdd:dVY8tjHqxnNd a rdfs:Resource ;
+    rdfs:label "Piano Sonata No. 8 Op. 13" ;
+    dcterms:contributor tdd:btBQvoeEkgjR ;
+    dcterms:identifier <http://www.wikidata.org/entity/Q146113> ;
+    dcterms:type "Work" ;
+    wdt:P31 tdd:K2dA8EdUCLES ;
+    wdt:P7937 tdd:5GQCpP8JBfZH ;
+    skos:altLabel "Sonata Pathétique" .
+

@@ -7,37 +7,37 @@
 @prefix tdd: <https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-tdd:NRbT3Gb5vXAx-2UbyoeJQ5wUu a rdf:Statement ;
-    bf:Role tdd:FM6DzoKyNv6j ;
-    rdf:object tdd:XAXPzmuYeWFU ;
-    rdf:predicate dcterms:contributor ;
-    rdf:subject tdd:NRbT3Gb5vXAx .
-
-tdd:NRbT3Gb5vXAx-DtUDH3rReuPw a rdf:Statement ;
+tdd:NRbT3Gb5vXAx-B5A2YDLm6rPn a rdf:Statement ;
     rdf:object tdd:NS7S3TJjbHvU ;
     rdf:predicate dcterms:isPartOf ;
     rdf:subject tdd:NRbT3Gb5vXAx ;
     schema:datePublished "1863-07" .
 
-tdd:NRbT3Gb5vXAx-SWbo95TNZXeF a rdf:Statement ;
-    bf:Role tdd:9Y8pKvFMJST5 ;
-    rdf:object tdd:WwjjVjpFTEDV ;
-    rdf:predicate dcterms:contributor ;
+tdd:NRbT3Gb5vXAx-PjPqNmRFhgAL a rdf:Statement ;
+    wdt:P1114 "1" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
+    rdf:predicate wdt:P870 ;
     rdf:subject tdd:NRbT3Gb5vXAx .
 
-tdd:NRbT3Gb5vXAx-n8T4MF8gV8AW a rdf:Statement ;
+tdd:NRbT3Gb5vXAx-ZQByMdVMDLmn a rdf:Statement ;
     bf:heldBy tdd:koyArz5BTiZv ;
     wdt:P291 tdd:7VQdaj7JW86d ;
-    rdf:object "Nb163d4c3337c40f98d23b55ed91ee9ec" ;
+    rdf:object "Ne2dda9be9ec24aafac4799bfb7d5683d" ;
     rdf:predicate wdt:P747 ;
     rdf:subject tdd:NRbT3Gb5vXAx ;
     schema:datePublished "1863" ;
     schema:url <https://strutture-provincia.primo.exlibrisgroup.com/permalink/39SBT_INST/116i12g/alma991016161969706186> .
 
-tdd:NRbT3Gb5vXAx-nW2X5wAH2nm4 a rdf:Statement ;
-    wdt:P1114 "1" ;
-    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
-    rdf:predicate wdt:P870 ;
+tdd:NRbT3Gb5vXAx-bor6pSJ3VGRw a rdf:Statement ;
+    bf:Role tdd:9Y8pKvFMJST5 ;
+    rdf:object tdd:WwjjVjpFTEDV ;
+    rdf:predicate dcterms:contributor ;
+    rdf:subject tdd:NRbT3Gb5vXAx .
+
+tdd:NRbT3Gb5vXAx-d2XCZut6MVag a rdf:Statement ;
+    bf:Role tdd:FM6DzoKyNv6j ;
+    rdf:object tdd:XAXPzmuYeWFU ;
+    rdf:predicate dcterms:contributor ;
     rdf:subject tdd:NRbT3Gb5vXAx .
 
 tdd:NRbT3Gb5vXAx a rdfs:Resource ;

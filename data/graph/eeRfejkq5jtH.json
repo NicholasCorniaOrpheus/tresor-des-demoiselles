@@ -25,10 +25,10 @@
       "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/concept.png"
     },
     {
-      "id": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/Uv8NxNAsQurk",
-      "label": "La leçon de Pierre",
+      "id": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/miPcNWTXKP2e",
+      "label": "La leçon de Pierre. Historiette",
       "class": "Manifestation",
-      "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/manifestation.png"
+      "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ROVERETO_SM2247/024.jpg"
     }
   ],
   "links": [
@@ -48,12 +48,12 @@
       "property": "occupation"
     },
     {
-      "source": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/Uv8NxNAsQurk",
+      "source": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/miPcNWTXKP2e",
       "target": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/eeRfejkq5jtH",
       "property": "contributor"
     },
     {
-      "source": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/Uv8NxNAsQurk",
+      "source": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/miPcNWTXKP2e",
       "target": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/9Y8pKvFMJST5",
       "property": "contributor"
     }

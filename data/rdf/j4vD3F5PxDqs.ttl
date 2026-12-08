@@ -1,0 +1,10 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix tdd: <https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/> .
+
+tdd:j4vD3F5PxDqs a rdfs:Resource ;
+    rdfs:label "longing" ;
+    dcterms:identifier <http://www.wikidata.org/entity/Q16513670> ;
+    dcterms:type "Concept" ;
+    rdfs:subClassOf "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/76VJ8r68FZ9j" .
+

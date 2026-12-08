@@ -26,12 +26,12 @@ instrumentation:
     quantity: 1
   - value: "[[piano]]"
     quantity: 1
-depicts:
+depicts: "[[child]]"
 about:
 language:
 based_on:
 form_of_creative_work:
   - "[[duet]]"
   - "[[chamber music]]"
-image:
+image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.83_09/IMG20261027141230.jpg
 ---

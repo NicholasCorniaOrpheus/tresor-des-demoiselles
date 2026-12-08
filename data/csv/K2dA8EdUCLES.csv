@@ -1,0 +1,5 @@
+class,description,aliases,label,base_name,filename,id,n_id,property,instance_of_value,subclass_of_value,described_by_source_value,identifier_value
+Concept,,['music composition'],musical work,musical work,musical work.md,K2dA8EdUCLES,351033502945700873571,instance_of,,,,
+Concept,,['music composition'],musical work,musical work,musical work.md,K2dA8EdUCLES,351033502945700873571,subclass_of,,,,
+Concept,,['music composition'],musical work,musical work,musical work.md,K2dA8EdUCLES,351033502945700873571,described_by_source,,,,
+Concept,,['music composition'],musical work,musical work,musical work.md,K2dA8EdUCLES,351033502945700873571,identifier,,,,http://www.wikidata.org/entity/Q2188189

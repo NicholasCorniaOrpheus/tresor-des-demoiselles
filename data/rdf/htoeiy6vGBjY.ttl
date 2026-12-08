@@ -1,0 +1,45 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix tdd: <https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/> .
+@prefix wdt: <http://wikidata.org/entity/> .
+
+tdd:htoeiy6vGBjY-EFdyL7NcCpE3 a rdf:Statement ;
+    bf:heldBy tdd:WYNgoYLdzNNR ;
+    wdt:P291 tdd:GuSrgxhzDCRB ;
+    rdf:object "N4bc8682440944458853d11179959307c" ;
+    rdf:predicate wdt:P747 ;
+    rdf:subject tdd:htoeiy6vGBjY ;
+    schema:url <https://strutture-provincia.primo.exlibrisgroup.com/permalink/39SBT_INST/116i12g/alma991012447489706186> .
+
+tdd:htoeiy6vGBjY-MGCDYJC5VM3K a rdf:Statement ;
+    bf:Role tdd:9Y8pKvFMJST5 ;
+    rdf:object tdd:nFzhHvanJmxC ;
+    rdf:predicate dcterms:contributor ;
+    rdf:subject tdd:htoeiy6vGBjY .
+
+tdd:htoeiy6vGBjY-XUHxbx5WMTMg a rdf:Statement ;
+    rdf:object tdd:PfFwbkAMA4Wu ;
+    rdf:predicate dcterms:isPartOf ;
+    rdf:subject tdd:htoeiy6vGBjY ;
+    schema:datePublished "1871-08" .
+
+tdd:htoeiy6vGBjY-Z3PBXyScC8wh a rdf:Statement ;
+    wdt:P1114 "1" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
+    rdf:predicate wdt:P870 ;
+    rdf:subject tdd:htoeiy6vGBjY .
+
+tdd:htoeiy6vGBjY a rdfs:Resource ;
+    rdfs:label "L'Estasi. Mazurka per Piano Forte" ;
+    dc:description "Dedicated to his friend Luigi Pellizzi" ;
+    dcterms:contributor tdd:nFzhHvanJmxC ;
+    dcterms:isPartOf tdd:PfFwbkAMA4Wu ;
+    dcterms:title "L'estasi : mazurka per piano forte di Clodoveo Predelli." ;
+    dcterms:type "Manifestation" ;
+    wdt:P31 tdd:PoUD3gvUcVyr ;
+    wdt:P7937 tdd:aRNbPTwmsbtP .
+

@@ -1,0 +1,12 @@
+class,label,aliases,description,base_name,filename,id,n_id,property,instance_of_value,instance_of_label,date_of_birth_value,described_by_source_value,date_of_death_value,place_of_birth_value,place_of_death_value,sex_or_gender_value,sex_or_gender_label,identifier_value,occupation_value,related_to_value,member_of_value
+Agent,Paul Avy,['Paolo Avy'],,Paul Avy,Paul Avy.md,c3e6DJ4yHAnW,702211750096336757566,instance_of,https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/TudsDJnQvonk,human,,,,,,,,,,,
+Agent,Paul Avy,['Paolo Avy'],,Paul Avy,Paul Avy.md,c3e6DJ4yHAnW,702211750096336757566,date_of_birth,,,,,,,,,,,,,
+Agent,Paul Avy,['Paolo Avy'],,Paul Avy,Paul Avy.md,c3e6DJ4yHAnW,702211750096336757566,described_by_source,,,,,,,,,,,,,
+Agent,Paul Avy,['Paolo Avy'],,Paul Avy,Paul Avy.md,c3e6DJ4yHAnW,702211750096336757566,date_of_death,,,,,1919.0,,,,,,,,
+Agent,Paul Avy,['Paolo Avy'],,Paul Avy,Paul Avy.md,c3e6DJ4yHAnW,702211750096336757566,place_of_birth,,,,,,,,,,,,,
+Agent,Paul Avy,['Paolo Avy'],,Paul Avy,Paul Avy.md,c3e6DJ4yHAnW,702211750096336757566,place_of_death,,,,,,,,,,,,,
+Agent,Paul Avy,['Paolo Avy'],,Paul Avy,Paul Avy.md,c3e6DJ4yHAnW,702211750096336757566,sex_or_gender,,,,,,,,https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/hkA3uvTGSDnD,male,,,,
+Agent,Paul Avy,['Paolo Avy'],,Paul Avy,Paul Avy.md,c3e6DJ4yHAnW,702211750096336757566,identifier,,,,,,,,,,,,,
+Agent,Paul Avy,['Paolo Avy'],,Paul Avy,Paul Avy.md,c3e6DJ4yHAnW,702211750096336757566,occupation,,,,,,,,,,,http://www.wikidata.org/entity/Q142406734,,
+Agent,Paul Avy,['Paolo Avy'],,Paul Avy,Paul Avy.md,c3e6DJ4yHAnW,702211750096336757566,related_to,,,,,,,,,,,,,
+Agent,Paul Avy,['Paolo Avy'],,Paul Avy,Paul Avy.md,c3e6DJ4yHAnW,702211750096336757566,member_of,,,,,,,,,,,,,

@@ -26,10 +26,11 @@ instrumentation:
   - value: "[[piano]]"
     quantity: 1
 depicts:
+  - "[[spring season]]"
 about:
-language:
+language: "[[French]]"
 based_on:
 form_of_creative_work:
   - "[[rondeau]]"
-image:
+image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.83_17/IMG20261028145632.jpg
 ---

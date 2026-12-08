@@ -1,0 +1,5 @@
+class,description,aliases,label,base_name,filename,id,n_id,property,instance_of_value,subclass_of_value,described_by_source_value,identifier_value
+Concept,,,emotion,emotion,emotion.md,76VJ8r68FZ9j,104800918508437772528,instance_of,,,,
+Concept,,,emotion,emotion,emotion.md,76VJ8r68FZ9j,104800918508437772528,subclass_of,,,,
+Concept,,,emotion,emotion,emotion.md,76VJ8r68FZ9j,104800918508437772528,described_by_source,,,,
+Concept,,,emotion,emotion,emotion.md,76VJ8r68FZ9j,104800918508437772528,identifier,,,,http://www.wikidata.org/entity/Q9415

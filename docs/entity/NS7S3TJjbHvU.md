@@ -84,6 +84,8 @@
 
 ???+ abstract "location"
     - [Paris](https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/7VQdaj7JW86d)
+        * address: 14, Rue Drouot
+    - [Paris](https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/7VQdaj7JW86d)
         * address: Boulevard des Italiens, 1
 
 ???+ abstract "country"

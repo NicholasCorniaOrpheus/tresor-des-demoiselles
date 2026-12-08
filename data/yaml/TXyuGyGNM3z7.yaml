@@ -1,0 +1,59 @@
+metadata:
+  class: Manifestation
+  label: Redowa per piano forte di Camillo Schubert
+  aliases:
+  description:
+  base_name: Redowa per piano forte di Camillo Schubert
+  filename: Redowa per piano forte di Camillo Schubert.md
+  id: TXyuGyGNM3z7
+  n_id: 526751506496386548560
+statements:
+  instance_of:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/PoUD3gvUcVyr
+      label: notated music
+  has_part:
+  part_of:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/PfFwbkAMA4Wu
+      publication_date: 1859-01
+      label: Giornale delle famiglie
+  contributor:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/jD5hNbBz25A4
+      role:
+        value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/9Y8pKvFMJST5
+        label: composer
+      label: Camille Schubert
+  has_version:
+    - permalink: https://strutture-provincia.primo.exlibrisgroup.com/permalink/39SBT_INST/116i12g/alma991012446989706186
+      holding_institution:
+        value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/WYNgoYLdzNNR
+        label: Biblioteca comunale di Ala
+      place_of_publication:
+        - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/GuSrgxhzDCRB
+          label: Milano
+      publisher:
+        value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/PfFwbkAMA4Wu
+        label: Giornale delle famiglie
+      publication_date: 1859
+  title:
+  instrumentation:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8
+      quantity: 1
+      label: piano
+  depicts:
+  about:
+  language:
+  based_on:
+  form_of_creative_work:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/2gCyPUvK3LoF
+      label: redowa
+assets:
+  local_asset_path: ./assets/IT-ALA_a.Mus.100_04
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.100_04/IMG20261109091327.jpg
+  jpg:
+    - IMG20261109091327.jpg
+    - IMG20261109091340.jpg
+    - IMG20261109091347.jpg
+    - IMG20261109091356.jpg
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/graph/TXyuGyGNM3z7.json
+content:
+  markdown_content: ""

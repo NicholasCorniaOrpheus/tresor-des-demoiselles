@@ -27,12 +27,12 @@ instrumentation:
     quantity: 1
   - value: "[[piano]]"
     quantity: 1
-depicts:
+depicts: "[[bird]]"
 about:
 language:
   - "[[French]]"
 based_on:
 form_of_creative_work:
   - "[[mélodie]]"
-image:
+image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.83_10/IMG20261027141409.jpg
 ---

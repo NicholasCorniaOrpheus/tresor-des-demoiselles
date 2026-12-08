@@ -68,9 +68,19 @@
         "label": "piano"
       }
     ],
-    "depicts": null,
+    "depicts": [
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/aGuSqY7GXiRM",
+        "label": "spring season"
+      }
+    ],
     "about": null,
-    "language": null,
+    "language": [
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/fcrABEiDKbza",
+        "label": "French"
+      }
+    ],
     "based_on": null,
     "form_of_creative_work": [
       {

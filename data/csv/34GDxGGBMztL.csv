@@ -1,0 +1,12 @@
+class,label,aliases,description,base_name,filename,id,n_id,property,instance_of_value,instance_of_label,date_of_birth_value,described_by_source_value,date_of_death_value,place_of_birth_value,place_of_death_value,sex_or_gender_value,sex_or_gender_label,identifier_value,occupation_value,occupation_label,related_to_value,member_of_value
+Agent,James Rousselot,,,James Rousselot,James Rousselot.md,34GDxGGBMztL,21450218797197482694,instance_of,https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/TudsDJnQvonk,human,,,,,,,,,,,,
+Agent,James Rousselot,,,James Rousselot,James Rousselot.md,34GDxGGBMztL,21450218797197482694,date_of_birth,,,,,,,,,,,,,,
+Agent,James Rousselot,,,James Rousselot,James Rousselot.md,34GDxGGBMztL,21450218797197482694,described_by_source,,,,,,,,,,,,,,
+Agent,James Rousselot,,,James Rousselot,James Rousselot.md,34GDxGGBMztL,21450218797197482694,date_of_death,,,,,,,,,,,,,,
+Agent,James Rousselot,,,James Rousselot,James Rousselot.md,34GDxGGBMztL,21450218797197482694,place_of_birth,,,,,,,,,,,,,,
+Agent,James Rousselot,,,James Rousselot,James Rousselot.md,34GDxGGBMztL,21450218797197482694,place_of_death,,,,,,,,,,,,,,
+Agent,James Rousselot,,,James Rousselot,James Rousselot.md,34GDxGGBMztL,21450218797197482694,sex_or_gender,,,,,,,,https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/hkA3uvTGSDnD,male,,,,,
+Agent,James Rousselot,,,James Rousselot,James Rousselot.md,34GDxGGBMztL,21450218797197482694,identifier,,,,,,,,,,https://rism.online/people/51037207,,,,
+Agent,James Rousselot,,,James Rousselot,James Rousselot.md,34GDxGGBMztL,21450218797197482694,occupation,,,,,,,,,,,https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/9Y8pKvFMJST5,composer,,
+Agent,James Rousselot,,,James Rousselot,James Rousselot.md,34GDxGGBMztL,21450218797197482694,related_to,,,,,,,,,,,,,,
+Agent,James Rousselot,,,James Rousselot,James Rousselot.md,34GDxGGBMztL,21450218797197482694,member_of,,,,,,,,,,,,,,

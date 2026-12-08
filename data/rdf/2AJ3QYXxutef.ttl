@@ -1,0 +1,37 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix tdd: <https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/> .
+@prefix wdt: <http://wikidata.org/entity/> .
+
+tdd:2AJ3QYXxutef-7i7tVo2D8d5E a rdf:Statement ;
+    wdt:P1114 "1" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
+    rdf:predicate wdt:P870 ;
+    rdf:subject tdd:2AJ3QYXxutef .
+
+tdd:2AJ3QYXxutef-Yowxt4CSkrK4 a rdf:Statement ;
+    bf:heldBy tdd:WYNgoYLdzNNR ;
+    wdt:P291 tdd:GuSrgxhzDCRB ;
+    rdf:object "N1c2b7966c133430b9d54dbfaf3185706" ;
+    rdf:predicate wdt:P747 ;
+    rdf:subject tdd:2AJ3QYXxutef ;
+    schema:url <https://strutture-provincia.primo.exlibrisgroup.com/permalink/39SBT_INST/116i12g/alma991012446879706186> .
+
+tdd:2AJ3QYXxutef-mhsxXDWw3X3L a rdf:Statement ;
+    bf:Role tdd:9Y8pKvFMJST5 ;
+    rdf:object tdd:kfwEfhH9xBTX ;
+    rdf:predicate dcterms:contributor ;
+    rdf:subject tdd:2AJ3QYXxutef .
+
+tdd:2AJ3QYXxutef a rdfs:Resource ;
+    rdfs:label "Rimembranze del Cairo. Quadriglie di Luigi Biasi" ;
+    dcterms:contributor tdd:kfwEfhH9xBTX ;
+    dcterms:isPartOf tdd:PfFwbkAMA4Wu ;
+    dcterms:type "Manifestation" ;
+    wdt:P31 tdd:PoUD3gvUcVyr ;
+    wdt:P7937 tdd:HKt9yvCZmpw6 ;
+    schema:about tdd:BCSvsKmuf8u3 .
+

@@ -1,0 +1,5 @@
+class,description,aliases,label,base_name,filename,id,n_id,property,instance_of_value,subclass_of_value,described_by_source_value,identifier_value
+Concept,,"['soir', 'evening']",night,night,night.md,o5r76p7RqEjJ,930007031901427262119,instance_of,,,,
+Concept,,"['soir', 'evening']",night,night,night.md,o5r76p7RqEjJ,930007031901427262119,subclass_of,,,,
+Concept,,"['soir', 'evening']",night,night,night.md,o5r76p7RqEjJ,930007031901427262119,described_by_source,,,,
+Concept,,"['soir', 'evening']",night,night,night.md,o5r76p7RqEjJ,930007031901427262119,identifier,,,,http://www.wikidata.org/entity/Q575

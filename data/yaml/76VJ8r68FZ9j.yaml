@@ -1,0 +1,22 @@
+metadata:
+  class: Concept
+  description:
+  aliases:
+  label: emotion
+  base_name: emotion
+  filename: emotion.md
+  id: 76VJ8r68FZ9j
+  n_id: 104800918508437772528
+statements:
+  instance_of:
+  subclass_of:
+  described_by_source:
+  identifier:
+    - http://www.wikidata.org/entity/Q9415
+assets:
+  iiif:
+  bibtex: ""
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/concept.png
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/graph/76VJ8r68FZ9j.json
+content:
+  markdown_content: ""

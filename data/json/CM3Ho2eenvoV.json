@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "class": "Concept",
+    "description": null,
+    "aliases": null,
+    "label": "Pulcinella",
+    "base_name": "Pulcinella",
+    "filename": "Pulcinella.md",
+    "id": "CM3Ho2eenvoV",
+    "n_id": 213245743119857453538
+  },
+  "statements": {
+    "instance_of": [
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/an8Ffg9HxUJS",
+        "label": "fictional character"
+      }
+    ],
+    "subclass_of": [
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/96N7PZWiHt4k",
+        "label": "commedia dell'arte"
+      }
+    ],
+    "described_by_source": null,
+    "identifier": [
+      "http://www.wikidata.org/entity/Q1147934"
+    ]
+  }
+}

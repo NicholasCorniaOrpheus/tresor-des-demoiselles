@@ -29,5 +29,5 @@ language:
 based_on:
 form_of_creative_work:
   - "[[barcarolle]]"
-image:
+image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.83_05/IMG20261027140815.jpg
 ---

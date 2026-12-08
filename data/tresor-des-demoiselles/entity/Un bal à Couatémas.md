@@ -31,6 +31,6 @@ language:
 based_on:
 form_of_creative_work:
   - "[[classical dance music]]"
-image:
+image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.83_25/IMG20261028150425.jpg
 ---
 According to [[Women, Pianos, and the Parisian Periodical Press, 1850-1875]], the piece has been written by Juline Poncabaré, rather than Julien as the metadata of [[Biblioteca comunale di Ala]] suggest.

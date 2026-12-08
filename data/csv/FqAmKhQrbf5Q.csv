@@ -1,0 +1,12 @@
+class,label,aliases,description,base_name,filename,id,n_id,property,identifier_value,instance_of_value,instance_of_label,date_of_birth_value,described_by_source_value,date_of_death_value,place_of_birth_value,place_of_death_value,sex_or_gender_value,sex_or_gender_label,occupation_value,occupation_label,related_to_value,related_to_label,member_of_value
+Agent,Edoardo Songozo,,,Edoardo Songozo,Edoardo Songozo.md,FqAmKhQrbf5Q,285337902921998164780,identifier,http://www.wikidata.org/entity/Q534354,,,,,,,,,,,,,,
+Agent,Edoardo Songozo,,,Edoardo Songozo,Edoardo Songozo.md,FqAmKhQrbf5Q,285337902921998164780,instance_of,,https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/TudsDJnQvonk,human,,,,,,,,,,,,
+Agent,Edoardo Songozo,,,Edoardo Songozo,Edoardo Songozo.md,FqAmKhQrbf5Q,285337902921998164780,date_of_birth,,,,1836.0,,,,,,,,,,,
+Agent,Edoardo Songozo,,,Edoardo Songozo,Edoardo Songozo.md,FqAmKhQrbf5Q,285337902921998164780,described_by_source,,,,,,,,,,,,,,,
+Agent,Edoardo Songozo,,,Edoardo Songozo,Edoardo Songozo.md,FqAmKhQrbf5Q,285337902921998164780,date_of_death,,,,,,1920.0,,,,,,,,,
+Agent,Edoardo Songozo,,,Edoardo Songozo,Edoardo Songozo.md,FqAmKhQrbf5Q,285337902921998164780,place_of_birth,,,,,,,,,,,,,,,
+Agent,Edoardo Songozo,,,Edoardo Songozo,Edoardo Songozo.md,FqAmKhQrbf5Q,285337902921998164780,place_of_death,,,,,,,,,,,,,,,
+Agent,Edoardo Songozo,,,Edoardo Songozo,Edoardo Songozo.md,FqAmKhQrbf5Q,285337902921998164780,sex_or_gender,,,,,,,,,https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/hkA3uvTGSDnD,male,,,,,
+Agent,Edoardo Songozo,,,Edoardo Songozo,Edoardo Songozo.md,FqAmKhQrbf5Q,285337902921998164780,occupation,,,,,,,,,,,https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/Tk5wRTQJ7aUs,publisher,,,
+Agent,Edoardo Songozo,,,Edoardo Songozo,Edoardo Songozo.md,FqAmKhQrbf5Q,285337902921998164780,related_to,,,,,,,,,,,,,https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/6QaTc4bLvoLT,"Il tesoro delle famiglie. Giornale bimensile istruttivo, pittoresco, di mode, lavori femminili",
+Agent,Edoardo Songozo,,,Edoardo Songozo,Edoardo Songozo.md,FqAmKhQrbf5Q,285337902921998164780,member_of,,,,,,,,,,,,,,,

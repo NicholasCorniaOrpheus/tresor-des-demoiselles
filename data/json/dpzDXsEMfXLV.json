@@ -1,0 +1,20 @@
+{
+  "metadata": {
+    "class": "Concept",
+    "description": null,
+    "aliases": null,
+    "label": "animal",
+    "base_name": "animal",
+    "filename": "animal.md",
+    "id": "dpzDXsEMfXLV",
+    "n_id": 739266995473725812328
+  },
+  "statements": {
+    "instance_of": null,
+    "subclass_of": null,
+    "described_by_source": null,
+    "identifier": [
+      "http://www.wikidata.org/entity/Q729"
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+metadata:
+  class: Manifestation
+  label: Fugue à 3 parties. J. S. Bach
+  aliases:
+  description:
+  base_name: Fugue à 3 parties. J. S. Bach
+  filename: Fugue à 3 parties. J. S. Bach.md
+  id: jLqXyvLKWhbx
+  n_id: 852890355052230795759
+statements:
+  instance_of:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/PoUD3gvUcVyr
+      label: notated music
+  form_of_creative_work:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/AaYJETu588YH
+      label: fugue
+  contributor:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/nYyhwDGpgbCi
+      role:
+        value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/9Y8pKvFMJST5
+        label: composer
+      label: Johann Sebastian Bach
+  has_version:
+    - permalink: https://strutture-provincia.primo.exlibrisgroup.com/permalink/39SBT_INST/116i12g/alma991005002329706186
+      holding_institution:
+        value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/LXpbq9mb5bNo
+        label: Biblioteca Thun
+      publication_date: 1866
+      publisher:
+        value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/NS7S3TJjbHvU
+        label: Journal des demoiselles
+      place_of_publication:
+        - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/7VQdaj7JW86d
+          label: Paris
+  instrumentation:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8
+      quantity: 1
+      label: piano
+  part_of:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/NS7S3TJjbHvU
+      volume: 34
+      publication_date: 1866
+      label: Journal des demoiselles
+  title:
+    - Fugue à 3 parties
+  based_on:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/bNzqiRywp8Qw
+      label: Prelude and Fugue in C minor, BWV 847
+  has_part:
+  depicts:
+  about:
+  language:
+assets:
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-TN0249_APTN_BibThun_XXI_0605_01/IT-TN0249_APTN_BibThun_XXI_0605_001.jpg
+  local_asset_path: ./assets/IT-TN0249_APTN_BibThun_XXI_0605_01
+  jpg:
+    - IT-TN0249_APTN_BibThun_XXI_0605_001.jpg
+    - IT-TN0249_APTN_BibThun_XXI_0605_002.jpg
+    - IT-TN0249_APTN_BibThun_XXI_0605_003.jpg
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/graph/jLqXyvLKWhbx.json
+content:
+  markdown_content: ""

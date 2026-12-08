@@ -26,6 +26,14 @@
     ],
     "contributor": [
       {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/DKZsTNKXwfwk",
+        "role": {
+          "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/FM6DzoKyNv6j",
+          "label": "dedicatee"
+        },
+        "label": "Adelina Patti"
+      },
+      {
         "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/YbNR26axZDQC",
         "role": {
           "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/9Y8pKvFMJST5",

@@ -1,0 +1,36 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tdd: <https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/> .
+@prefix wdt: <http://wikidata.org/entity/> .
+
+tdd:PfFwbkAMA4Wu-7yoFCkgqrGu5 a rdf:Statement ;
+    rdf:object tdd:GuSrgxhzDCRB ;
+    rdf:predicate wdt:P131 ;
+    rdf:subject tdd:PfFwbkAMA4Wu ;
+    schema:address "Cont S. Paolo, 7" .
+
+tdd:PfFwbkAMA4Wu-C3tVRvWxcA9A a rdf:Statement ;
+    rdf:object tdd:GuSrgxhzDCRB ;
+    rdf:predicate wdt:P131 ;
+    rdf:subject tdd:PfFwbkAMA4Wu ;
+    schema:address "Via St. Vittore 40, Martiri N. 9 (rosso)" .
+
+tdd:PfFwbkAMA4Wu-fnJif8JNCgz2 a rdf:Statement ;
+    rdf:object tdd:GuSrgxhzDCRB ;
+    rdf:predicate wdt:P131 ;
+    rdf:subject tdd:PfFwbkAMA4Wu ;
+    schema:address "Via Pietro Verri, 12" .
+
+tdd:PfFwbkAMA4Wu a rdfs:Resource ;
+    rdfs:label "Giornale delle famiglie" ;
+    dcterms:created "1863" ;
+    dcterms:identifier <https://id.sbn.it/bid/PUV0534697> ;
+    dcterms:type "Organisation" ;
+    wdt:P131 tdd:GuSrgxhzDCRB ;
+    wdt:P17 tdd:VAvBZjyK4s8B ;
+    wdt:P31 tdd:Ue6ZuYvAVpqW ;
+    skos:altLabel "La ricamatrice" .
+

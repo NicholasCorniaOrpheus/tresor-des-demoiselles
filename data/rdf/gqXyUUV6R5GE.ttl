@@ -5,45 +5,47 @@
 @prefix schema: <https://schema.org/> .
 @prefix tdd: <https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/> .
 @prefix wdt: <http://wikidata.org/entity/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-tdd:gqXyUUV6R5GE-2yQ86gCMCDUf a rdf:Statement ;
-    bf:Role tdd:PGagqrY8C5Aa ;
-    rdf:object tdd:crb8sHGULhSY ;
-    rdf:predicate dcterms:contributor ;
-    rdf:subject tdd:gqXyUUV6R5GE .
-
-tdd:gqXyUUV6R5GE-4J546s6EYZXj a rdf:Statement ;
+tdd:gqXyUUV6R5GE-7DNCobVytL4s a rdf:Statement ;
     bf:Role tdd:9Y8pKvFMJST5 ;
     rdf:object tdd:azE7uwfUFGTm ;
     rdf:predicate dcterms:contributor ;
     rdf:subject tdd:gqXyUUV6R5GE .
 
-tdd:gqXyUUV6R5GE-ELaPzaHXyFXr a rdf:Statement ;
+tdd:gqXyUUV6R5GE-BFVwz7fcDxA7 a rdf:Statement ;
     wdt:P1114 "1" ;
     rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
     rdf:predicate wdt:P870 ;
     rdf:subject tdd:gqXyUUV6R5GE .
 
-tdd:gqXyUUV6R5GE-GVYqZF3YjcDz a rdf:Statement ;
-    wdt:P1114 "1" ;
-    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/cyw32uWwiuUQ" ;
-    rdf:predicate wdt:P870 ;
-    rdf:subject tdd:gqXyUUV6R5GE .
-
-tdd:gqXyUUV6R5GE-Hk5J9Avvhr62 a rdf:Statement ;
+tdd:gqXyUUV6R5GE-NA9UDy75h7Lo a rdf:Statement ;
     bf:heldBy tdd:ZrEGPsvHE4pG ;
     wdt:P291 tdd:7VQdaj7JW86d ;
-    rdf:object "N29c82dd4118b4afb8bfc451dff31fbac" ;
+    rdf:object "Nca845752eb2e4275a9f0bc8f70f39ac4" ;
     rdf:predicate wdt:P747 ;
     rdf:subject tdd:gqXyUUV6R5GE ;
     schema:datePublished "1897" ;
     schema:url <https://strutture-provincia.primo.exlibrisgroup.com/permalink/39SBT_INST/116i12g/alma991003112499706186> .
 
-tdd:gqXyUUV6R5GE-ZfocuS9Dpw8k a rdf:Statement ;
+tdd:gqXyUUV6R5GE-Xdg9LMXPY6VH a rdf:Statement ;
+    wdt:P1114 "1" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/cyw32uWwiuUQ" ;
+    rdf:predicate wdt:P870 ;
+    rdf:subject tdd:gqXyUUV6R5GE .
+
+tdd:gqXyUUV6R5GE-bAeRXPB46RYK a rdf:Statement ;
+    bf:Role tdd:PGagqrY8C5Aa ;
+    rdf:object tdd:crb8sHGULhSY ;
+    rdf:predicate dcterms:contributor ;
+    rdf:subject tdd:gqXyUUV6R5GE .
+
+tdd:gqXyUUV6R5GE-izmBaFYAnPrW a rdf:Statement ;
     rdf:object tdd:NS7S3TJjbHvU ;
     rdf:predicate dcterms:isPartOf ;
     rdf:subject tdd:gqXyUUV6R5GE ;
-    schema:datePublished "1897" .
+    schema:datePublished "1897" ;
+    schema:volumeNumber 65 .
 
 tdd:gqXyUUV6R5GE a rdfs:Resource ;
     rdfs:label "Les petits sabots. Chanson bretonne" ;

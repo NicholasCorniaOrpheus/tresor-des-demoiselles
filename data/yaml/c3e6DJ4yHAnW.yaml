@@ -1,0 +1,35 @@
+metadata:
+  class: Agent
+  label: Paul Avy
+  aliases:
+    - Paolo Avy
+  description:
+  base_name: Paul Avy
+  filename: Paul Avy.md
+  id: c3e6DJ4yHAnW
+  n_id: 702211750096336757566
+statements:
+  instance_of:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/TudsDJnQvonk
+      label: human
+  date_of_birth:
+  described_by_source:
+  date_of_death:
+    - value: 1919
+  place_of_birth:
+  place_of_death:
+  sex_or_gender:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/hkA3uvTGSDnD
+      label: male
+  identifier:
+  occupation:
+    - http://www.wikidata.org/entity/Q142406734
+  related_to:
+  member_of:
+assets:
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/agent.png
+  iiif:
+  bibtex: ""
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/graph/c3e6DJ4yHAnW.json
+content:
+  markdown_content: ""

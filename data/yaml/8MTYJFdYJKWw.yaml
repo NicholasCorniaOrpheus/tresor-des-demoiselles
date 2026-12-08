@@ -1,0 +1,22 @@
+metadata:
+  class: Concept
+  description:
+  aliases:
+  label: manuscript
+  base_name: manuscript
+  filename: manuscript.md
+  id: 8MTYJFdYJKWw
+  n_id: 130856193825128329664
+statements:
+  instance_of:
+  subclass_of:
+  described_by_source:
+  identifier:
+    - http://www.wikidata.org/entity/Q87167
+assets:
+  iiif:
+  bibtex: ""
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/concept.png
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/graph/8MTYJFdYJKWw.json
+content:
+  markdown_content: ""

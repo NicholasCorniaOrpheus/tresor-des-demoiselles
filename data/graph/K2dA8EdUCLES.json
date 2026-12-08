@@ -1,0 +1,45 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/K2dA8EdUCLES",
+      "label": "musical work",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/concept.png"
+    },
+    {
+      "id": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/GTLMwxZw8CoM",
+      "label": "Piano Sonata No.4 in E-flat major",
+      "class": "Work",
+      "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/work.png"
+    },
+    {
+      "id": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/bNzqiRywp8Qw",
+      "label": "Prelude and Fugue in C minor, BWV 847",
+      "class": "Work",
+      "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/work.png"
+    },
+    {
+      "id": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/dVY8tjHqxnNd",
+      "label": "Piano Sonata No. 8 Op. 13",
+      "class": "Work",
+      "image": "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/work.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/GTLMwxZw8CoM",
+      "target": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/K2dA8EdUCLES",
+      "property": "instance_of"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/bNzqiRywp8Qw",
+      "target": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/K2dA8EdUCLES",
+      "property": "instance_of"
+    },
+    {
+      "source": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/dVY8tjHqxnNd",
+      "target": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/K2dA8EdUCLES",
+      "property": "instance_of"
+    }
+  ]
+}

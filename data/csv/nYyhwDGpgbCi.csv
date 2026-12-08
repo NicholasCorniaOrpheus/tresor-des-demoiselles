@@ -1,0 +1,12 @@
+class,label,aliases,description,base_name,filename,id,n_id,property,instance_of_value,instance_of_label,date_of_birth_value,described_by_source_value,date_of_death_value,place_of_birth_value,place_of_death_value,sex_or_gender_value,sex_or_gender_label,identifier_value,occupation_value,occupation_label,related_to_value,member_of_value
+Agent,Johann Sebastian Bach,,,Johann Sebastian Bach,Johann Sebastian Bach.md,nYyhwDGpgbCi,919194375378007950109,instance_of,https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/TudsDJnQvonk,human,,,,,,,,,,,,
+Agent,Johann Sebastian Bach,,,Johann Sebastian Bach,Johann Sebastian Bach.md,nYyhwDGpgbCi,919194375378007950109,date_of_birth,,,,,,,,,,,,,,
+Agent,Johann Sebastian Bach,,,Johann Sebastian Bach,Johann Sebastian Bach.md,nYyhwDGpgbCi,919194375378007950109,described_by_source,,,,,,,,,,,,,,
+Agent,Johann Sebastian Bach,,,Johann Sebastian Bach,Johann Sebastian Bach.md,nYyhwDGpgbCi,919194375378007950109,date_of_death,,,,,,,,,,,,,,
+Agent,Johann Sebastian Bach,,,Johann Sebastian Bach,Johann Sebastian Bach.md,nYyhwDGpgbCi,919194375378007950109,place_of_birth,,,,,,,,,,,,,,
+Agent,Johann Sebastian Bach,,,Johann Sebastian Bach,Johann Sebastian Bach.md,nYyhwDGpgbCi,919194375378007950109,place_of_death,,,,,,,,,,,,,,
+Agent,Johann Sebastian Bach,,,Johann Sebastian Bach,Johann Sebastian Bach.md,nYyhwDGpgbCi,919194375378007950109,sex_or_gender,,,,,,,,https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/hkA3uvTGSDnD,male,,,,,
+Agent,Johann Sebastian Bach,,,Johann Sebastian Bach,Johann Sebastian Bach.md,nYyhwDGpgbCi,919194375378007950109,identifier,,,,,,,,,,http://www.wikidata.org/entity/Q1339,,,,
+Agent,Johann Sebastian Bach,,,Johann Sebastian Bach,Johann Sebastian Bach.md,nYyhwDGpgbCi,919194375378007950109,occupation,,,,,,,,,,,https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/9Y8pKvFMJST5,composer,,
+Agent,Johann Sebastian Bach,,,Johann Sebastian Bach,Johann Sebastian Bach.md,nYyhwDGpgbCi,919194375378007950109,related_to,,,,,,,,,,,,,,
+Agent,Johann Sebastian Bach,,,Johann Sebastian Bach,Johann Sebastian Bach.md,nYyhwDGpgbCi,919194375378007950109,member_of,,,,,,,,,,,,,,

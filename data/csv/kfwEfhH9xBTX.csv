@@ -1,0 +1,12 @@
+class,label,aliases,description,base_name,filename,id,n_id,property,instance_of_value,instance_of_label,date_of_birth_value,described_by_source_value,date_of_death_value,place_of_birth_value,place_of_death_value,sex_or_gender_value,sex_or_gender_label,identifier_value,occupation_value,occupation_label,related_to_value,member_of_value
+Agent,Luigi De Biasi,['Luigi Biasi'],,Luigi De Biasi,Luigi De Biasi.md,kfwEfhH9xBTX,880441067083101320183,instance_of,https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/TudsDJnQvonk,human,,,,,,,,,,,,
+Agent,Luigi De Biasi,['Luigi Biasi'],,Luigi De Biasi,Luigi De Biasi.md,kfwEfhH9xBTX,880441067083101320183,date_of_birth,,,,,,,,,,,,,,
+Agent,Luigi De Biasi,['Luigi Biasi'],,Luigi De Biasi,Luigi De Biasi.md,kfwEfhH9xBTX,880441067083101320183,described_by_source,,,,,,,,,,,,,,
+Agent,Luigi De Biasi,['Luigi Biasi'],,Luigi De Biasi,Luigi De Biasi.md,kfwEfhH9xBTX,880441067083101320183,date_of_death,,,,,,,,,,,,,,
+Agent,Luigi De Biasi,['Luigi Biasi'],,Luigi De Biasi,Luigi De Biasi.md,kfwEfhH9xBTX,880441067083101320183,place_of_birth,,,,,,,,,,,,,,
+Agent,Luigi De Biasi,['Luigi Biasi'],,Luigi De Biasi,Luigi De Biasi.md,kfwEfhH9xBTX,880441067083101320183,place_of_death,,,,,,,,,,,,,,
+Agent,Luigi De Biasi,['Luigi Biasi'],,Luigi De Biasi,Luigi De Biasi.md,kfwEfhH9xBTX,880441067083101320183,sex_or_gender,,,,,,,,https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/hkA3uvTGSDnD,male,,,,,
+Agent,Luigi De Biasi,['Luigi Biasi'],,Luigi De Biasi,Luigi De Biasi.md,kfwEfhH9xBTX,880441067083101320183,identifier,,,,,,,,,,https://rism.online/people/40203373,,,,
+Agent,Luigi De Biasi,['Luigi Biasi'],,Luigi De Biasi,Luigi De Biasi.md,kfwEfhH9xBTX,880441067083101320183,occupation,,,,,,,,,,,https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/9Y8pKvFMJST5,composer,,
+Agent,Luigi De Biasi,['Luigi Biasi'],,Luigi De Biasi,Luigi De Biasi.md,kfwEfhH9xBTX,880441067083101320183,related_to,,,,,,,,,,,,,,
+Agent,Luigi De Biasi,['Luigi Biasi'],,Luigi De Biasi,Luigi De Biasi.md,kfwEfhH9xBTX,880441067083101320183,member_of,,,,,,,,,,,,,,

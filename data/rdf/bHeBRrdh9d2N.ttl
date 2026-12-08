@@ -7,51 +7,51 @@
 @prefix wdt: <http://wikidata.org/entity/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-tdd:bHeBRrdh9d2N-9iH7sEaGzk2D a rdf:Statement ;
+tdd:bHeBRrdh9d2N-38WDKFCfA32N a rdf:Statement ;
+    bf:Role tdd:Mgp8YUwRv3Jz ;
+    rdf:object tdd:2jgpRvqzUYNF ;
+    rdf:predicate dcterms:contributor ;
+    rdf:subject tdd:bHeBRrdh9d2N .
+
+tdd:bHeBRrdh9d2N-5XckfSk952Vw a rdf:Statement ;
+    wdt:P1114 "1" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/XydSWTaz2cRs" ;
+    rdf:predicate wdt:P870 ;
+    rdf:subject tdd:bHeBRrdh9d2N .
+
+tdd:bHeBRrdh9d2N-A3WjphSUGafb a rdf:Statement ;
+    bf:Role tdd:9Y8pKvFMJST5 ;
+    rdf:object tdd:4cmvbqajFNRE ;
+    rdf:predicate dcterms:contributor ;
+    rdf:subject tdd:bHeBRrdh9d2N .
+
+tdd:bHeBRrdh9d2N-Lbi56yzW6xLE a rdf:Statement ;
+    wdt:P1114 "2" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/cyw32uWwiuUQ" ;
+    rdf:predicate wdt:P870 ;
+    rdf:subject tdd:bHeBRrdh9d2N .
+
+tdd:bHeBRrdh9d2N-MxU42AG3uDqn a rdf:Statement ;
+    bf:heldBy tdd:RYU7rRDeh5zs ;
+    wdt:P291 tdd:7VQdaj7JW86d ;
+    rdf:object "N152e48aeded3493ab76ff064ee4a9dc7" ;
+    rdf:predicate wdt:P747 ;
+    rdf:subject tdd:bHeBRrdh9d2N ;
+    schema:datePublished "1861" ;
+    schema:url <https://anet.be/record/ap/opacap/c:lvd:13208499> .
+
+tdd:bHeBRrdh9d2N-dpph27obNoFd a rdf:Statement ;
     rdf:object tdd:HuT8aF2rGmzB ;
     rdf:predicate dcterms:isPartOf ;
     rdf:subject tdd:bHeBRrdh9d2N ;
     schema:datePublished "1861" ;
     schema:volumeNumber 18 .
 
-tdd:bHeBRrdh9d2N-DiAZMdWNfiuQ a rdf:Statement ;
-    bf:Role tdd:Mgp8YUwRv3Jz ;
-    rdf:object tdd:2jgpRvqzUYNF ;
-    rdf:predicate dcterms:contributor ;
-    rdf:subject tdd:bHeBRrdh9d2N .
-
-tdd:bHeBRrdh9d2N-Ep2yJZensCY3 a rdf:Statement ;
-    bf:Role tdd:9Y8pKvFMJST5 ;
-    rdf:object tdd:4cmvbqajFNRE ;
-    rdf:predicate dcterms:contributor ;
-    rdf:subject tdd:bHeBRrdh9d2N .
-
-tdd:bHeBRrdh9d2N-HGwsQ65M8xbR a rdf:Statement ;
+tdd:bHeBRrdh9d2N-hnduzvFomoyN a rdf:Statement ;
     wdt:P1114 "1" ;
     rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
     rdf:predicate wdt:P870 ;
     rdf:subject tdd:bHeBRrdh9d2N .
-
-tdd:bHeBRrdh9d2N-QexeX7eqox9T a rdf:Statement ;
-    wdt:P1114 "1" ;
-    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/XydSWTaz2cRs" ;
-    rdf:predicate wdt:P870 ;
-    rdf:subject tdd:bHeBRrdh9d2N .
-
-tdd:bHeBRrdh9d2N-RC6ZNAcmgatu a rdf:Statement ;
-    wdt:P1114 "2" ;
-    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/cyw32uWwiuUQ" ;
-    rdf:predicate wdt:P870 ;
-    rdf:subject tdd:bHeBRrdh9d2N .
-
-tdd:bHeBRrdh9d2N-mucjuuBYVoE3 a rdf:Statement ;
-    bf:heldBy tdd:RYU7rRDeh5zs ;
-    wdt:P291 tdd:7VQdaj7JW86d ;
-    rdf:object "N36c7e8cebac14886be43680206008aad" ;
-    rdf:predicate wdt:P747 ;
-    rdf:subject tdd:bHeBRrdh9d2N ;
-    schema:datePublished "1861" ;
-    schema:url <https://anet.be/record/ap/opacap/c:lvd:13208499> .
 
 tdd:bHeBRrdh9d2N a rdfs:Resource ;
     rdfs:label "Marianne. Opéra-comique en un acte" ;

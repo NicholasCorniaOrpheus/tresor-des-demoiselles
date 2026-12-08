@@ -1,0 +1,5 @@
+class,description,aliases,label,base_name,filename,id,n_id,property,instance_of_value,subclass_of_value,subclass_of_label,described_by_source_value,identifier_value
+Concept,,['printemps'],spring season,spring season,spring season.md,aGuSqY7GXiRM,665743954989498734320,instance_of,,,,,
+Concept,,['printemps'],spring season,spring season,spring season.md,aGuSqY7GXiRM,665743954989498734320,subclass_of,,https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/8vRCdiKDq32K,season,,
+Concept,,['printemps'],spring season,spring season,spring season.md,aGuSqY7GXiRM,665743954989498734320,described_by_source,,,,,
+Concept,,['printemps'],spring season,spring season,spring season.md,aGuSqY7GXiRM,665743954989498734320,identifier,,,,,http://www.wikidata.org/entity/Q1312

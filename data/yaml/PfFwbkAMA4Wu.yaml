@@ -1,0 +1,46 @@
+metadata:
+  class: Organisation
+  label: Giornale delle famiglie
+  aliases:
+    - La ricamatrice
+  description:
+  base_name: Giornale delle famiglie
+  filename: Giornale delle famiglie.md
+  id: PfFwbkAMA4Wu
+  n_id: 446837671725634380051
+statements:
+  instance_of:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/Ue6ZuYvAVpqW
+      label: periodical
+  described_by_source:
+  inception:
+    - value: 1863
+  location:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/GuSrgxhzDCRB
+      address: Cont S. Paolo, 7
+      label: Milano
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/GuSrgxhzDCRB
+      address: Via Pietro Verri, 12
+      label: Milano
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/GuSrgxhzDCRB
+      address: Via St. Vittore 40, Martiri N. 9 (rosso)
+      label: Milano
+  dissolved:
+  contributor:
+  official_website:
+  identifier:
+    - https://id.sbn.it/bid/PUV0534697
+  country:
+    - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/VAvBZjyK4s8B
+      label: Italy
+  member:
+assets:
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/organisation.png
+  iiif:
+  bibtex: ""
+  graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/graph/PfFwbkAMA4Wu.json
+content:
+  markdown_content: |-
+    Possible Italian reprint of [Journal des demoiselles](https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/NS7S3TJjbHvU). We could not find information about the periodical, having its first issues in the 1860s. 
+
+    A periodical with a similar name, called [_Corrier delle dame e Giornale delle famiglie ruiniti_](https://id.sbn.it/bid/CFI0711925) has been published in 1874.

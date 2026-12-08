@@ -22,12 +22,14 @@ instrumentation:
   - value: "[[piano]]"
     quantity: 1
 depicts:
+  - "[[Pulcinella]]"
 about:
+  - "[[commedia dell'arte]]"
 language:
 based_on:
 form_of_creative_work:
   - "[[polka]]"
-image:
+image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.83_04/IMG20261027140739.jpg
 ---
 
 This piece is attributed to _M.me L. Lacombe_: it might refer to a daughter of family member of [[Louis Lacombe]], or his wife [[Andrée Favel]].

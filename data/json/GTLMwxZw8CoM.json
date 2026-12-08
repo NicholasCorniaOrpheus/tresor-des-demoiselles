@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "class": "Work",
+    "description": null,
+    "aliases": null,
+    "label": "Piano Sonata No.4 in E-flat major",
+    "base_name": "Piano Sonata No.4 in E-flat major",
+    "filename": "Piano Sonata No.4 in E-flat major.md",
+    "id": "GTLMwxZw8CoM",
+    "n_id": 298069980738991897699
+  },
+  "statements": {
+    "instance_of": [
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/K2dA8EdUCLES",
+        "label": "musical work"
+      }
+    ],
+    "subclass_of": null,
+    "described_by_source": null,
+    "identifier": [
+      "http://www.wikidata.org/entity/Q3964687"
+    ],
+    "form_of_creative_work": [
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/5GQCpP8JBfZH",
+        "label": "piano sonata"
+      }
+    ],
+    "contributor": [
+      {
+        "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/V8FvqpV6QvB7",
+        "role": {
+          "value": "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/9Y8pKvFMJST5",
+          "label": "composer"
+        },
+        "label": "Wolfgang Amadeus Mozart"
+      }
+    ],
+    "based_on": null
+  }
+}

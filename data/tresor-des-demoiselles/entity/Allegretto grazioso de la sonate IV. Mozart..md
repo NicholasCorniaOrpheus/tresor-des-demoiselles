@@ -14,7 +14,7 @@ contributor:
   - value: "[[Wolfgang Amadeus Mozart]]"
     role: "[[composer]]"
 has_version:
-  - permalink: https://strutture-provincia.primo.exlibrisgroup.com/permalink/39SBT_INST/116i12g/alma991012402209706186
+  - permalink: https://strutture-provincia.primo.exlibrisgroup.com/permalink/39SBT_INST/116i12g/alma991012400279706186
     holding_institution: "[[Biblioteca comunale di Ala]]"
     place_of_publication:
       - "[[Paris]]"
@@ -28,6 +28,6 @@ about:
 language:
 based_on:
 form_of_creative_work:
-  - "[[piano sonata]]]"
-image:
+  - "[[piano sonata]]"
+image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.83_06/IMG20261027140840.jpg
 ---

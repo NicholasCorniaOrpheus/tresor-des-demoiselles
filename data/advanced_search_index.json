@@ -20,16 +20,16 @@
                 "1836-01-01"
             ],
             "contributor": [
-                "C.A. Boulanger",
-                "Joseph Vimeux"
+                "Joseph Vimeux",
+                "C.A. Boulanger"
             ],
             "holding institution": [
                 "Munich Digitization Center"
             ],
             "instrumentation": [
-                "voice",
                 "piano",
-                "guitar"
+                "guitar",
+                "voice"
             ],
             "language": [
                 "French"
@@ -59,6 +59,22 @@
             "instance of": [
                 "city"
             ],
+            "image": [
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/place.png"
+            ]
+        }
+    },
+    {
+        "location": "/entity/mWcjs7qBc7AF",
+        "properties": {
+            "label": [
+                "Spain"
+            ],
+            "class": [
+                "Place"
+            ],
+            "aliases": [],
+            "description": [],
             "image": [
                 "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/place.png"
             ]
@@ -186,12 +202,12 @@
                 1878
             ],
             "contributor": [
-                "Paul Dubourg",
-                "Victor Massé"
+                "Victor Massé",
+                "Paul Dubourg"
             ],
             "holding institution": [
-                "Bibliothèque nationale de France",
-                "Royal Conservatory of Brussels"
+                "Royal Conservatory of Brussels",
+                "Bibliothèque nationale de France"
             ],
             "instrumentation": [
                 "piano"
@@ -203,8 +219,8 @@
                 "Paris"
             ],
             "form of creative work": [
-                "chamber opera",
-                "operetta"
+                "operetta",
+                "chamber opera"
             ],
             "image": [
                 "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/manifestation.png"
@@ -215,8 +231,8 @@
         "location": "/entity/3TDUkEVUgc6F",
         "properties": {
             "label": [
-                "La fée aux roses : paroles de Mrs Scribe et de St Georges ; musique de F. Halévy",
-                "La fée aux roses. Musique de F. Halévy"
+                "La fée aux roses. Musique de F. Halévy",
+                "La fée aux roses : paroles de Mrs Scribe et de St Georges ; musique de F. Halévy"
             ],
             "class": [
                 "Manifestation"
@@ -236,8 +252,8 @@
                 "Royal Conservatory of Brussels"
             ],
             "instrumentation": [
-                "voice",
-                "piano"
+                "piano",
+                "voice"
             ],
             "language": [
                 "French"
@@ -308,11 +324,79 @@
         }
     },
     {
+        "location": "/entity/2AJ3QYXxutef",
+        "properties": {
+            "label": [
+                "Rimembranze del Cairo. Quadriglie di Luigi Biasi"
+            ],
+            "class": [
+                "Manifestation"
+            ],
+            "aliases": [],
+            "description": [],
+            "instance of": [
+                "notated music"
+            ],
+            "part of": [
+                "Giornale delle famiglie"
+            ],
+            "contributor": [
+                "Luigi De Biasi"
+            ],
+            "holding institution": [
+                "Biblioteca comunale di Ala"
+            ],
+            "instrumentation": [
+                "piano"
+            ],
+            "place": [
+                "Milano"
+            ],
+            "about": [
+                "exoticism"
+            ],
+            "form of creative work": [
+                "quadrille"
+            ],
+            "image": [
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.100_02/IMG20261109090800.jpg"
+            ]
+        }
+    },
+    {
+        "location": "/entity/hYRgZy27mqek",
+        "properties": {
+            "label": [
+                "Le ore casalinghe. Giornale mensile per le signore e per le fanciulle"
+            ],
+            "class": [
+                "Organisation"
+            ],
+            "aliases": [
+                "Giornale delle fanciulle e toeletta dei fanciulli"
+            ],
+            "description": [],
+            "instance of": [
+                "periodical"
+            ],
+            "date": [
+                1851
+            ],
+            "place": [
+                "Milano",
+                "Italy"
+            ],
+            "image": [
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/organisation.png"
+            ]
+        }
+    },
+    {
         "location": "/entity/MngB2vLHBvt6",
         "properties": {
             "label": [
-                "Le carnaval au pensionnat. Quadrille",
-                "Le carnaval au pensionnat : quadrille / J. B. Tolbecque"
+                "Le carnaval au pensionnat : quadrille / J. B. Tolbecque",
+                "Le carnaval au pensionnat. Quadrille"
             ],
             "class": [
                 "Manifestation"
@@ -341,6 +425,63 @@
             ],
             "image": [
                 "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/RCB-CR-02772_23/CR-02772_23_001.jpg"
+            ]
+        }
+    },
+    {
+        "location": "/entity/XmzTbvBfRm5A",
+        "properties": {
+            "label": [
+                "Lucia. Scottisch di R. Negri",
+                "Lugia : scottisch di R. Negri"
+            ],
+            "class": [
+                "Manifestation"
+            ],
+            "aliases": [
+                "Lugia. Scottisch di R. Negri"
+            ],
+            "description": [],
+            "instance of": [
+                "notated music",
+                "manuscript"
+            ],
+            "holding institution": [
+                "Biblioteca comunale di Ala"
+            ],
+            "instrumentation": [
+                "piano"
+            ],
+            "form of creative work": [
+                "schottische"
+            ],
+            "image": [
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.100_08/IMG20261109091611.jpg"
+            ]
+        }
+    },
+    {
+        "location": "/entity/FqAmKhQrbf5Q",
+        "properties": {
+            "label": [
+                "Edoardo Songozo"
+            ],
+            "class": [
+                "Agent"
+            ],
+            "aliases": [],
+            "description": [],
+            "instance of": [
+                "human"
+            ],
+            "gender": [
+                "male"
+            ],
+            "occupation": [
+                "publisher"
+            ],
+            "image": [
+                "https://upload.wikimedia.org/wikipedia/commons/6/6b/Karikatuur_getekend_door_Enrico_Caruso%2C_Enrico_Caruso%2C_1906_%26_1909%2C_Universiteitsbibliotheek_Gent%2C910000094265_2018_0014_AC_%28cropped%29.jpg?utm_source=www.wikidata.org&utm_campaign=imageinfo&utm_content=original"
             ]
         }
     },
@@ -389,8 +530,8 @@
             ],
             "date": [],
             "contributor": [
-                "Abonnés du Journal des Demoiselles",
-                "Achille Decombes"
+                "Achille Decombes",
+                "Abonnés du Journal des Demoiselles"
             ],
             "holding institution": [
                 "Royal Conservatory of Brussels"
@@ -472,8 +613,8 @@
                 "Place"
             ],
             "aliases": [
-                "Parijs",
-                "Parigi"
+                "Parigi",
+                "Parijs"
             ],
             "description": [],
             "instance of": [
@@ -584,8 +725,8 @@
                 "Orpheus Instituut"
             ],
             "instrumentation": [
-                "voice",
-                "piano"
+                "piano",
+                "voice"
             ],
             "language": [
                 "French"
@@ -628,8 +769,8 @@
                 "Royal Conservatory of Antwerp"
             ],
             "instrumentation": [
-                "voice",
-                "piano"
+                "piano",
+                "voice"
             ],
             "language": [
                 "French"
@@ -674,8 +815,8 @@
                 "Hortense Wild"
             ],
             "holding institution": [
-                "Bibliothèque nationale de France",
-                "Royal Conservatory of Brussels"
+                "Royal Conservatory of Brussels",
+                "Bibliothèque nationale de France"
             ],
             "instrumentation": [
                 "piano"
@@ -738,6 +879,24 @@
         }
     },
     {
+        "location": "/entity/aGuSqY7GXiRM",
+        "properties": {
+            "label": [
+                "spring season"
+            ],
+            "class": [
+                "Concept"
+            ],
+            "aliases": [
+                "printemps"
+            ],
+            "description": [],
+            "image": [
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/concept.png"
+            ]
+        }
+    },
+    {
         "location": "/entity/ZfmKav6XRoha",
         "properties": {
             "label": [
@@ -763,6 +922,22 @@
         }
     },
     {
+        "location": "/entity/76VJ8r68FZ9j",
+        "properties": {
+            "label": [
+                "emotion"
+            ],
+            "class": [
+                "Concept"
+            ],
+            "aliases": [],
+            "description": [],
+            "image": [
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/concept.png"
+            ]
+        }
+    },
+    {
         "location": "/entity/WHdDug4Xwv3G",
         "properties": {
             "label": [
@@ -778,6 +953,27 @@
             ],
             "image": [
                 "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/concept.png"
+            ]
+        }
+    },
+    {
+        "location": "/entity/GuSrgxhzDCRB",
+        "properties": {
+            "label": [
+                "Milano"
+            ],
+            "class": [
+                "Place"
+            ],
+            "aliases": [
+                "Milan"
+            ],
+            "description": [],
+            "place": [
+                "Italy"
+            ],
+            "image": [
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/place.png"
             ]
         }
     },
@@ -965,8 +1161,8 @@
         "location": "/entity/2hgUsD4tB9J5",
         "properties": {
             "label": [
-                "Une larme : mélodie sympathique variée ; extrait de l'Oasis de l'étude / par A. Scard",
-                "Une larme. Mélodie sympathique variée"
+                "Une larme. Mélodie sympathique variée",
+                "Une larme : mélodie sympathique variée ; extrait de l'Oasis de l'étude / par A. Scard"
             ],
             "class": [
                 "Manifestation"
@@ -1022,8 +1218,8 @@
                 "Journal des demoiselles"
             ],
             "date": [
-                "1868-03",
-                1868
+                1868,
+                "1868-03"
             ],
             "contributor": [
                 "Wolfgang Amadeus Mozart"
@@ -1037,8 +1233,11 @@
             "place": [
                 "Paris"
             ],
+            "form of creative work": [
+                "piano sonata"
+            ],
             "image": [
-                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/manifestation.png"
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.83_06/IMG20261027140840.jpg"
             ]
         }
     },
@@ -1161,8 +1360,8 @@
         "location": "/entity/38NfsimmXazi",
         "properties": {
             "label": [
-                "La fille du golfe. Opéra-comique en un acte",
-                "Frère et soeur : opera comique et un acte"
+                "Frère et soeur : opera comique et un acte",
+                "La fille du golfe. Opéra-comique en un acte"
             ],
             "class": [
                 "Manifestation"
@@ -1186,8 +1385,8 @@
                 "Royal Conservatory of Antwerp"
             ],
             "instrumentation": [
-                "voice",
                 "piano",
+                "voice",
                 "choir"
             ],
             "language": [
@@ -1202,6 +1401,31 @@
             ],
             "image": [
                 "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/RCA-14016062/RCA-14016062_001.jpg"
+            ]
+        }
+    },
+    {
+        "location": "/entity/GTLMwxZw8CoM",
+        "properties": {
+            "label": [
+                "Piano Sonata No.4 in E-flat major"
+            ],
+            "class": [
+                "Work"
+            ],
+            "aliases": [],
+            "description": [],
+            "instance of": [
+                "musical work"
+            ],
+            "contributor": [
+                "Wolfgang Amadeus Mozart"
+            ],
+            "form of creative work": [
+                "piano sonata"
+            ],
+            "image": [
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/work.png"
             ]
         }
     },
@@ -1223,6 +1447,31 @@
             ],
             "image": [
                 "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/concept.png"
+            ]
+        }
+    },
+    {
+        "location": "/entity/DNbjhdepJFTd",
+        "properties": {
+            "label": [
+                "Carolina Arienti Lattanzi"
+            ],
+            "class": [
+                "Agent"
+            ],
+            "aliases": [],
+            "description": [],
+            "instance of": [
+                "human"
+            ],
+            "gender": [
+                "female"
+            ],
+            "occupation": [
+                "editor"
+            ],
+            "image": [
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/agent.png"
             ]
         }
     },
@@ -1348,20 +1597,20 @@
                 "Édouard Plouvier"
             ],
             "holding institution": [
-                "Royal Conservatory of Antwerp",
                 "Royal Conservatory of Brussels",
+                "Royal Conservatory of Antwerp",
                 "Orpheus Instituut"
             ],
             "instrumentation": [
-                "voice",
-                "piano"
+                "piano",
+                "voice"
             ],
             "language": [
                 "French"
             ],
             "place": [
-                "Brussels",
-                "Ghent"
+                "Ghent",
+                "Brussels"
             ],
             "form of creative work": [
                 "duet"
@@ -1381,8 +1630,8 @@
                 "Concept"
             ],
             "aliases": [
-                "ca.",
-                "c."
+                "c.",
+                "ca."
             ],
             "description": [],
             "instance of": [
@@ -1449,8 +1698,8 @@
                 "piano"
             ],
             "place": [
-                "Brussels",
-                "Paris"
+                "Paris",
+                "Brussels"
             ],
             "form of creative work": [
                 "quadrille"
@@ -1489,8 +1738,8 @@
         "location": "/entity/dU5eoh4wTxV8",
         "properties": {
             "label": [
-                "Zeffiretto. Barcarolle",
-                "Zeffiretto : barcarolle par M.me Caroline De S.te Croix."
+                "Zeffiretto : barcarolle par M.me Caroline De S.te Croix.",
+                "Zeffiretto. Barcarolle"
             ],
             "class": [
                 "Manifestation"
@@ -1504,8 +1753,8 @@
                 "Journal des demoiselles"
             ],
             "date": [
-                "1868-03",
-                1868
+                1868,
+                "1868-03"
             ],
             "contributor": [
                 "Caroline de Saint-Croix"
@@ -1523,7 +1772,7 @@
                 "barcarolle"
             ],
             "image": [
-                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/manifestation.png"
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.83_05/IMG20261027140815.jpg"
             ]
         }
     },
@@ -1597,15 +1846,15 @@
                 1861
             ],
             "contributor": [
-                "Augustin Challamel",
-                "François Bazin"
+                "François Bazin",
+                "Augustin Challamel"
             ],
             "holding institution": [
                 "Royal Conservatory of Antwerp"
             ],
             "instrumentation": [
-                "voice",
                 "piano",
+                "voice",
                 "choir"
             ],
             "language": [
@@ -1645,7 +1894,8 @@
                 1868
             ],
             "contributor": [
-                "Jules ten Brink"
+                "Jules ten Brink",
+                "Adelina Patti"
             ],
             "holding institution": [
                 "Biblioteca comunale di Ala"
@@ -1663,7 +1913,33 @@
                 "waltz"
             ],
             "image": [
-                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/manifestation.png"
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.83_13/IMG20261027141519.jpg"
+            ]
+        }
+    },
+    {
+        "location": "/entity/exPMVYFSrnT4",
+        "properties": {
+            "label": [
+                "Corriere delle dame"
+            ],
+            "class": [
+                "Organisation"
+            ],
+            "aliases": [],
+            "description": [],
+            "date": [
+                1804
+            ],
+            "contributor": [
+                "Giuditta Rezzonico Lampugnani"
+            ],
+            "place": [
+                "Milano",
+                "Italy"
+            ],
+            "image": [
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/organisation.png"
             ]
         }
     },
@@ -1691,8 +1967,8 @@
                 "1859-01-01"
             ],
             "contributor": [
-                "François Desterbecq",
-                "Louise Jeanne Cécile Ruelens"
+                "Louise Jeanne Cécile Ruelens",
+                "François Desterbecq"
             ],
             "language": [
                 "French"
@@ -1758,8 +2034,8 @@
                 "Journal des demoiselles"
             ],
             "date": [
-                "1863-07",
-                1863
+                1863,
+                "1863-07"
             ],
             "contributor": [
                 "Charles Delisle",
@@ -1811,22 +2087,22 @@
                 "Frédéric de Courcy"
             ],
             "holding institution": [
-                "Bibliothèque nationale de France",
-                "Royal Conservatory of Antwerp",
                 "Royal Conservatory of Brussels",
-                "Orpheus Instituut"
+                "Royal Conservatory of Antwerp",
+                "Orpheus Instituut",
+                "Bibliothèque nationale de France"
             ],
             "instrumentation": [
-                "voice",
-                "piano"
+                "piano",
+                "voice"
             ],
             "language": [
                 "French"
             ],
             "place": [
-                "Brussels",
                 "Paris",
-                "Ghent"
+                "Ghent",
+                "Brussels"
             ],
             "form of creative work": [
                 "song"
@@ -1881,8 +2157,8 @@
                 "male"
             ],
             "occupation": [
-                "poet",
-                "lyricist"
+                "lyricist",
+                "poet"
             ],
             "image": [
                 "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/agent.png"
@@ -1918,8 +2194,8 @@
                 "Royal Conservatory of Brussels"
             ],
             "instrumentation": [
-                "voice",
-                "piano"
+                "piano",
+                "voice"
             ],
             "language": [
                 "French"
@@ -1975,8 +2251,8 @@
                 "male"
             ],
             "occupation": [
-                "composer",
-                "writer"
+                "writer",
+                "composer"
             ],
             "image": [
                 "https://upload.wikimedia.org/wikipedia/commons/6/60/Jean-Baptiste_Weckerlin_par_Truchelut.png"
@@ -2075,8 +2351,8 @@
         "location": "/entity/iRikf9ADyHgY",
         "properties": {
             "label": [
-                "Le printemps. Rondeau",
-                "Le printemps : rondeau paroles de Paul Dubourg ; musique de Nicolini."
+                "Le printemps : rondeau paroles de Paul Dubourg ; musique de Nicolini.",
+                "Le printemps. Rondeau"
             ],
             "class": [
                 "Manifestation"
@@ -2103,6 +2379,9 @@
             "instrumentation": [
                 "piano"
             ],
+            "language": [
+                "French"
+            ],
             "place": [
                 "Paris"
             ],
@@ -2110,7 +2389,7 @@
                 "rondeau"
             ],
             "image": [
-                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/manifestation.png"
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.83_17/IMG20261028145632.jpg"
             ]
         }
     },
@@ -2223,8 +2502,8 @@
         "location": "/entity/YuGFQRG8bw4Y",
         "properties": {
             "label": [
-                "Ondine / par H. Wild",
-                "Ondine"
+                "Ondine",
+                "Ondine / par H. Wild"
             ],
             "class": [
                 "Manifestation"
@@ -2278,27 +2557,27 @@
                 "notated music"
             ],
             "part of": [
-                "Magasin des demoiselles",
-                "Trésor des demoiselles"
+                "Trésor des demoiselles",
+                "Magasin des demoiselles"
             ],
             "date": [
-                "1862-01-01",
-                "1852-01-01"
+                "1852-01-01",
+                "1862-01-01"
             ],
             "contributor": [
                 "Friedrich Burgmüller"
             ],
             "holding institution": [
-                "Bibliothèque nationale de France",
                 "Royal Conservatory of Antwerp",
-                "Orpheus Instituut"
+                "Orpheus Instituut",
+                "Bibliothèque nationale de France"
             ],
             "instrumentation": [
                 "piano"
             ],
             "place": [
-                "Brussels",
-                "Paris"
+                "Paris",
+                "Brussels"
             ],
             "based_on": [
                 "Le Carillonneur de Bruges"
@@ -2315,8 +2594,8 @@
         "location": "/entity/R7b4nrbTGyCv",
         "properties": {
             "label": [
-                "Frère et soeur : opera comique et un acte",
-                "Frère et soeur. Opera comique et un acte"
+                "Frère et soeur. Opera comique et un acte",
+                "Frère et soeur : opera comique et un acte"
             ],
             "class": [
                 "Manifestation"
@@ -2340,8 +2619,8 @@
                 "Royal Conservatory of Antwerp"
             ],
             "instrumentation": [
-                "voice",
                 "piano",
+                "voice",
                 "choir"
             ],
             "language": [
@@ -2351,8 +2630,8 @@
                 "Paris"
             ],
             "form of creative work": [
-                "chamber opera",
-                "operetta"
+                "operetta",
+                "chamber opera"
             ],
             "image": [
                 "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/RCA-13225458/RCA-13225458_001.jpg"
@@ -2378,12 +2657,12 @@
                 "Journal des demoiselles"
             ],
             "date": [
-                "1869-09",
-                1869
+                1869,
+                "1869-09"
             ],
             "contributor": [
-                "Charles Chaulieu",
-                "Marie Dark"
+                "Marie Dark",
+                "Charles Chaulieu"
             ],
             "holding institution": [
                 "Biblioteca comunale di Ala"
@@ -2398,7 +2677,7 @@
                 "waltz"
             ],
             "image": [
-                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/manifestation.png"
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.83_21/IMG20261028150221.jpg"
             ]
         }
     },
@@ -2535,6 +2814,22 @@
         }
     },
     {
+        "location": "/entity/96N7PZWiHt4k",
+        "properties": {
+            "label": [
+                "commedia dell'arte"
+            ],
+            "class": [
+                "Concept"
+            ],
+            "aliases": [],
+            "description": [],
+            "image": [
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/concept.png"
+            ]
+        }
+    },
+    {
         "location": "/entity/MBm7WVmvSg7a",
         "properties": {
             "label": [
@@ -2547,6 +2842,29 @@
             "description": [],
             "image": [
                 "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/concept.png"
+            ]
+        }
+    },
+    {
+        "location": "/entity/DeXxTRM6Fjcc",
+        "properties": {
+            "label": [
+                "Biblioteca italiana delle Donne"
+            ],
+            "class": [
+                "Organisation"
+            ],
+            "aliases": [],
+            "description": [],
+            "instance of": [
+                "public library"
+            ],
+            "place": [
+                "Bologna",
+                "Italy"
+            ],
+            "image": [
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/organisation.png"
             ]
         }
     },
@@ -2624,8 +2942,8 @@
                 "Journal des demoiselles"
             ],
             "contributor": [
-                "Hortense Wild",
-                "Eliza Henrietta Sartoris-de L'Aigle"
+                "Eliza Henrietta Sartoris-de L'Aigle",
+                "Hortense Wild"
             ],
             "holding institution": [
                 "Royal Conservatory of Brussels"
@@ -2813,7 +3131,23 @@
                 "waltz"
             ],
             "image": [
-                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/manifestation.png"
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.83_03/IMG20261027140649.jpg"
+            ]
+        }
+    },
+    {
+        "location": "/entity/dpzDXsEMfXLV",
+        "properties": {
+            "label": [
+                "animal"
+            ],
+            "class": [
+                "Concept"
+            ],
+            "aliases": [],
+            "description": [],
+            "image": [
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/concept.png"
             ]
         }
     },
@@ -2880,8 +3214,8 @@
                 "periodical"
             ],
             "contributor": [
-                "François Desterbecq",
-                "Louise Jeanne Cécile Ruelens"
+                "Louise Jeanne Cécile Ruelens",
+                "François Desterbecq"
             ],
             "place": [
                 "Brussels",
@@ -3129,7 +3463,7 @@
                 "polka"
             ],
             "image": [
-                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/manifestation.png"
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.83_11/IMG20261027141427.jpg"
             ]
         }
     },
@@ -3152,8 +3486,8 @@
                 "Journal des demoiselles"
             ],
             "date": [
-                "1863-07",
-                1863
+                1863,
+                "1863-07"
             ],
             "contributor": [
                 "Wojciech Sowiński"
@@ -3162,8 +3496,8 @@
                 "Municipal Library of Trento"
             ],
             "instrumentation": [
-                "voice",
-                "piano"
+                "piano",
+                "voice"
             ],
             "language": [
                 "French"
@@ -3172,14 +3506,14 @@
                 "Paris"
             ],
             "about": [
-                "folklore",
-                "Poland"
+                "Poland",
+                "folklore"
             ],
             "form of creative work": [
                 "religious chant"
             ],
             "image": [
-                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/manifestation.png"
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/BCTN_M941_ZZ/BCTN_M941_0001R.jpg"
             ]
         }
     },
@@ -3323,8 +3657,8 @@
                 "piano"
             ],
             "place": [
-                "Brussels",
-                "Paris"
+                "Paris",
+                "Brussels"
             ],
             "form of creative work": [
                 "schottische"
@@ -3349,8 +3683,8 @@
                 "Only piano part survived"
             ],
             "instance of": [
-                "incomplete",
-                "notated music"
+                "notated music",
+                "incomplete"
             ],
             "part of": [
                 "Journal des dames et des demoiselles. Guide complet de tous les travaux de dames"
@@ -3383,8 +3717,8 @@
         "location": "/entity/QHDoUebEJgKi",
         "properties": {
             "label": [
-                "Amélie. Polka mazurka",
-                "Amélie : polka mazurka par Alfred Systermans."
+                "Amélie : polka mazurka par Alfred Systermans.",
+                "Amélie. Polka mazurka"
             ],
             "class": [
                 "Manifestation"
@@ -3417,7 +3751,7 @@
                 "polka"
             ],
             "image": [
-                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/manifestation.png"
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-TN0249_APTN_BibThun_XXI_0605_03/IT-TN0249_APTN_BibThun_XXI_0605_006.jpg"
             ]
         }
     },
@@ -3485,8 +3819,8 @@
                 "male"
             ],
             "occupation": [
-                "composer",
-                "music educator"
+                "music educator",
+                "composer"
             ],
             "image": [
                 "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/agent.png"
@@ -3579,8 +3913,8 @@
                 "Journal des demoiselles"
             ],
             "date": [
-                "1862-01-01",
-                "1853-01-01"
+                "1853-01-01",
+                "1862-01-01"
             ],
             "holding institution": [
                 "Harvard University"
@@ -3616,8 +3950,8 @@
             ],
             "date": [],
             "contributor": [
-                "Abonnés du Journal des Demoiselles",
-                "A. Morin"
+                "A. Morin",
+                "Abonnés du Journal des Demoiselles"
             ],
             "holding institution": [
                 "Royal Conservatory of Brussels"
@@ -3626,8 +3960,8 @@
                 "piano"
             ],
             "form of creative work": [
-                "mazurka",
-                "polka"
+                "polka",
+                "mazurka"
             ],
             "image": [
                 "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/RCB-CR-02772_18/CR-02772_18_001.jpg"
@@ -3671,8 +4005,8 @@
                 "female"
             ],
             "occupation": [
-                "poet",
-                "lyricist"
+                "lyricist",
+                "poet"
             ],
             "image": [
                 "https://upload.wikimedia.org/wikipedia/commons/f/f8/Portrait_de_Marceline_Desbordes_%28cropped%29.jpg"
@@ -3693,6 +4027,25 @@
             "instance of": [
                 "occupation"
             ],
+            "image": [
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/concept.png"
+            ]
+        }
+    },
+    {
+        "location": "/entity/3ayWAC7ef5GS",
+        "properties": {
+            "label": [
+                "bird"
+            ],
+            "class": [
+                "Concept"
+            ],
+            "aliases": [
+                "oiseaux",
+                "songbird"
+            ],
+            "description": [],
             "image": [
                 "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/concept.png"
             ]
@@ -3739,15 +4092,15 @@
                 1860
             ],
             "contributor": [
-                "Jules Duprato",
-                "Auguste Carré"
+                "Auguste Carré",
+                "Jules Duprato"
             ],
             "holding institution": [
                 "Royal Conservatory of Antwerp"
             ],
             "instrumentation": [
-                "voice",
                 "piano",
+                "voice",
                 "choir"
             ],
             "language": [
@@ -3821,15 +4174,34 @@
                 "Manifestation"
             ],
             "aliases": [
-                "score",
                 "partiture",
-                "sheet music"
+                "sheet music",
+                "score"
             ],
             "description": [
                 "handwritten or printed form of musical notation that uses musical symbols to indicate the pitches, rhythms, or chords of a song or instrumental musical piece"
             ],
             "image": [
                 "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/manifestation.png"
+            ]
+        }
+    },
+    {
+        "location": "/entity/PzvdPnzDa4it",
+        "properties": {
+            "label": [
+                "Madrid"
+            ],
+            "class": [
+                "Place"
+            ],
+            "aliases": [],
+            "description": [],
+            "place": [
+                "Spain"
+            ],
+            "image": [
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/place.png"
             ]
         }
     },
@@ -3849,6 +4221,47 @@
             ],
             "image": [
                 "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/agent.png"
+            ]
+        }
+    },
+    {
+        "location": "/entity/TXyuGyGNM3z7",
+        "properties": {
+            "label": [
+                "Redowa per piano forte di Camillo Schubert"
+            ],
+            "class": [
+                "Manifestation"
+            ],
+            "aliases": [],
+            "description": [],
+            "instance of": [
+                "notated music"
+            ],
+            "part of": [
+                "Giornale delle famiglie"
+            ],
+            "date": [
+                "1859-01",
+                1859
+            ],
+            "contributor": [
+                "Camille Schubert"
+            ],
+            "holding institution": [
+                "Biblioteca comunale di Ala"
+            ],
+            "instrumentation": [
+                "piano"
+            ],
+            "place": [
+                "Milano"
+            ],
+            "form of creative work": [
+                "redowa"
+            ],
+            "image": [
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.100_04/IMG20261109091327.jpg"
             ]
         }
     },
@@ -3942,8 +4355,8 @@
                 "Journal des demoiselles"
             ],
             "date": [
-                "1868-03",
-                1868
+                1868,
+                "1868-03"
             ],
             "holding institution": [
                 "Biblioteca comunale di Ala"
@@ -3954,11 +4367,14 @@
             "place": [
                 "Paris"
             ],
+            "about": [
+                "commedia dell'arte"
+            ],
             "form of creative work": [
                 "polka"
             ],
             "image": [
-                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/manifestation.png"
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.83_04/IMG20261027140739.jpg"
             ]
         }
     },
@@ -4025,16 +4441,16 @@
                 "1857-01-01"
             ],
             "contributor": [
-                "Florine Mouvielle",
                 "Marie Lasseveur",
-                "Georges de Nevers"
+                "Georges de Nevers",
+                "Florine Mouvielle"
             ],
             "holding institution": [
                 "Orpheus Instituut"
             ],
             "instrumentation": [
-                "voice",
-                "piano"
+                "piano",
+                "voice"
             ],
             "language": [
                 "French"
@@ -4161,11 +4577,35 @@
         }
     },
     {
+        "location": "/entity/nFzhHvanJmxC",
+        "properties": {
+            "label": [
+                "Clodoveo Predelli"
+            ],
+            "class": [
+                "Agent"
+            ],
+            "aliases": [],
+            "description": [
+                "Italian magistrate and public administrator from the Duchy of Modena and Reggio."
+            ],
+            "instance of": [
+                "human"
+            ],
+            "gender": [
+                "male"
+            ],
+            "image": [
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/agent.png"
+            ]
+        }
+    },
+    {
         "location": "/entity/DvfdF5oG9Fxd",
         "properties": {
             "label": [
-                "Le chant des petits oiseaux : mélodie paroles de M.me C. J. de Camaret ; musique de Henri Varlet.",
-                "Le chant des petits oiseaux. Mélodie"
+                "Le chant des petits oiseaux. Mélodie",
+                "Le chant des petits oiseaux : mélodie paroles de M.me C. J. de Camaret ; musique de Henri Varlet."
             ],
             "class": [
                 "Manifestation"
@@ -4183,15 +4623,15 @@
                 1868
             ],
             "contributor": [
-                "C.J. de Camaret",
-                "Henri Varlet"
+                "Henri Varlet",
+                "C.J. de Camaret"
             ],
             "holding institution": [
                 "Biblioteca comunale di Ala"
             ],
             "instrumentation": [
-                "voice",
-                "piano"
+                "piano",
+                "voice"
             ],
             "language": [
                 "French"
@@ -4203,7 +4643,7 @@
                 "mélodie"
             ],
             "image": [
-                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/manifestation.png"
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.83_10/IMG20261027141409.jpg"
             ]
         }
     },
@@ -4244,53 +4684,14 @@
             "aliases": [],
             "description": [],
             "instance of": [
-                "conservatory",
-                "public library"
+                "public library",
+                "conservatory"
             ],
             "place": [
                 "Brussels"
             ],
             "image": [
                 "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/organisation.png"
-            ]
-        }
-    },
-    {
-        "location": "/entity/Df4vp9HokgRF",
-        "properties": {
-            "label": [
-                "Sonate XIII. Mozart",
-                "Sonate XIII Mozart."
-            ],
-            "class": [
-                "Manifestation"
-            ],
-            "aliases": [],
-            "description": [],
-            "instance of": [
-                "notated music"
-            ],
-            "part of": [
-                "Journal des demoiselles"
-            ],
-            "date": [
-                "1869-09",
-                1868
-            ],
-            "contributor": [
-                "Wolfgang Amadeus Mozart"
-            ],
-            "holding institution": [
-                "Biblioteca comunale di Ala"
-            ],
-            "instrumentation": [
-                "piano"
-            ],
-            "place": [
-                "Paris"
-            ],
-            "image": [
-                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/manifestation.png"
             ]
         }
     },
@@ -4432,8 +4833,8 @@
         "location": "/entity/TL2CYehsnjpj",
         "properties": {
             "label": [
-                "Songe de Bonheur",
-                "Songe de Bonheur. Suite de Valses. N. 1-3"
+                "Songe de Bonheur. Suite de Valses. N. 1-3",
+                "Songe de Bonheur"
             ],
             "class": [
                 "Manifestation"
@@ -4444,29 +4845,29 @@
                 "notated music"
             ],
             "part of": [
-                "Magasin des demoiselles",
-                "Trésor des demoiselles"
+                "Trésor des demoiselles",
+                "Magasin des demoiselles"
             ],
             "date": [
-                "1861-01-01",
-                "1853-01-01",
                 "1852-01-01",
-                "1853-06-01"
+                "1861-01-01",
+                "1853-06-01",
+                "1853-01-01"
             ],
             "contributor": [
                 "Emile Ettling"
             ],
             "holding institution": [
                 "International Music Score Library Project",
-                "Bibliothèque nationale de France",
-                "Orpheus Instituut"
+                "Orpheus Instituut",
+                "Bibliothèque nationale de France"
             ],
             "instrumentation": [
                 "piano"
             ],
             "place": [
-                "Brussels",
-                "Paris"
+                "Paris",
+                "Brussels"
             ],
             "form of creative work": [
                 "waltz"
@@ -4492,24 +4893,24 @@
                 "notated music"
             ],
             "part of": [
-                "Magasin des demoiselles",
-                "Journal des demoiselles"
+                "Journal des demoiselles",
+                "Magasin des demoiselles"
             ],
             "date": [
                 "1852-01-01",
                 "1856-01-01"
             ],
             "contributor": [
+                "Marie Caroline Miolan-Carvalho",
                 "J. Sommereau",
-                "Charles de Montfort",
-                "Marie Caroline Miolan-Carvalho"
+                "Charles de Montfort"
             ],
             "holding institution": [
                 "Orpheus Instituut"
             ],
             "instrumentation": [
-                "voice",
-                "piano"
+                "piano",
+                "voice"
             ],
             "language": [
                 "French"
@@ -4574,8 +4975,8 @@
         "location": "/entity/6GDUWYPFWSco",
         "properties": {
             "label": [
-                "Sturm-Marsch-Galopp. Op. 6",
-                "Sturm-Marsch-Galopp : Op. 6 B. Bilse"
+                "Sturm-Marsch-Galopp : Op. 6 B. Bilse",
+                "Sturm-Marsch-Galopp. Op. 6"
             ],
             "class": [
                 "Manifestation"
@@ -4589,8 +4990,8 @@
                 "Journal des demoiselles"
             ],
             "date": [
-                "1869-09",
-                1869
+                1869,
+                "1869-09"
             ],
             "contributor": [
                 "Benjamin Bilse"
@@ -4604,14 +5005,11 @@
             "place": [
                 "Paris"
             ],
-            "based_on": [
-                "Grande valse brillante Op. 18"
-            ],
             "form of creative work": [
                 "classical dance music"
             ],
             "image": [
-                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/manifestation.png"
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.83_23/IMG20261028150330.jpg"
             ]
         }
     },
@@ -4635,8 +5033,8 @@
                 "male"
             ],
             "occupation": [
-                "pastor",
-                "lyricist"
+                "lyricist",
+                "pastor"
             ],
             "image": [
                 "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/agent.png"
@@ -4725,8 +5123,8 @@
         "location": "/entity/8PAPGoxTCgLt",
         "properties": {
             "label": [
-                "Les fées du lac. valse brillante pour piano",
-                "Les fées du lac : valse brillante pour piano"
+                "Les fées du lac : valse brillante pour piano",
+                "Les fées du lac. valse brillante pour piano"
             ],
             "class": [
                 "Manifestation"
@@ -4824,8 +5222,8 @@
         "location": "/entity/HE6n89KyiKTD",
         "properties": {
             "label": [
-                "Dieu le veut! : hymne à la paix paroles de M.r Gustave Chouchet ; musique de M.r Vincenzo Bonetti.",
-                "Dieu le veut! Hymne à la paix"
+                "Dieu le veut! Hymne à la paix",
+                "Dieu le veut! : hymne à la paix paroles de M.r Gustave Chouchet ; musique de M.r Vincenzo Bonetti."
             ],
             "class": [
                 "Manifestation"
@@ -4839,19 +5237,19 @@
                 "Journal des demoiselles"
             ],
             "date": [
-                1867,
-                "1867-09"
+                "1867-09",
+                1867
             ],
             "contributor": [
-                "Vincenzo Bonetti",
-                "Gustave Chouquet"
+                "Gustave Chouquet",
+                "Vincenzo Bonetti"
             ],
             "holding institution": [
                 "Biblioteca comunale di Ala"
             ],
             "instrumentation": [
-                "voice",
-                "piano"
+                "piano",
+                "voice"
             ],
             "language": [
                 "French"
@@ -4863,7 +5261,7 @@
                 "song"
             ],
             "image": [
-                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/manifestation.png"
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.83_01/IMG20261027140503.jpg"
             ]
         }
     },
@@ -4885,8 +5283,8 @@
                 "male"
             ],
             "occupation": [
-                "composer",
-                "arranger"
+                "arranger",
+                "composer"
             ],
             "image": [
                 "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/agent.png"
@@ -4897,8 +5295,8 @@
         "location": "/entity/S77HJUbgUuKq",
         "properties": {
             "label": [
-                "Le Voyageurs de nuit: Chansonette",
-                "Le Voyageurs de nuit"
+                "Le Voyageurs de nuit",
+                "Le Voyageurs de nuit: Chansonette"
             ],
             "class": [
                 "Manifestation"
@@ -4922,9 +5320,9 @@
                 "Munich Digitization Center"
             ],
             "instrumentation": [
-                "voice",
                 "piano",
-                "guitar"
+                "guitar",
+                "voice"
             ],
             "language": [
                 "French"
@@ -5003,8 +5401,8 @@
                 "male"
             ],
             "occupation": [
-                "composer",
-                "arranger"
+                "arranger",
+                "composer"
             ],
             "image": [
                 "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/agent.png"
@@ -5023,8 +5421,8 @@
             "aliases": [],
             "description": [],
             "instance of": [
-                "pseudonym",
-                "human"
+                "human",
+                "pseudonym"
             ],
             "occupation": [
                 "composer"
@@ -5106,6 +5504,31 @@
             "description": [],
             "image": [
                 "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/concept.png"
+            ]
+        }
+    },
+    {
+        "location": "/entity/34GDxGGBMztL",
+        "properties": {
+            "label": [
+                "James Rousselot"
+            ],
+            "class": [
+                "Agent"
+            ],
+            "aliases": [],
+            "description": [],
+            "instance of": [
+                "human"
+            ],
+            "gender": [
+                "male"
+            ],
+            "occupation": [
+                "composer"
+            ],
+            "image": [
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/agent.png"
             ]
         }
     },
@@ -5220,17 +5643,17 @@
                 "1839-01-01"
             ],
             "contributor": [
-                "Francesco Masini",
                 "Laure Jourdain",
+                "Francesco Masini",
                 "Joseph Vimeux"
             ],
             "holding institution": [
                 "Munich Digitization Center"
             ],
             "instrumentation": [
-                "voice",
                 "piano",
-                "guitar"
+                "guitar",
+                "voice"
             ],
             "language": [
                 "French"
@@ -5250,8 +5673,8 @@
         "location": "/entity/Q5YfCM4bBtmP",
         "properties": {
             "label": [
-                "Deux Madones. Romance",
-                "Quadrille. Parisina"
+                "Quadrille. Parisina",
+                "Deux Madones. Romance"
             ],
             "class": [
                 "Manifestation"
@@ -5268,8 +5691,8 @@
                 "1838-01-01"
             ],
             "contributor": [
-                "Louis Gomion",
-                "Gaetano Donizetti"
+                "Gaetano Donizetti",
+                "Louis Gomion"
             ],
             "holding institution": [
                 "Munich Digitization Center"
@@ -5359,8 +5782,8 @@
         "location": "/entity/LiRnHQgHVwqd",
         "properties": {
             "label": [
-                "Les lutins de Bretagne: Quadrille pour piano a quatre mains. N.1 Les Jan Gant Etan",
-                "Les lutins de Bretagne"
+                "Les lutins de Bretagne",
+                "Les lutins de Bretagne: Quadrille pour piano a quatre mains. N.1 Les Jan Gant Etan"
             ],
             "class": [
                 "Manifestation"
@@ -5431,6 +5854,22 @@
         }
     },
     {
+        "location": "/entity/j4vD3F5PxDqs",
+        "properties": {
+            "label": [
+                "longing"
+            ],
+            "class": [
+                "Concept"
+            ],
+            "aliases": [],
+            "description": [],
+            "image": [
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/concept.png"
+            ]
+        }
+    },
+    {
         "location": "/entity/VAvBZjyK4s8B",
         "properties": {
             "label": [
@@ -5446,6 +5885,49 @@
             ],
             "image": [
                 "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/place.png"
+            ]
+        }
+    },
+    {
+        "location": "/entity/htoeiy6vGBjY",
+        "properties": {
+            "label": [
+                "L'Estasi. Mazurka per Piano Forte",
+                "L'estasi : mazurka per piano forte di Clodoveo Predelli."
+            ],
+            "class": [
+                "Manifestation"
+            ],
+            "aliases": [],
+            "description": [
+                "Dedicated to his friend Luigi Pellizzi"
+            ],
+            "instance of": [
+                "notated music"
+            ],
+            "part of": [
+                "Giornale delle famiglie"
+            ],
+            "date": [
+                "1871-08"
+            ],
+            "contributor": [
+                "Clodoveo Predelli"
+            ],
+            "holding institution": [
+                "Biblioteca comunale di Ala"
+            ],
+            "instrumentation": [
+                "piano"
+            ],
+            "place": [
+                "Milano"
+            ],
+            "form of creative work": [
+                "mazurka"
+            ],
+            "image": [
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.100_06/IMG20261109091428.jpg"
             ]
         }
     },
@@ -5567,16 +6049,16 @@
             ],
             "contributor": [
                 "Francesco Masini",
-                "Émile Barateau",
-                "Joseph Vimeux"
+                "Joseph Vimeux",
+                "Émile Barateau"
             ],
             "holding institution": [
                 "Munich Digitization Center"
             ],
             "instrumentation": [
-                "voice",
                 "piano",
-                "guitar"
+                "guitar",
+                "voice"
             ],
             "language": [
                 "French"
@@ -5610,15 +6092,15 @@
                 "Trésor des demoiselles"
             ],
             "contributor": [
-                "Prosper Guion",
-                "lyricist"
+                "lyricist",
+                "Prosper Guion"
             ],
             "holding institution": [
                 "Royal Conservatory of Antwerp"
             ],
             "instrumentation": [
-                "voice",
-                "piano"
+                "piano",
+                "voice"
             ],
             "language": [
                 "French"
@@ -5675,16 +6157,16 @@
                 "Trésor des demoiselles"
             ],
             "contributor": [
+                "de Peellaert",
                 "Eugeen Edward Stroobant",
-                "Robert Julien Van Maldeghem",
-                "de Peellaert"
+                "Robert Julien Van Maldeghem"
             ],
             "holding institution": [
                 "Royal Conservatory of Antwerp"
             ],
             "instrumentation": [
-                "voice",
-                "piano"
+                "piano",
+                "voice"
             ],
             "language": [
                 "French"
@@ -5771,8 +6253,8 @@
                 "Royal Conservatory of Antwerp"
             ],
             "instrumentation": [
-                "voice",
-                "piano"
+                "piano",
+                "voice"
             ],
             "language": [
                 "French"
@@ -5834,15 +6316,15 @@
                 "1866-01-01"
             ],
             "contributor": [
-                "Jules Pillevestre",
-                "Élisa Adam-Boisgontier"
+                "Élisa Adam-Boisgontier",
+                "Jules Pillevestre"
             ],
             "holding institution": [
                 "Munich Digitization Center"
             ],
             "instrumentation": [
-                "voice",
-                "piano"
+                "piano",
+                "voice"
             ],
             "language": [
                 "French"
@@ -5851,8 +6333,8 @@
                 "Paris"
             ],
             "form of creative work": [
-                "chamber opera",
-                "operetta"
+                "operetta",
+                "chamber opera"
             ],
             "image": [
                 "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/MDZ-10360013_1/001.jpg"
@@ -5920,8 +6402,8 @@
         "location": "/entity/NxEGxdxzJVmw",
         "properties": {
             "label": [
-                "Fleurettes. Ronde",
-                "Fleurettes : ronde paroles de Mme Adam Boisgontier ; musique de A. Rocheblave."
+                "Fleurettes : ronde paroles de Mme Adam Boisgontier ; musique de A. Rocheblave.",
+                "Fleurettes. Ronde"
             ],
             "class": [
                 "Manifestation"
@@ -5939,15 +6421,15 @@
                 "1866-09"
             ],
             "contributor": [
-                "Antoine Rocheblave",
-                "Élisa Adam-Boisgontier"
+                "Élisa Adam-Boisgontier",
+                "Antoine Rocheblave"
             ],
             "holding institution": [
                 "Biblioteca Thun"
             ],
             "instrumentation": [
-                "voice",
-                "piano"
+                "piano",
+                "voice"
             ],
             "language": [
                 "French"
@@ -5960,7 +6442,7 @@
                 "rondeau"
             ],
             "image": [
-                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/manifestation.png"
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-TN0249_APTN_BibThun_XXI_0605_02/IT-TN0249_APTN_BibThun_XXI_0605_004.jpg"
             ]
         }
     },
@@ -6114,6 +6596,45 @@
         }
     },
     {
+        "location": "/entity/Err3RMxvKZri",
+        "properties": {
+            "label": [
+                "Divina. Polka Mazurka"
+            ],
+            "class": [
+                "Manifestation"
+            ],
+            "aliases": [],
+            "description": [],
+            "instance of": [
+                "notated music"
+            ],
+            "part of": [
+                "Journal des demoiselles"
+            ],
+            "date": [
+                "1869-01",
+                1869
+            ],
+            "holding institution": [
+                "Biblioteca comunale di Ala"
+            ],
+            "instrumentation": [
+                "piano"
+            ],
+            "place": [
+                "Paris"
+            ],
+            "form of creative work": [
+                "polka",
+                "mazurka"
+            ],
+            "image": [
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.83_16/IMG20261028145621.jpg"
+            ]
+        }
+    },
+    {
         "location": "/entity/o9wrXKJXFPNx",
         "properties": {
             "label": [
@@ -6247,11 +6768,35 @@
         }
     },
     {
+        "location": "/entity/c3e6DJ4yHAnW",
+        "properties": {
+            "label": [
+                "Paul Avy"
+            ],
+            "class": [
+                "Agent"
+            ],
+            "aliases": [
+                "Paolo Avy"
+            ],
+            "description": [],
+            "instance of": [
+                "human"
+            ],
+            "gender": [
+                "male"
+            ],
+            "image": [
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/agent.png"
+            ]
+        }
+    },
+    {
         "location": "/entity/gzxLx7Y6cNMi",
         "properties": {
             "label": [
-                "Le Bouquet",
-                "Le Bouquet: Chansonette."
+                "Le Bouquet: Chansonette.",
+                "Le Bouquet"
             ],
             "class": [
                 "Manifestation"
@@ -6262,12 +6807,12 @@
                 "notated music"
             ],
             "part of": [
-                "Magasin des demoiselles",
-                "Trésor des demoiselles"
+                "Trésor des demoiselles",
+                "Magasin des demoiselles"
             ],
             "date": [
-                "1853-01-01",
-                "1852-01-01"
+                "1852-01-01",
+                "1853-01-01"
             ],
             "contributor": [
                 "Eugène Talbot"
@@ -6276,8 +6821,8 @@
                 "Orpheus Instituut"
             ],
             "instrumentation": [
-                "voice",
-                "piano"
+                "piano",
+                "voice"
             ],
             "language": [
                 "French"
@@ -6347,6 +6892,25 @@
         }
     },
     {
+        "location": "/entity/YCoVe8nKpota",
+        "properties": {
+            "label": [
+                "percussion instrument"
+            ],
+            "class": [
+                "Concept"
+            ],
+            "aliases": [],
+            "description": [],
+            "instance of": [
+                "type of musical instrument"
+            ],
+            "image": [
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/concept.png"
+            ]
+        }
+    },
+    {
         "location": "/entity/XRwJorUjHMLm",
         "properties": {
             "label": [
@@ -6360,6 +6924,22 @@
             "instance of": [
                 "type of musical work"
             ],
+            "image": [
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/concept.png"
+            ]
+        }
+    },
+    {
+        "location": "/entity/8MTYJFdYJKWw",
+        "properties": {
+            "label": [
+                "manuscript"
+            ],
+            "class": [
+                "Concept"
+            ],
+            "aliases": [],
+            "description": [],
             "image": [
                 "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/concept.png"
             ]
@@ -6499,8 +7079,8 @@
                 "Royal Conservatory of Brussels"
             ],
             "instrumentation": [
-                "voice",
-                "piano"
+                "piano",
+                "voice"
             ],
             "language": [
                 "French"
@@ -6528,8 +7108,8 @@
                 "public library"
             ],
             "place": [
-                "Italy",
-                "Ala"
+                "Ala",
+                "Italy"
             ],
             "image": [
                 "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/organisation.png"
@@ -6570,15 +7150,15 @@
                 "Trésor des demoiselles"
             ],
             "contributor": [
-                "Marceline Desbordes-Valmore",
-                "François de Coninck"
+                "François de Coninck",
+                "Marceline Desbordes-Valmore"
             ],
             "holding institution": [
                 "Royal Conservatory of Antwerp"
             ],
             "instrumentation": [
-                "voice",
-                "piano"
+                "piano",
+                "voice"
             ],
             "language": [
                 "French"
@@ -6604,8 +7184,8 @@
                 "Concept"
             ],
             "aliases": [
-                "lied",
-                "lieder"
+                "lieder",
+                "lied"
             ],
             "description": [],
             "instance of": [
@@ -6740,8 +7320,8 @@
                 "male"
             ],
             "occupation": [
-                "composer",
-                "arranger"
+                "arranger",
+                "composer"
             ],
             "image": [
                 "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/agent.png"
@@ -6763,8 +7343,8 @@
                 "human"
             ],
             "occupation": [
-                "poet",
-                "lyricist"
+                "lyricist",
+                "poet"
             ],
             "image": [
                 "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/agent.png"
@@ -6810,8 +7390,8 @@
                 "male"
             ],
             "occupation": [
-                "poet",
-                "lyricist"
+                "lyricist",
+                "poet"
             ],
             "image": [
                 "https://upload.wikimedia.org/wikipedia/commons/0/07/Pierre_Dupont_LACMA_AC1992.229.130.jpg"
@@ -6822,8 +7402,8 @@
         "location": "/entity/ShuBJmzeuzn7",
         "properties": {
             "label": [
-                "Chanson russe: Romance sans paroles.",
-                "Chanson russe"
+                "Chanson russe",
+                "Chanson russe: Romance sans paroles."
             ],
             "class": [
                 "Manifestation"
@@ -6978,6 +7558,51 @@
         }
     },
     {
+        "location": "/entity/Db9Y3fgUhxuR",
+        "properties": {
+            "label": [
+                "Ricordo di Felicità. Polka Mazurka"
+            ],
+            "class": [
+                "Manifestation"
+            ],
+            "aliases": [],
+            "description": [],
+            "instance of": [
+                "notated music"
+            ],
+            "part of": [
+                "Journal des demoiselles",
+                "Giornale delle famiglie"
+            ],
+            "date": [
+                "1871-08"
+            ],
+            "contributor": [
+                "Luigi De Biasi"
+            ],
+            "holding institution": [
+                "Biblioteca comunale di Ala"
+            ],
+            "instrumentation": [
+                "piano"
+            ],
+            "place": [
+                "Milano"
+            ],
+            "about": [
+                "longing"
+            ],
+            "form of creative work": [
+                "polka",
+                "mazurka"
+            ],
+            "image": [
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.100_07/IMG20261109091526.jpg"
+            ]
+        }
+    },
+    {
         "location": "/entity/46bgjfV4h235",
         "properties": {
             "label": [
@@ -7025,6 +7650,25 @@
         }
     },
     {
+        "location": "/entity/CM3Ho2eenvoV",
+        "properties": {
+            "label": [
+                "Pulcinella"
+            ],
+            "class": [
+                "Concept"
+            ],
+            "aliases": [],
+            "description": [],
+            "instance of": [
+                "fictional character"
+            ],
+            "image": [
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/concept.png"
+            ]
+        }
+    },
+    {
         "location": "/entity/NQKrs6QNuU6A",
         "properties": {
             "label": [
@@ -7042,8 +7686,8 @@
                 "male"
             ],
             "occupation": [
-                "librettist",
                 "lyricist",
+                "librettist",
                 "translator"
             ],
             "image": [
@@ -7099,8 +7743,8 @@
         "location": "/entity/92k2TrjpQoSN",
         "properties": {
             "label": [
-                "Prussen Schottisch Eugène Bousquet",
-                "Prussen Schottisch"
+                "Prussen Schottisch",
+                "Prussen Schottisch Eugène Bousquet"
             ],
             "class": [
                 "Manifestation"
@@ -7136,8 +7780,8 @@
         "location": "/entity/ETrdTiZTknRK",
         "properties": {
             "label": [
-                "Le Livre du coeur: Méditation.",
-                "Le Livre du coeur"
+                "Le Livre du coeur",
+                "Le Livre du coeur: Méditation."
             ],
             "class": [
                 "Manifestation"
@@ -7148,12 +7792,12 @@
                 "notated music"
             ],
             "part of": [
-                "Magasin des demoiselles",
-                "Trésor des demoiselles"
+                "Trésor des demoiselles",
+                "Magasin des demoiselles"
             ],
             "date": [
-                "1853-01-01",
-                "1852-01-01"
+                "1852-01-01",
+                "1853-01-01"
             ],
             "contributor": [
                 "Eugène Delisle",
@@ -7163,8 +7807,8 @@
                 "Orpheus Instituut"
             ],
             "instrumentation": [
-                "voice",
-                "piano"
+                "piano",
+                "voice"
             ],
             "language": [
                 "French"
@@ -7237,8 +7881,8 @@
             ],
             "aliases": [
                 "United States of America",
-                "US",
-                "USA"
+                "USA",
+                "US"
             ],
             "description": [],
             "instance of": [
@@ -7267,6 +7911,74 @@
             ],
             "image": [
                 "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/concept.png"
+            ]
+        }
+    },
+    {
+        "location": "/entity/2GE39Ya3Ewvy",
+        "properties": {
+            "label": [
+                "child"
+            ],
+            "class": [
+                "Concept"
+            ],
+            "aliases": [],
+            "description": [],
+            "image": [
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/concept.png"
+            ]
+        }
+    },
+    {
+        "location": "/entity/kfwEfhH9xBTX",
+        "properties": {
+            "label": [
+                "Luigi De Biasi"
+            ],
+            "class": [
+                "Agent"
+            ],
+            "aliases": [
+                "Luigi Biasi"
+            ],
+            "description": [],
+            "instance of": [
+                "human"
+            ],
+            "gender": [
+                "male"
+            ],
+            "occupation": [
+                "composer"
+            ],
+            "image": [
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/agent.png"
+            ]
+        }
+    },
+    {
+        "location": "/entity/DKZsTNKXwfwk",
+        "properties": {
+            "label": [
+                "Adelina Patti"
+            ],
+            "class": [
+                "Agent"
+            ],
+            "aliases": [],
+            "description": [],
+            "instance of": [
+                "human"
+            ],
+            "gender": [
+                "female"
+            ],
+            "occupation": [
+                "opera singer"
+            ],
+            "image": [
+                "https://upload.wikimedia.org/wikipedia/commons/2/20/Adelina_Patti_portrait_%2811063797055%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
             ]
         }
     },
@@ -7323,8 +8035,8 @@
                 "Concept"
             ],
             "aliases": [
-                "rondo",
-                "rondò"
+                "rondò",
+                "rondo"
             ],
             "description": [],
             "instance of": [
@@ -7353,8 +8065,8 @@
                 "male"
             ],
             "occupation": [
-                "librettist",
-                "lyricist"
+                "lyricist",
+                "librettist"
             ],
             "image": [
                 "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/agent.png"
@@ -7365,8 +8077,8 @@
         "location": "/entity/Jyhnm3gVnA6s",
         "properties": {
             "label": [
-                "Delia. Polka-mazurka.",
-                "Delia : polka-mazurka / par Albin de Leïris"
+                "Delia : polka-mazurka / par Albin de Leïris",
+                "Delia. Polka-mazurka."
             ],
             "class": [
                 "Manifestation"
@@ -7381,8 +8093,8 @@
             ],
             "date": [],
             "contributor": [
-                "Abonnés du Journal des Demoiselles",
-                "Albin de Leiris"
+                "Albin de Leiris",
+                "Abonnés du Journal des Demoiselles"
             ],
             "holding institution": [
                 "Royal Conservatory of Brussels"
@@ -7448,6 +8160,31 @@
         }
     },
     {
+        "location": "/entity/nYyhwDGpgbCi",
+        "properties": {
+            "label": [
+                "Johann Sebastian Bach"
+            ],
+            "class": [
+                "Agent"
+            ],
+            "aliases": [],
+            "description": [],
+            "instance of": [
+                "human"
+            ],
+            "gender": [
+                "male"
+            ],
+            "occupation": [
+                "composer"
+            ],
+            "image": [
+                "https://upload.wikimedia.org/wikipedia/commons/5/5e/Johann_Sebastian_Bach.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
+            ]
+        }
+    },
+    {
         "location": "/entity/Uv94MvZVvgKG",
         "properties": {
             "label": [
@@ -7466,8 +8203,8 @@
                 "Journal des demoiselles"
             ],
             "date": [
-                "1870-01",
-                1870
+                1870,
+                "1870-01"
             ],
             "contributor": [
                 "Ludwig van Beethoven"
@@ -7481,8 +8218,14 @@
             "place": [
                 "Paris"
             ],
+            "based_on": [
+                "Piano Sonata No. 8 Op. 13"
+            ],
+            "form of creative work": [
+                "piano sonata"
+            ],
             "image": [
-                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/manifestation.png"
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.83_24/IMG20261028150352.jpg"
             ]
         }
     },
@@ -7496,8 +8239,8 @@
                 "Agent"
             ],
             "aliases": [
-                "Count Rossi-Gazzolo",
-                "Henri de Rossi-Gazzolo"
+                "Henri de Rossi-Gazzolo",
+                "Count Rossi-Gazzolo"
             ],
             "description": [],
             "instance of": [
@@ -7817,8 +8560,8 @@
         "location": "/entity/RvidFN62EdQh",
         "properties": {
             "label": [
-                "Le procès. Opérette en un acte",
-                "Le procès : opérette en un acte paroles de M.me Adam-Boisgontier ; musique de Albert Grisar."
+                "Le procès : opérette en un acte paroles de M.me Adam-Boisgontier ; musique de Albert Grisar.",
+                "Le procès. Opérette en un acte"
             ],
             "class": [
                 "Manifestation"
@@ -7832,8 +8575,8 @@
                 "Journal des demoiselles"
             ],
             "date": [
-                "1867-07",
-                1867
+                1867,
+                "1867-07"
             ],
             "contributor": [
                 "Albert Grisar",
@@ -7843,9 +8586,9 @@
                 "Biblioteca comunale di Ala"
             ],
             "instrumentation": [
-                "voice",
                 "piano",
-                "choir"
+                "choir",
+                "voice"
             ],
             "language": [
                 "French"
@@ -7854,11 +8597,11 @@
                 "Paris"
             ],
             "form of creative work": [
-                "chamber opera",
-                "operetta"
+                "operetta",
+                "chamber opera"
             ],
             "image": [
-                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/manifestation.png"
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.100_01/IMG20261109090640.jpg"
             ]
         }
     },
@@ -7880,15 +8623,15 @@
                 "Trésor des demoiselles"
             ],
             "contributor": [
-                "Ernest L’Épine",
-                "Pierre Dupont"
+                "Pierre Dupont",
+                "Ernest L’Épine"
             ],
             "holding institution": [
                 "Royal Conservatory of Antwerp"
             ],
             "instrumentation": [
-                "voice",
-                "piano"
+                "piano",
+                "voice"
             ],
             "language": [
                 "French"
@@ -7963,15 +8706,15 @@
                 "1856-11-01"
             ],
             "contributor": [
-                "Désiré-Moyse-Joseph Ikelmer",
-                "Louis Meyrargues"
+                "Louis Meyrargues",
+                "Désiré-Moyse-Joseph Ikelmer"
             ],
             "holding institution": [
                 "Orpheus Instituut"
             ],
             "instrumentation": [
-                "voice",
-                "piano"
+                "piano",
+                "voice"
             ],
             "language": [
                 "French"
@@ -8002,34 +8745,34 @@
                 "notated music"
             ],
             "part of": [
-                "Magasin des demoiselles",
-                "Trésor des demoiselles"
+                "Trésor des demoiselles",
+                "Magasin des demoiselles"
             ],
             "date": [
                 "1853-04-01",
+                "1852-01-01",
                 "1861-01-01",
-                "1853-01-01",
-                "1852-01-01"
+                "1853-01-01"
             ],
             "contributor": [
-                "Hippolyte Guérin",
-                "Louis Pierre Deffès"
+                "Louis Pierre Deffès",
+                "Hippolyte Guérin"
             ],
             "holding institution": [
-                "Bibliothèque nationale de France",
                 "Royal Conservatory of Antwerp",
-                "Orpheus Instituut"
+                "Orpheus Instituut",
+                "Bibliothèque nationale de France"
             ],
             "instrumentation": [
-                "voice",
-                "piano"
+                "piano",
+                "voice"
             ],
             "language": [
                 "French"
             ],
             "place": [
-                "Brussels",
-                "Paris"
+                "Paris",
+                "Brussels"
             ],
             "form of creative work": [
                 "romance"
@@ -8055,6 +8798,52 @@
             ],
             "image": [
                 "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/concept.png"
+            ]
+        }
+    },
+    {
+        "location": "/entity/miPcNWTXKP2e",
+        "properties": {
+            "label": [
+                "La leçon de Pierre paroles de André Lénéka ; musique de Georges Douay.",
+                "La leçon de Pierre. Historiette"
+            ],
+            "class": [
+                "Manifestation"
+            ],
+            "aliases": [],
+            "description": [],
+            "instance of": [
+                "notated music"
+            ],
+            "part of": [
+                "Journal des demoiselles"
+            ],
+            "date": [
+                1896
+            ],
+            "contributor": [
+                "André Lénéka",
+                "Georges Douay"
+            ],
+            "holding institution": [
+                "Biblioteca Civica Girolamo Tartarotti"
+            ],
+            "instrumentation": [
+                "piano",
+                "voice"
+            ],
+            "language": [
+                "French"
+            ],
+            "place": [
+                "Paris"
+            ],
+            "form of creative work": [
+                "song"
+            ],
+            "image": [
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ROVERETO_SM2247/024.jpg"
             ]
         }
     },
@@ -8126,8 +8915,8 @@
                 "Paris"
             ],
             "form of creative work": [
-                "mazurka",
-                "polka"
+                "polka",
+                "mazurka"
             ],
             "image": [
                 "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/OI-20143702p30/orp-bosch-l'aubép-20143702p30-ps-00001.jpg"
@@ -8226,6 +9015,40 @@
         }
     },
     {
+        "location": "/entity/djiN8eg4ZXnA",
+        "properties": {
+            "label": [
+                "Vals. Est.a dal J.l Des Demoiselles"
+            ],
+            "class": [
+                "Manifestation"
+            ],
+            "aliases": [],
+            "description": [],
+            "instance of": [
+                "notated music"
+            ],
+            "part of": [
+                "Giornale delle famiglie"
+            ],
+            "date": [
+                1863
+            ],
+            "instrumentation": [
+                "piano"
+            ],
+            "based_on": [
+                "Journal des demoiselles"
+            ],
+            "form of creative work": [
+                "waltz"
+            ],
+            "image": [
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/manifestation.png"
+            ]
+        }
+    },
+    {
         "location": "/entity/RNwEeP5MdCkK",
         "properties": {
             "label": [
@@ -8304,8 +9127,8 @@
                 "Royal Conservatory of Antwerp"
             ],
             "instrumentation": [
-                "voice",
                 "piano",
+                "voice",
                 "choir"
             ],
             "language": [
@@ -8326,8 +9149,8 @@
         "location": "/entity/2DBAbcShdbv5",
         "properties": {
             "label": [
-                "Un bal à Couatémas par Julien Poncabaré.",
-                "Un bal à Couatémas"
+                "Un bal à Couatémas",
+                "Un bal à Couatémas par Julien Poncabaré."
             ],
             "class": [
                 "Manifestation"
@@ -8343,12 +9166,12 @@
                 "Journal des demoiselles"
             ],
             "date": [
-                "1870-01",
-                1870
+                1870,
+                "1870-01"
             ],
             "contributor": [
-                "Clément Poncabaré",
-                "Juline Poncabaré"
+                "Juline Poncabaré",
+                "Clément Poncabaré"
             ],
             "holding institution": [
                 "Biblioteca comunale di Ala"
@@ -8363,7 +9186,7 @@
                 "classical dance music"
             ],
             "image": [
-                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/manifestation.png"
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.83_25/IMG20261028150425.jpg"
             ]
         }
     },
@@ -8489,15 +9312,15 @@
                 "periodical"
             ],
             "date": [
-                "1922-01-01",
-                "1833-02-01"
+                "1833-02-01",
+                "1922-01-01"
             ],
             "contributor": [
                 "Jeanne-Justine Fouqueau de Pussy"
             ],
             "place": [
-                "Paris",
-                "France"
+                "France",
+                "Paris"
             ],
             "image": [
                 "https://upload.wikimedia.org/wikipedia/commons/7/7b/Mazurka_1845.jpg"
@@ -8657,8 +9480,8 @@
         "location": "/entity/Bi2WWaHWyPiH",
         "properties": {
             "label": [
-                "Colombine. Valse élégante, suivie de. Les gardes nobles. Quadrille militaire",
-                "Colombine: valse élégante, suivie de: Les gardes nobles: quadrille militaire"
+                "Colombine: valse élégante, suivie de: Les gardes nobles: quadrille militaire",
+                "Colombine. Valse élégante, suivie de. Les gardes nobles. Quadrille militaire"
             ],
             "class": [
                 "Manifestation"
@@ -8762,8 +9585,8 @@
                 "Orpheus Instituut"
             ],
             "instrumentation": [
-                "voice",
-                "piano"
+                "piano",
+                "voice"
             ],
             "language": [
                 "French"
@@ -8794,6 +9617,34 @@
             "description": [],
             "image": [
                 "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/concept.png"
+            ]
+        }
+    },
+    {
+        "location": "/entity/EhgrjsqdwBeU",
+        "properties": {
+            "label": [
+                "Alaide Gualberta Beccari"
+            ],
+            "class": [
+                "Agent"
+            ],
+            "aliases": [
+                "Gualberta Beccari",
+                "Flaviana Flaviani"
+            ],
+            "description": [],
+            "instance of": [
+                "human"
+            ],
+            "gender": [
+                "female"
+            ],
+            "occupation": [
+                "editor"
+            ],
+            "image": [
+                "https://upload.wikimedia.org/wikipedia/commons/6/63/Lapide_gualberta_alaide_beccari_certosa_di_Bologna_dett.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
             ]
         }
     },
@@ -8861,9 +9712,9 @@
                 "female"
             ],
             "occupation": [
-                "composer",
+                "editor",
                 "music critic",
-                "editor"
+                "composer"
             ],
             "image": [
                 "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/agent.png"
@@ -8907,8 +9758,8 @@
             "aliases": [],
             "description": [],
             "instance of": [
-                "conservatory",
-                "public library"
+                "public library",
+                "conservatory"
             ],
             "date": [
                 "1898-01-01"
@@ -9010,8 +9861,8 @@
                 "French"
             ],
             "place": [
-                "Brussels",
-                "Amsterdam"
+                "Amsterdam",
+                "Brussels"
             ],
             "based_on": [
                 "Journal des demoiselles"
@@ -9039,8 +9890,8 @@
                 "male"
             ],
             "occupation": [
-                "librettist",
-                "historian"
+                "historian",
+                "librettist"
             ],
             "image": [
                 "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/agent.png"
@@ -9048,11 +9899,69 @@
         }
     },
     {
+        "location": "/entity/5UhocnKx2iCE",
+        "properties": {
+            "label": [
+                "Ebe-Polka di J. Rousselot.",
+                "Ebe-Polka"
+            ],
+            "class": [
+                "Manifestation"
+            ],
+            "aliases": [],
+            "description": [],
+            "instance of": [
+                "notated music"
+            ],
+            "part of": [
+                "Giornale delle famiglie"
+            ],
+            "contributor": [
+                "James Rousselot",
+                "Berta Rousselot"
+            ],
+            "holding institution": [
+                "Biblioteca comunale di Ala"
+            ],
+            "instrumentation": [
+                "piano"
+            ],
+            "place": [
+                "Milano"
+            ],
+            "form of creative work": [
+                "polka"
+            ],
+            "image": [
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.100_03/IMG20261109090956.jpg"
+            ]
+        }
+    },
+    {
+        "location": "/entity/o5r76p7RqEjJ",
+        "properties": {
+            "label": [
+                "night"
+            ],
+            "class": [
+                "Concept"
+            ],
+            "aliases": [
+                "soir",
+                "evening"
+            ],
+            "description": [],
+            "image": [
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/concept.png"
+            ]
+        }
+    },
+    {
         "location": "/entity/Z7RsjHQseoro",
         "properties": {
             "label": [
-                "Les pionniers : choeur de A. Rocheblave ; transcription pour piano à 4 mains.",
-                "Les pionniers. Choeur. Transcription pour piano à 4 mains"
+                "Les pionniers. Choeur. Transcription pour piano à 4 mains",
+                "Les pionniers : choeur de A. Rocheblave ; transcription pour piano à 4 mains."
             ],
             "class": [
                 "Manifestation"
@@ -9076,8 +9985,7 @@
                 "Biblioteca comunale di Ala"
             ],
             "instrumentation": [
-                "piano four hands",
-                "choir"
+                "piano four hands"
             ],
             "language": [
                 "French"
@@ -9086,7 +9994,7 @@
                 "Paris"
             ],
             "image": [
-                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/manifestation.png"
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.83_15/IMG20261027141703.jpg"
             ]
         }
     },
@@ -9094,8 +10002,8 @@
         "location": "/entity/jEQW3gkD2hGB",
         "properties": {
             "label": [
-                "Le Pinson",
-                "Le Pinson ou le bien pour le mal"
+                "Le Pinson ou le bien pour le mal",
+                "Le Pinson"
             ],
             "class": [
                 "Manifestation"
@@ -9112,16 +10020,16 @@
                 "1853-01-01"
             ],
             "contributor": [
-                "Louis Rauis",
-                "Victor Lefèvre"
+                "Victor Lefèvre",
+                "Louis Rauis"
             ],
             "holding institution": [
-                "Royal Library of Belgium",
-                "Orpheus Instituut"
+                "Orpheus Instituut",
+                "Royal Library of Belgium"
             ],
             "instrumentation": [
-                "voice",
-                "piano"
+                "piano",
+                "voice"
             ],
             "language": [
                 "French"
@@ -9188,6 +10096,39 @@
         }
     },
     {
+        "location": "/entity/Lj4LrXPFJgHq",
+        "properties": {
+            "label": [
+                "Il tesoro delle giovani madri. Giornale illustrato delle spose e delle famiglie"
+            ],
+            "class": [
+                "Organisation"
+            ],
+            "aliases": [
+                "Il tesoro delle giovani madri"
+            ],
+            "description": [
+                "Italian periodical founded by Alaide Gualberta Beccari in 1875."
+            ],
+            "instance of": [
+                "periodical"
+            ],
+            "date": [
+                1875
+            ],
+            "contributor": [
+                "Alaide Gualberta Beccari"
+            ],
+            "place": [
+                "Milano",
+                "Italy"
+            ],
+            "image": [
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/organisation.png"
+            ]
+        }
+    },
+    {
         "location": "/entity/UmAvUECZ97n7",
         "properties": {
             "label": [
@@ -9207,8 +10148,8 @@
             ],
             "date": [],
             "contributor": [
-                "Abonnés du Journal des Demoiselles",
-                "Nicolau Manent"
+                "Nicolau Manent",
+                "Abonnés du Journal des Demoiselles"
             ],
             "holding institution": [
                 "Royal Conservatory of Brussels"
@@ -9243,12 +10184,12 @@
                 "Journal des demoiselles"
             ],
             "date": [
-                "1879-10-01",
-                "1879-01-01"
+                "1879-01-01",
+                "1879-10-01"
             ],
             "contributor": [
-                "Hortense Wild",
-                "Marie Antonine Joséphine de Gramont"
+                "Marie Antonine Joséphine de Gramont",
+                "Hortense Wild"
             ],
             "holding institution": [
                 "Royal Conservatory of Brussels"
@@ -9298,6 +10239,27 @@
         }
     },
     {
+        "location": "/entity/AaYJETu588YH",
+        "properties": {
+            "label": [
+                "fugue"
+            ],
+            "class": [
+                "Concept"
+            ],
+            "aliases": [
+                "fuga"
+            ],
+            "description": [],
+            "instance of": [
+                "type of musical work"
+            ],
+            "image": [
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/concept.png"
+            ]
+        }
+    },
+    {
         "location": "/entity/5QLeFuHN6G3A",
         "properties": {
             "label": [
@@ -9325,8 +10287,8 @@
                 "Orpheus Instituut"
             ],
             "instrumentation": [
-                "voice",
-                "piano"
+                "piano",
+                "voice"
             ],
             "language": [
                 "French"
@@ -9362,8 +10324,8 @@
             ],
             "date": [],
             "contributor": [
-                "Abonnés du Journal des Demoiselles",
-                "A. Daguin"
+                "A. Daguin",
+                "Abonnés du Journal des Demoiselles"
             ],
             "holding institution": [
                 "Royal Conservatory of Brussels"
@@ -9617,8 +10579,8 @@
         "location": "/entity/jFn4UqJzNzoB",
         "properties": {
             "label": [
-                "Blondine : Scottisch par Alfred Systermans",
-                "Blondine. Scottisch"
+                "Blondine. Scottisch",
+                "Blondine : Scottisch par Alfred Systermans"
             ],
             "class": [
                 "Manifestation"
@@ -9632,8 +10594,8 @@
                 "Journal des demoiselles"
             ],
             "date": [
-                "1863-07",
-                1863
+                1863,
+                "1863-07"
             ],
             "contributor": [
                 "Alfred Systermans"
@@ -9659,8 +10621,8 @@
         "location": "/entity/gLFPG899X7sw",
         "properties": {
             "label": [
-                "Le soir. Mélodie",
-                "Le soir : mélodie de Weber ; paroles de Paul Dubourg."
+                "Le soir : mélodie de Weber ; paroles de Paul Dubourg.",
+                "Le soir. Mélodie"
             ],
             "class": [
                 "Manifestation"
@@ -9685,8 +10647,8 @@
                 "Biblioteca comunale di Ala"
             ],
             "instrumentation": [
-                "voice",
-                "piano"
+                "piano",
+                "voice"
             ],
             "language": [
                 "French"
@@ -9698,7 +10660,7 @@
                 "mélodie"
             ],
             "image": [
-                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/manifestation.png"
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.83_12/IMG20261027141448.jpg"
             ]
         }
     },
@@ -9724,6 +10686,51 @@
             ],
             "image": [
                 "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/agent.png"
+            ]
+        }
+    },
+    {
+        "location": "/entity/mNbMWRpq4jMk",
+        "properties": {
+            "label": [
+                "Sonate XII Mozart.",
+                "Sonate XII. Mozart"
+            ],
+            "class": [
+                "Manifestation"
+            ],
+            "aliases": [],
+            "description": [],
+            "instance of": [
+                "notated music"
+            ],
+            "part of": [
+                "Journal des demoiselles"
+            ],
+            "date": [
+                1868,
+                "1869-09"
+            ],
+            "contributor": [
+                "Wolfgang Amadeus Mozart"
+            ],
+            "holding institution": [
+                "Biblioteca comunale di Ala"
+            ],
+            "instrumentation": [
+                "piano"
+            ],
+            "place": [
+                "Paris"
+            ],
+            "based_on": [
+                "Piano Sonata No.4 in E-flat major"
+            ],
+            "form of creative work": [
+                "piano sonata"
+            ],
+            "image": [
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.83_20/IMG20261028150102.jpg"
             ]
         }
     },
@@ -9816,6 +10823,22 @@
         }
     },
     {
+        "location": "/entity/8vRCdiKDq32K",
+        "properties": {
+            "label": [
+                "season"
+            ],
+            "class": [
+                "Concept"
+            ],
+            "aliases": [],
+            "description": [],
+            "image": [
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/concept.png"
+            ]
+        }
+    },
+    {
         "location": "/entity/mscfQWWqDRcw",
         "properties": {
             "label": [
@@ -9869,8 +10892,8 @@
                 "Place"
             ],
             "aliases": [
-                "Frankrijk",
-                "Francia"
+                "Francia",
+                "Frankrijk"
             ],
             "description": [],
             "instance of": [
@@ -9916,8 +10939,8 @@
                 "Agent"
             ],
             "aliases": [
-                "Mme Adam Boisgontier",
-                "Elisa Adam-Boisgontier"
+                "Elisa Adam-Boisgontier",
+                "Mme Adam Boisgontier"
             ],
             "description": [],
             "gender": [
@@ -9949,6 +10972,34 @@
             ],
             "image": [
                 "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/concept.png"
+            ]
+        }
+    },
+    {
+        "location": "/entity/PfFwbkAMA4Wu",
+        "properties": {
+            "label": [
+                "Giornale delle famiglie"
+            ],
+            "class": [
+                "Organisation"
+            ],
+            "aliases": [
+                "La ricamatrice"
+            ],
+            "description": [],
+            "instance of": [
+                "periodical"
+            ],
+            "date": [
+                1863
+            ],
+            "place": [
+                "Milano",
+                "Italy"
+            ],
+            "image": [
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/organisation.png"
             ]
         }
     },
@@ -10095,6 +11146,28 @@
         }
     },
     {
+        "location": "/entity/6QhxoZ22fraC",
+        "properties": {
+            "label": [
+                "Berta Rousselot"
+            ],
+            "class": [
+                "Agent"
+            ],
+            "aliases": [],
+            "description": [],
+            "instance of": [
+                "human"
+            ],
+            "gender": [
+                "female"
+            ],
+            "image": [
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/agent.png"
+            ]
+        }
+    },
+    {
         "location": "/entity/PnWGQzxqsYz8",
         "properties": {
             "label": [
@@ -10113,8 +11186,8 @@
                 "Journal des demoiselles"
             ],
             "contributor": [
-                "Abonnés du Journal des Demoiselles",
-                "Alexandre Fessy"
+                "Alexandre Fessy",
+                "Abonnés du Journal des Demoiselles"
             ],
             "holding institution": [
                 "Royal Conservatory of Brussels"
@@ -10238,8 +11311,8 @@
                 "Royal Conservatory of Antwerp"
             ],
             "instrumentation": [
-                "voice",
-                "piano"
+                "piano",
+                "voice"
             ],
             "language": [
                 "French"
@@ -10332,8 +11405,8 @@
             "aliases": [],
             "description": [],
             "instance of": [
-                "chamber opera",
-                "operetta"
+                "operetta",
+                "chamber opera"
             ],
             "part of": [
                 "Journal des demoiselles"
@@ -10342,16 +11415,16 @@
                 "1877-01-01"
             ],
             "contributor": [
-                "Louis Bordèse",
-                "Achille de Lauzières"
+                "Achille de Lauzières",
+                "Louis Bordèse"
             ],
             "holding institution": [
                 "International Music Score Library Project",
                 "Royal Conservatory of Brussels"
             ],
             "instrumentation": [
-                "voice",
-                "piano"
+                "piano",
+                "voice"
             ],
             "language": [
                 "French"
@@ -10466,8 +11539,8 @@
         "location": "/entity/g6Fved5zbiw5",
         "properties": {
             "label": [
-                "Valse brillante : Op. 34 Fr. Chopin",
-                "Valse brillante. Op. 34 Fr. Chopin"
+                "Valse brillante. Op. 34 Fr. Chopin",
+                "Valse brillante : Op. 34 Fr. Chopin"
             ],
             "class": [
                 "Manifestation"
@@ -10503,7 +11576,7 @@
                 "waltz"
             ],
             "image": [
-                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/manifestation.png"
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.83_07/IMG20261027141034.jpg"
             ]
         }
     },
@@ -10511,14 +11584,16 @@
         "location": "/entity/aAwRBxbZtQ2U",
         "properties": {
             "label": [
-                "La campanella : choeur pour trois voix égales : accompagnement de piano ad lib. paroles de M.me Adam Boisgontier ; musique de A. Rocheblave .",
-                "La campanella. Choeur pour trois voix égales"
+                "La campanella. Choeur pour trois voix égales",
+                "La campanella : choeur pour trois voix égales : accompagnement de piano ad lib. paroles de M.me Adam Boisgontier ; musique de A. Rocheblave ."
             ],
             "class": [
                 "Manifestation"
             ],
             "aliases": [],
-            "description": [],
+            "description": [
+                "For 3-voice choir and \"clochette\" (some sort of bell percussion) ad libitum."
+            ],
             "instance of": [
                 "notated music"
             ],
@@ -10530,15 +11605,16 @@
                 1868
             ],
             "contributor": [
-                "Antoine Rocheblave",
-                "Élisa Adam-Boisgontier"
+                "Élisa Adam-Boisgontier",
+                "Antoine Rocheblave"
             ],
             "holding institution": [
                 "Biblioteca comunale di Ala"
             ],
             "instrumentation": [
-                "voice",
-                "piano"
+                "piano",
+                "percussion instrument",
+                "voice"
             ],
             "language": [
                 "French"
@@ -10550,7 +11626,34 @@
                 "choral music"
             ],
             "image": [
-                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/manifestation.png"
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.83_08/IMG20261027141143.jpg"
+            ]
+        }
+    },
+    {
+        "location": "/entity/bNzqiRywp8Qw",
+        "properties": {
+            "label": [
+                "Prelude and Fugue in C minor, BWV 847"
+            ],
+            "class": [
+                "Work"
+            ],
+            "aliases": [
+                "BWV 847"
+            ],
+            "description": [],
+            "instance of": [
+                "musical work"
+            ],
+            "contributor": [
+                "Johann Sebastian Bach"
+            ],
+            "form of creative work": [
+                "fugue"
+            ],
+            "image": [
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/work.png"
             ]
         }
     },
@@ -10619,6 +11722,72 @@
         }
     },
     {
+        "location": "/entity/kK2P3yHrGFRm",
+        "properties": {
+            "label": [
+                "Giuditta Rezzonico Lampugnani"
+            ],
+            "class": [
+                "Agent"
+            ],
+            "aliases": [],
+            "description": [],
+            "instance of": [
+                "human"
+            ],
+            "gender": [
+                "female"
+            ],
+            "occupation": [
+                "editor"
+            ],
+            "image": [
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/agent.png"
+            ]
+        }
+    },
+    {
+        "location": "/entity/YECSKcZTPCkT",
+        "properties": {
+            "label": [
+                "Lisa. Polka",
+                "Lisa : polka di Luigi Biasi."
+            ],
+            "class": [
+                "Manifestation"
+            ],
+            "aliases": [],
+            "description": [],
+            "instance of": [
+                "notated music"
+            ],
+            "part of": [
+                "Giornale delle famiglie"
+            ],
+            "date": [
+                "1868-01"
+            ],
+            "contributor": [
+                "Luigi De Biasi"
+            ],
+            "holding institution": [
+                "Biblioteca comunale di Ala"
+            ],
+            "instrumentation": [
+                "piano"
+            ],
+            "place": [
+                "Milano"
+            ],
+            "form of creative work": [
+                "polka"
+            ],
+            "image": [
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.100_05/IMG20261109091403.jpg"
+            ]
+        }
+    },
+    {
         "location": "/entity/XP2eoc3jqCp2",
         "properties": {
             "label": [
@@ -10638,8 +11807,8 @@
         "location": "/entity/i2mBJYGW7oT6",
         "properties": {
             "label": [
-                "Julia-redowa",
-                "Julia-redowa : à ma soeur Julie / par Célestin Demeur"
+                "Julia-redowa : à ma soeur Julie / par Célestin Demeur",
+                "Julia-redowa"
             ],
             "class": [
                 "Manifestation"
@@ -10654,8 +11823,8 @@
             ],
             "date": [],
             "contributor": [
-                "Célestin Demeur",
                 "Julie Demeur",
+                "Célestin Demeur",
                 "Abonnés du Journal des Demoiselles"
             ],
             "holding institution": [
@@ -10771,8 +11940,11 @@
             "place": [
                 "Paris"
             ],
+            "form of creative work": [
+                "waltz"
+            ],
             "image": [
-                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/manifestation.png"
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.83_18/IMG20261028145738.jpg"
             ]
         }
     },
@@ -10919,9 +12091,9 @@
                 "Munich Digitization Center"
             ],
             "instrumentation": [
-                "voice",
                 "piano",
-                "guitar"
+                "guitar",
+                "voice"
             ],
             "language": [
                 "French"
@@ -11254,12 +12426,39 @@
                 "human"
             ],
             "occupation": [
-                "composer",
+                "editor",
                 "music critic",
-                "editor"
+                "composer"
             ],
             "image": [
                 "https://upload.wikimedia.org/wikipedia/commons/8/89/Juliette_Dillon_d%C3%A9tail.jpg"
+            ]
+        }
+    },
+    {
+        "location": "/entity/dVY8tjHqxnNd",
+        "properties": {
+            "label": [
+                "Piano Sonata No. 8 Op. 13"
+            ],
+            "class": [
+                "Work"
+            ],
+            "aliases": [
+                "Sonata Pathétique"
+            ],
+            "description": [],
+            "instance of": [
+                "musical work"
+            ],
+            "contributor": [
+                "Ludwig van Beethoven"
+            ],
+            "form of creative work": [
+                "piano sonata"
+            ],
+            "image": [
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/work.png"
             ]
         }
     },
@@ -11328,8 +12527,8 @@
                 "Journal des demoiselles"
             ],
             "date": [
-                1867,
-                "1867-09"
+                "1867-09",
+                1867
             ],
             "contributor": [
                 "Olympe Caroline d'Oultremont",
@@ -11348,7 +12547,7 @@
                 "polka"
             ],
             "image": [
-                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/manifestation.png"
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.83_02/IMG20261027140621.jpg"
             ]
         }
     },
@@ -11374,16 +12573,16 @@
                 "1856-09"
             ],
             "contributor": [
+                "Délia Belloni",
                 "A. Vialon",
-                "Antoine Scard",
-                "Délia Belloni"
+                "Antoine Scard"
             ],
             "holding institution": [
                 "Royal Conservatory of Brussels"
             ],
             "instrumentation": [
-                "voice",
-                "piano"
+                "piano",
+                "voice"
             ],
             "language": [
                 "French"
@@ -11421,6 +12620,50 @@
             ],
             "image": [
                 "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/agent.png"
+            ]
+        }
+    },
+    {
+        "location": "/entity/jLqXyvLKWhbx",
+        "properties": {
+            "label": [
+                "Fugue à 3 parties",
+                "Fugue à 3 parties. J. S. Bach"
+            ],
+            "class": [
+                "Manifestation"
+            ],
+            "aliases": [],
+            "description": [],
+            "instance of": [
+                "notated music"
+            ],
+            "part of": [
+                "Journal des demoiselles"
+            ],
+            "date": [
+                1866
+            ],
+            "contributor": [
+                "Johann Sebastian Bach"
+            ],
+            "holding institution": [
+                "Biblioteca Thun"
+            ],
+            "instrumentation": [
+                "piano"
+            ],
+            "place": [
+                "Paris"
+            ],
+            "based_on": [
+                "Prelude and Fugue in C minor, BWV 847"
+            ],
+            "form of creative work": [
+                "fugue"
+            ],
+            "image": [
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-TN0249_APTN_BibThun_XXI_0605_01/IT-TN0249_APTN_BibThun_XXI_0605_001.jpg"
             ]
         }
     },
@@ -11463,8 +12706,8 @@
                 "male"
             ],
             "occupation": [
-                "librettist",
-                "lyricist"
+                "lyricist",
+                "librettist"
             ],
             "image": [
                 "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/agent.png"
@@ -11481,8 +12724,8 @@
                 "Place"
             ],
             "aliases": [
-                "Antwerpen",
-                "Anvers"
+                "Anvers",
+                "Antwerpen"
             ],
             "description": [],
             "place": [
@@ -11558,8 +12801,8 @@
                 "human"
             ],
             "occupation": [
-                "poet",
-                "lyricist"
+                "lyricist",
+                "poet"
             ],
             "image": [
                 "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/agent.png"
@@ -11672,15 +12915,15 @@
                 "Trésor des demoiselles"
             ],
             "contributor": [
-                "Johannes Verhulst",
-                "Victor Hugo"
+                "Victor Hugo",
+                "Johannes Verhulst"
             ],
             "holding institution": [
                 "Royal Conservatory of Antwerp"
             ],
             "instrumentation": [
-                "voice",
-                "piano"
+                "piano",
+                "voice"
             ],
             "language": [
                 "French"
@@ -11693,49 +12936,6 @@
             ],
             "image": [
                 "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/RCA-12971543/20260608141705109_0014.jpg"
-            ]
-        }
-    },
-    {
-        "location": "/entity/Uv8NxNAsQurk",
-        "properties": {
-            "label": [
-                "La leçon de Pierre",
-                "La leçon de Pierre paroles de André Lénéka ; musique de Georges Douay."
-            ],
-            "class": [
-                "Manifestation"
-            ],
-            "aliases": [],
-            "description": [],
-            "instance of": [
-                "notated music"
-            ],
-            "part of": [
-                "Journal des demoiselles"
-            ],
-            "date": [
-                1896
-            ],
-            "contributor": [
-                "André Lénéka",
-                "Georges Douay"
-            ],
-            "holding institution": [
-                "Biblioteca Civica Girolamo Tartarotti"
-            ],
-            "instrumentation": [
-                "voice",
-                "piano"
-            ],
-            "place": [
-                "Paris"
-            ],
-            "form of creative work": [
-                "song"
-            ],
-            "image": [
-                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/manifestation.png"
             ]
         }
     },
@@ -11757,8 +12957,8 @@
                 "male"
             ],
             "occupation": [
-                "composer",
-                "librettist"
+                "librettist",
+                "composer"
             ],
             "image": [
                 "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/agent.png"
@@ -11862,15 +13062,15 @@
                 1897
             ],
             "contributor": [
-                "Ferdinand Misti-Mifliez",
-                "Théodore Botrel"
+                "Théodore Botrel",
+                "Ferdinand Misti-Mifliez"
             ],
             "holding institution": [
                 "Biblioteca Civica Girolamo Tartarotti"
             ],
             "instrumentation": [
-                "voice",
-                "piano"
+                "piano",
+                "voice"
             ],
             "language": [
                 "French"
@@ -11885,7 +13085,7 @@
                 "song"
             ],
             "image": [
-                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/manifestation.png"
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ROVERETO_SM2246/020.jpg"
             ]
         }
     },
@@ -11911,8 +13111,8 @@
                 "1856-01-01"
             ],
             "contributor": [
-                "Adolphe Aimé Lecadre",
-                "Charles Delioux"
+                "Charles Delioux",
+                "Adolphe Aimé Lecadre"
             ],
             "holding institution": [
                 "Orpheus Instituut"
@@ -12012,16 +13212,16 @@
                 "1837-01-01"
             ],
             "contributor": [
-                "Auguste Marquerie",
-                "Joseph Vimeux"
+                "Joseph Vimeux",
+                "Auguste Marquerie"
             ],
             "holding institution": [
                 "Munich Digitization Center"
             ],
             "instrumentation": [
-                "voice",
                 "piano",
-                "guitar"
+                "guitar",
+                "voice"
             ],
             "language": [
                 "French"
@@ -12149,6 +13349,57 @@
         }
     },
     {
+        "location": "/entity/LXzBMMTJ73RC",
+        "properties": {
+            "label": [
+                "Bologna"
+            ],
+            "class": [
+                "Place"
+            ],
+            "aliases": [],
+            "description": [],
+            "place": [
+                "Italy"
+            ],
+            "image": [
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/place.png"
+            ]
+        }
+    },
+    {
+        "location": "/entity/6QaTc4bLvoLT",
+        "properties": {
+            "label": [
+                "Il tesoro delle famiglie. Giornale bimensile istruttivo, pittoresco, di mode, lavori femminili"
+            ],
+            "class": [
+                "Organisation"
+            ],
+            "aliases": [
+                "Almanacco illustrato del tesoro delle famiglie",
+                "Il tesoro delle famiglie"
+            ],
+            "description": [],
+            "instance of": [
+                "periodical"
+            ],
+            "date": [
+                1867
+            ],
+            "contributor": [
+                "Edoardo Songozo"
+            ],
+            "place": [
+                "Milano",
+                "Italy"
+            ],
+            "image": [
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/organisation.png"
+            ]
+        }
+    },
+    {
         "location": "/entity/VsU7Hy7ZpQUd",
         "properties": {
             "label": [
@@ -12176,8 +13427,8 @@
                 "Royal Conservatory of Brussels"
             ],
             "instrumentation": [
-                "voice",
-                "piano"
+                "piano",
+                "voice"
             ],
             "place": [
                 "Brussels"
@@ -12307,8 +13558,8 @@
                 "female"
             ],
             "occupation": [
-                "poet",
-                "lyricist"
+                "lyricist",
+                "poet"
             ],
             "image": [
                 "https://upload.wikimedia.org/wikipedia/commons/b/b6/Amable_Tastu_by_Constance_Mayer.jpg"
@@ -12536,8 +13787,8 @@
         "location": "/entity/9Rc8SbHP9LwF",
         "properties": {
             "label": [
-                "Neptune: quadrille pour le piano",
-                "Neptune. Quadrille pour le piano"
+                "Neptune. Quadrille pour le piano",
+                "Neptune: quadrille pour le piano"
             ],
             "class": [
                 "Manifestation"
@@ -12554,8 +13805,8 @@
                 1853
             ],
             "contributor": [
-                "Charles Le Corbeiller",
-                "Abonées du Journal des Dames et Demoiselles"
+                "Abonées du Journal des Dames et Demoiselles",
+                "Charles Le Corbeiller"
             ],
             "holding institution": [
                 "Royal Conservatory of Antwerp"
@@ -12626,11 +13877,29 @@
         }
     },
     {
+        "location": "/entity/K2dA8EdUCLES",
+        "properties": {
+            "label": [
+                "musical work"
+            ],
+            "class": [
+                "Concept"
+            ],
+            "aliases": [
+                "music composition"
+            ],
+            "description": [],
+            "image": [
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/concept.png"
+            ]
+        }
+    },
+    {
         "location": "/entity/khP6zus8Xcy7",
         "properties": {
             "label": [
-                "Thalie: Polka mazurka.",
-                "Thalie"
+                "Thalie",
+                "Thalie: Polka mazurka."
             ],
             "class": [
                 "Manifestation"
@@ -12659,8 +13928,8 @@
                 "Brussels"
             ],
             "form of creative work": [
-                "mazurka",
-                "polka"
+                "polka",
+                "mazurka"
             ],
             "image": [
                 "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/OI-20143702p44/orp-talex-thalie-20143702p44-ps-00001.jpg"
@@ -12686,8 +13955,8 @@
                 "Journal des demoiselles"
             ],
             "date": [
-                "1869-09",
-                1869
+                1869,
+                "1869-09"
             ],
             "contributor": [
                 "Gatien Marcailhou"
@@ -12708,7 +13977,7 @@
                 "quadrille"
             ],
             "image": [
-                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/manifestation.png"
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.83_22/IMG20261028150243.jpg"
             ]
         }
     },
@@ -12746,8 +14015,8 @@
                 "Place"
             ],
             "aliases": [
-                "Gand",
-                "Gent"
+                "Gent",
+                "Gand"
             ],
             "description": [],
             "instance of": [
@@ -12762,11 +14031,27 @@
         }
     },
     {
+        "location": "/entity/an8Ffg9HxUJS",
+        "properties": {
+            "label": [
+                "fictional character"
+            ],
+            "class": [
+                "Concept"
+            ],
+            "aliases": [],
+            "description": [],
+            "image": [
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/concept.png"
+            ]
+        }
+    },
+    {
         "location": "/entity/Vx5Z3bQhWmGD",
         "properties": {
             "label": [
-                "Souviens-toi! : mélodie paroles de Paul Dubourg ; musique de Mendelssohn.",
-                "Souviens-toi! Mélodie"
+                "Souviens-toi! Mélodie",
+                "Souviens-toi! : mélodie paroles de Paul Dubourg ; musique de Mendelssohn."
             ],
             "class": [
                 "Manifestation"
@@ -12791,8 +14076,8 @@
                 "Biblioteca comunale di Ala"
             ],
             "instrumentation": [
-                "voice",
-                "piano"
+                "piano",
+                "voice"
             ],
             "language": [
                 "French"
@@ -12804,7 +14089,7 @@
                 "mélodie"
             ],
             "image": [
-                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/manifestation.png"
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.83_14/IMG20261027141648.jpg"
             ]
         }
     },
@@ -12812,8 +14097,8 @@
         "location": "/entity/WupsdmYavjF7",
         "properties": {
             "label": [
-                "Grande valse brillante. Op. 18 Fr. Chopin",
-                "Grande valse brillante : op. 18 Fr. Chopin."
+                "Grande valse brillante : op. 18 Fr. Chopin.",
+                "Grande valse brillante. Op. 18 Fr. Chopin"
             ],
             "class": [
                 "Manifestation"
@@ -12827,7 +14112,7 @@
                 "Journal des demoiselles"
             ],
             "date": [
-                1869
+                "1869-07"
             ],
             "contributor": [
                 "Frédéric Chopin"
@@ -12848,7 +14133,7 @@
                 "waltz"
             ],
             "image": [
-                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/manifestation.png"
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.83_19/IMG20261028145759.jpg"
             ]
         }
     },
@@ -12872,15 +14157,15 @@
             ],
             "date": [],
             "contributor": [
-                "Abonnés du Journal des Demoiselles",
-                "Eugène Talbot"
+                "Eugène Talbot",
+                "Abonnés du Journal des Demoiselles"
             ],
             "holding institution": [
                 "Royal Conservatory of Brussels"
             ],
             "instrumentation": [
-                "voice",
-                "piano"
+                "piano",
+                "voice"
             ],
             "language": [
                 "French"
@@ -12925,11 +14210,11 @@
                 "Paris"
             ],
             "form of creative work": [
-                "chamber music",
-                "duet"
+                "duet",
+                "chamber music"
             ],
             "image": [
-                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/manifestation.png"
+                "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/IT-ALA_a.Mus.83_09/IMG20261027141230.jpg"
             ]
         }
     },
@@ -12951,8 +14236,8 @@
                 "male"
             ],
             "occupation": [
-                "poet",
-                "lyricist"
+                "lyricist",
+                "poet"
             ],
             "image": [
                 "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/agent.png"
@@ -13162,8 +14447,8 @@
                 "male"
             ],
             "occupation": [
-                "composer",
-                "writer"
+                "writer",
+                "composer"
             ],
             "image": [
                 "https://upload.wikimedia.org/wikipedia/commons/d/db/Octave_Fouque_par_D%C3%A9li%C3%A9%2C_d%C3%A9tail.jpg"
