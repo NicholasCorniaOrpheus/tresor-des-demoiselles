@@ -6,34 +6,34 @@
 @prefix tdd: <https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-tdd:i2mBJYGW7oT6-EhRzdtRMLEuY a rdf:Statement ;
+tdd:i2mBJYGW7oT6-APrAuruNwWwB a rdf:Statement ;
     bf:heldBy tdd:iKoQN6jW4jjj ;
-    rdf:object "N0a0b0355005b40609ac180de2d726039" ;
+    rdf:object "N43670b39ca9d4af3994eff6eed77a793" ;
     rdf:predicate wdt:P747 ;
     rdf:subject tdd:i2mBJYGW7oT6 ;
     schema:url <https://catalog.b-bc.org/cgi-bin/koha/opac-detail.pl?biblionumber=61735> .
 
-tdd:i2mBJYGW7oT6-N66tPAYkN7XR a rdf:Statement ;
-    bf:Role tdd:FM6DzoKyNv6j ;
-    rdf:object tdd:PpdnGxSwgUQD ;
-    rdf:predicate dcterms:contributor ;
-    rdf:subject tdd:i2mBJYGW7oT6 .
-
-tdd:i2mBJYGW7oT6-T3wXcoMiJF8H a rdf:Statement ;
+tdd:i2mBJYGW7oT6-DhAgL3LFp8tq a rdf:Statement ;
     wdt:P1114 "1" ;
     rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
     rdf:predicate wdt:P870 ;
     rdf:subject tdd:i2mBJYGW7oT6 .
 
-tdd:i2mBJYGW7oT6-VT4H9e922beN a rdf:Statement ;
+tdd:i2mBJYGW7oT6-E2JmE9vJfWGd a rdf:Statement ;
+    bf:Role tdd:9Y8pKvFMJST5 ;
+    rdf:object tdd:gM8jfdtRkzP9 ;
+    rdf:predicate dcterms:contributor ;
+    rdf:subject tdd:i2mBJYGW7oT6 .
+
+tdd:i2mBJYGW7oT6-Ghg84qoFTu9M a rdf:Statement ;
     bf:Role tdd:FM6DzoKyNv6j ;
     rdf:object tdd:jUohUDQ7mo5u ;
     rdf:predicate dcterms:contributor ;
     rdf:subject tdd:i2mBJYGW7oT6 .
 
-tdd:i2mBJYGW7oT6-jVTkenwARsWM a rdf:Statement ;
-    bf:Role tdd:9Y8pKvFMJST5 ;
-    rdf:object tdd:gM8jfdtRkzP9 ;
+tdd:i2mBJYGW7oT6-gddjDRabuFZ2 a rdf:Statement ;
+    bf:Role tdd:FM6DzoKyNv6j ;
+    rdf:object tdd:PpdnGxSwgUQD ;
     rdf:predicate dcterms:contributor ;
     rdf:subject tdd:i2mBJYGW7oT6 .
 

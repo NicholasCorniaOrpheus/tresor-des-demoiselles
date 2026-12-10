@@ -7,17 +7,17 @@
 @prefix wdt: <http://wikidata.org/entity/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-tdd:GYA62ZM8SThf-96GqEVcKAqUx a rdf:Statement ;
+tdd:GYA62ZM8SThf-7LBTLR6pGyVt a rdf:Statement ;
     bf:electronicLocator <https://archive.org/details/journaldesdemoi06unkngoog> ;
     bf:heldBy tdd:HzNj4duEtJSX ;
     wdt:P291 tdd:7VQdaj7JW86d ;
-    rdf:object "N0de2cc02ef4a4eedaa8dda53680abc3f" ;
+    rdf:object "N072a8bded99f41a08451d2193c2138fe" ;
     rdf:predicate wdt:P747 ;
     rdf:subject tdd:GYA62ZM8SThf ;
     schema:datePublished "1870-01-01" ;
     schema:url <https://id.lib.harvard.edu/alma/990053803900203941/catalog> .
 
-tdd:GYA62ZM8SThf-BoyHkZJEdUM3 a rdf:Statement ;
+tdd:GYA62ZM8SThf-LdZX2hLYkSmJ a rdf:Statement ;
     rdf:object tdd:NS7S3TJjbHvU ;
     rdf:predicate dcterms:isPartOf ;
     rdf:subject tdd:GYA62ZM8SThf ;

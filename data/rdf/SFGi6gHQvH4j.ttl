@@ -7,37 +7,37 @@
 @prefix wdt: <http://wikidata.org/entity/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-tdd:SFGi6gHQvH4j-Cw7f83NuKaKV a rdf:Statement ;
+tdd:SFGi6gHQvH4j-4VfTwtRtNFQ5 a rdf:Statement ;
     rdf:object tdd:NS7S3TJjbHvU ;
     rdf:predicate dcterms:isPartOf ;
     rdf:subject tdd:SFGi6gHQvH4j ;
     schema:datePublished "1839-01-01" ;
     schema:volumeNumber 7 .
 
-tdd:SFGi6gHQvH4j-TCo9mZfsGLnR a rdf:Statement ;
+tdd:SFGi6gHQvH4j-JzyoDqQ3JSqx a rdf:Statement ;
     wdt:P1114 "1" ;
     rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
     rdf:predicate wdt:P870 ;
     rdf:subject tdd:SFGi6gHQvH4j .
 
-tdd:SFGi6gHQvH4j-WikXYSzh8tky a rdf:Statement ;
+tdd:SFGi6gHQvH4j-TeMuqB2ikJF4 a rdf:Statement ;
     bf:Role tdd:9Y8pKvFMJST5 ;
     rdf:object tdd:PBr2jjFrFXnm ;
     rdf:predicate dcterms:contributor ;
     rdf:subject tdd:SFGi6gHQvH4j .
 
-tdd:SFGi6gHQvH4j-m75rwJnxi8hf a rdf:Statement ;
+tdd:SFGi6gHQvH4j-a5V3nKYoYFx3 a rdf:Statement ;
     bf:electronicLocator <https://www.digitale-sammlungen.de/en/view/bsb10359990> ;
     bf:heldBy tdd:PSaEANSLWUfh ;
     wdt:P291 tdd:7VQdaj7JW86d ;
     wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10359990/manifest> ;
-    rdf:object "N0b0c81b47a28444a8c314cb075d2a5e9" ;
+    rdf:object "N264c384afc01407f821cb069f5052202" ;
     rdf:predicate wdt:P747 ;
     rdf:subject tdd:SFGi6gHQvH4j ;
     schema:datePublished "1839-01-01" ;
     schema:url <https://mdz-nbn-resolving.de/details:bsb10359990> .
 
-tdd:SFGi6gHQvH4j-miarnFE5ojqv a rdf:Statement ;
+tdd:SFGi6gHQvH4j-myF6kAiphQx4 a rdf:Statement ;
     bf:Role tdd:cZsa9QkDZfZY ;
     rdf:object tdd:CaRovnpexber ;
     rdf:predicate dcterms:contributor ;

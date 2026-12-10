@@ -8,24 +8,24 @@
 @prefix wdt: <http://wikidata.org/entity/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-tdd:6XQw6vXJb4qt-3TBueCVEon6H a rdf:Statement ;
+tdd:6XQw6vXJb4qt-7eJQyHDzitdv a rdf:Statement ;
+    bf:Note "Reprint of vol. 25 of 1857 probably using the same printing plates of the original Parisian edition." ;
+    rdf:object tdd:NS7S3TJjbHvU ;
+    rdf:predicate wdt:P144 ;
+    rdf:subject tdd:6XQw6vXJb4qt .
+
+tdd:6XQw6vXJb4qt-PbMsDfCR585P a rdf:Statement ;
     rdf:object tdd:VWaxuELqVfKN ;
     rdf:predicate dcterms:isPartOf ;
     rdf:subject tdd:6XQw6vXJb4qt ;
     schema:datePublished "1857-01-01" ;
     schema:volumeNumber 25 .
 
-tdd:6XQw6vXJb4qt-H6dn7NUFjtAe a rdf:Statement ;
-    bf:Note "Reprint of vol. 25 of 1857 probably using the same printing plates of the original Parisian edition." ;
-    rdf:object tdd:NS7S3TJjbHvU ;
-    rdf:predicate wdt:P144 ;
-    rdf:subject tdd:6XQw6vXJb4qt .
-
-tdd:6XQw6vXJb4qt-eUSdXdKqyU2r a rdf:Statement ;
+tdd:6XQw6vXJb4qt-WisBh9EDpUVd a rdf:Statement ;
     bf:heldBy tdd:nvkQnSyBbvsT ;
     wdt:P291 tdd:BxHoLQMESXU2,
         tdd:CEnnWH4uZsFX ;
-    rdf:object "Nfe147841bd9e4d0e8cffad74e2af92f3" ;
+    rdf:object "Naa9ff64793224585b4f4cd4d31847bc5" ;
     rdf:predicate wdt:P747 ;
     rdf:subject tdd:6XQw6vXJb4qt ;
     schema:datePublished "1857-01-01" ;

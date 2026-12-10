@@ -6,16 +6,16 @@
 @prefix tdd: <https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-tdd:dotvkxrkZXYu-5k67frocM9xS a rdf:Statement ;
-    wdt:P854 <https://www.artlyrique.fr/personnages/Rocheblave.html> ;
-    rdf:object "1829" ;
-    rdf:predicate schema:birthDate ;
-    rdf:subject tdd:dotvkxrkZXYu .
-
-tdd:dotvkxrkZXYu-Ee8YZynP2LKE a rdf:Statement ;
+tdd:dotvkxrkZXYu-8zzzK3UTRim2 a rdf:Statement ;
     wdt:P854 <https://www.artlyrique.fr/personnages/Rocheblave.html> ;
     rdf:object "1882" ;
     rdf:predicate schema:deathDate ;
+    rdf:subject tdd:dotvkxrkZXYu .
+
+tdd:dotvkxrkZXYu-jaesjGa8DYCw a rdf:Statement ;
+    wdt:P854 <https://www.artlyrique.fr/personnages/Rocheblave.html> ;
+    rdf:object "1829" ;
+    rdf:predicate schema:birthDate ;
     rdf:subject tdd:dotvkxrkZXYu .
 
 tdd:dotvkxrkZXYu a rdfs:Resource ;

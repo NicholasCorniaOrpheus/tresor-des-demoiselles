@@ -6,31 +6,31 @@
 @prefix tdd: <https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-tdd:M8TBQxpGybti-56SWt4mXfxRo a rdf:Statement ;
-    wdt:P1114 "1" ;
-    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
-    rdf:predicate wdt:P870 ;
-    rdf:subject tdd:M8TBQxpGybti .
-
-tdd:M8TBQxpGybti-66PvTsNjU3YL a rdf:Statement ;
-    bf:heldBy tdd:WYNgoYLdzNNR ;
-    wdt:P291 tdd:7VQdaj7JW86d ;
-    rdf:object "Nb25124c7c9e140bd93d5dd3c90b473e7" ;
-    rdf:predicate wdt:P747 ;
-    rdf:subject tdd:M8TBQxpGybti ;
-    schema:datePublished "1868" ;
-    schema:url <https://strutture-provincia.primo.exlibrisgroup.com/permalink/39SBT_INST/116i12g/alma991012400279706186> .
-
-tdd:M8TBQxpGybti-9s59XaDp43GS a rdf:Statement ;
+tdd:M8TBQxpGybti-4U6YSxDYVSFa a rdf:Statement ;
     rdf:object tdd:NS7S3TJjbHvU ;
     rdf:predicate dcterms:isPartOf ;
     rdf:subject tdd:M8TBQxpGybti ;
     schema:datePublished "1868-03" .
 
-tdd:M8TBQxpGybti-LzJr36jDgFLz a rdf:Statement ;
+tdd:M8TBQxpGybti-NfEZFpQjwaNx a rdf:Statement ;
     bf:Role tdd:9Y8pKvFMJST5 ;
     rdf:object tdd:V8FvqpV6QvB7 ;
     rdf:predicate dcterms:contributor ;
+    rdf:subject tdd:M8TBQxpGybti .
+
+tdd:M8TBQxpGybti-ekCtPaCQMpJK a rdf:Statement ;
+    bf:heldBy tdd:WYNgoYLdzNNR ;
+    wdt:P291 tdd:7VQdaj7JW86d ;
+    rdf:object "Nfc089d3a99c74fada1989d4f85ebce9f" ;
+    rdf:predicate wdt:P747 ;
+    rdf:subject tdd:M8TBQxpGybti ;
+    schema:datePublished "1868" ;
+    schema:url <https://strutture-provincia.primo.exlibrisgroup.com/permalink/39SBT_INST/116i12g/alma991012400279706186> .
+
+tdd:M8TBQxpGybti-nKZ6HY9SVYwt a rdf:Statement ;
+    wdt:P1114 "1" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
+    rdf:predicate wdt:P870 ;
     rdf:subject tdd:M8TBQxpGybti .
 
 tdd:M8TBQxpGybti a rdfs:Resource ;

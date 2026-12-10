@@ -5,15 +5,15 @@
 @prefix tdd: <https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-tdd:9ZJuv8atE4fA-8qwxJwZefmZT a rdf:Statement ;
-    bf:Role tdd:Mgp8YUwRv3Jz ;
-    rdf:object tdd:9ePAEBeWWE82 ;
+tdd:9ZJuv8atE4fA-7sawpEgkNtc5 a rdf:Statement ;
+    bf:Role tdd:9Y8pKvFMJST5 ;
+    rdf:object tdd:SuU5RRaXHL2Z ;
     rdf:predicate dcterms:contributor ;
     rdf:subject tdd:9ZJuv8atE4fA .
 
-tdd:9ZJuv8atE4fA-b2c3Nfs7oHEC a rdf:Statement ;
-    bf:Role tdd:9Y8pKvFMJST5 ;
-    rdf:object tdd:SuU5RRaXHL2Z ;
+tdd:9ZJuv8atE4fA-dZiLZPvhMQxb a rdf:Statement ;
+    bf:Role tdd:Mgp8YUwRv3Jz ;
+    rdf:object tdd:9ePAEBeWWE82 ;
     rdf:predicate dcterms:contributor ;
     rdf:subject tdd:9ZJuv8atE4fA .
 

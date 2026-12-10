@@ -6,30 +6,30 @@
 @prefix tdd: <https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-tdd:exPMVYFSrnT4-JZbSNKJxUHUx a rdf:Statement ;
+tdd:exPMVYFSrnT4-QtstL97ggq4W a rdf:Statement ;
+    bf:Role tdd:nQTxNAy4WtLK ;
+    rdf:object tdd:kK2P3yHrGFRm ;
+    rdf:predicate dcterms:contributor ;
+    rdf:subject tdd:exPMVYFSrnT4 .
+
+tdd:exPMVYFSrnT4-SymkWsE6L7nY a rdf:Statement ;
+    rdf:object tdd:kK2P3yHrGFRm ;
+    rdf:predicate <> ;
+    rdf:subject tdd:exPMVYFSrnT4 ;
+    schema:OrganizationRole tdd:nQTxNAy4WtLK .
+
+tdd:exPMVYFSrnT4-Xen4oX9nRnLJ a rdf:Statement ;
     rdf:object tdd:DNbjhdepJFTd ;
     rdf:predicate <> ;
     rdf:subject tdd:exPMVYFSrnT4 ;
     schema:OrganizationRole tdd:nQTxNAy4WtLK ;
     schema:startDate "1804" .
 
-tdd:exPMVYFSrnT4-LcH4hK3dzTTY a rdf:Statement ;
+tdd:exPMVYFSrnT4-dwGVKwL29cNn a rdf:Statement ;
     bf:Role tdd:nQTxNAy4WtLK ;
     rdf:object tdd:kK2P3yHrGFRm ;
     rdf:predicate dcterms:contributor ;
     rdf:subject tdd:exPMVYFSrnT4 .
-
-tdd:exPMVYFSrnT4-Lov36KvWd5io a rdf:Statement ;
-    bf:Role tdd:nQTxNAy4WtLK ;
-    rdf:object tdd:kK2P3yHrGFRm ;
-    rdf:predicate dcterms:contributor ;
-    rdf:subject tdd:exPMVYFSrnT4 .
-
-tdd:exPMVYFSrnT4-nqX9ZPnbnfXw a rdf:Statement ;
-    rdf:object tdd:kK2P3yHrGFRm ;
-    rdf:predicate <> ;
-    rdf:subject tdd:exPMVYFSrnT4 ;
-    schema:OrganizationRole tdd:nQTxNAy4WtLK .
 
 tdd:exPMVYFSrnT4 a rdfs:Resource ;
     rdfs:label "Corriere delle dame" ;

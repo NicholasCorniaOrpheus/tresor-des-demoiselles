@@ -6,44 +6,44 @@
 @prefix tdd: <https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-tdd:NxEGxdxzJVmw-8xmyQrLSwBjo a rdf:Statement ;
-    wdt:P1114 "1" ;
-    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/cyw32uWwiuUQ" ;
-    rdf:predicate wdt:P870 ;
-    rdf:subject tdd:NxEGxdxzJVmw .
+tdd:NxEGxdxzJVmw-4JZAFAJG7dku a rdf:Statement ;
+    bf:heldBy tdd:LXpbq9mb5bNo ;
+    wdt:P291 tdd:7VQdaj7JW86d ;
+    rdf:object "Ne1e267572de943d1abf46a37b7fee6df" ;
+    rdf:predicate wdt:P747 ;
+    rdf:subject tdd:NxEGxdxzJVmw ;
+    schema:datePublished "1866" ;
+    schema:url <https://strutture-provincia.primo.exlibrisgroup.com/permalink/39SBT_INST/116i12g/alma991005002449706186> .
 
-tdd:NxEGxdxzJVmw-EQqp9qW8EpTR a rdf:Statement ;
-    bf:Role tdd:PGagqrY8C5Aa ;
-    rdf:object tdd:bbp23eR4DnZs ;
-    rdf:predicate dcterms:contributor ;
-    rdf:subject tdd:NxEGxdxzJVmw .
-
-tdd:NxEGxdxzJVmw-KsRSSjUv3NRa a rdf:Statement ;
-    bf:Role tdd:9Y8pKvFMJST5 ;
-    rdf:object tdd:dotvkxrkZXYu ;
-    rdf:predicate dcterms:contributor ;
-    rdf:subject tdd:NxEGxdxzJVmw .
-
-tdd:NxEGxdxzJVmw-Lukab69KP9ie a rdf:Statement ;
-    wdt:P1114 "1" ;
-    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
-    rdf:predicate wdt:P870 ;
-    rdf:subject tdd:NxEGxdxzJVmw .
-
-tdd:NxEGxdxzJVmw-P6Ho7acDPPFr a rdf:Statement ;
+tdd:NxEGxdxzJVmw-4LqmPqDHPjmp a rdf:Statement ;
     rdf:object tdd:NS7S3TJjbHvU ;
     rdf:predicate dcterms:isPartOf ;
     rdf:subject tdd:NxEGxdxzJVmw ;
     schema:datePublished "1866-09" .
 
-tdd:NxEGxdxzJVmw-PdofqVa7ibR4 a rdf:Statement ;
-    bf:heldBy tdd:LXpbq9mb5bNo ;
-    wdt:P291 tdd:7VQdaj7JW86d ;
-    rdf:object "N08e26a7a77224919b4b7d37b0949d04c" ;
-    rdf:predicate wdt:P747 ;
-    rdf:subject tdd:NxEGxdxzJVmw ;
-    schema:datePublished "1866" ;
-    schema:url <https://strutture-provincia.primo.exlibrisgroup.com/permalink/39SBT_INST/116i12g/alma991005002449706186> .
+tdd:NxEGxdxzJVmw-LqNK7FeXhTWn a rdf:Statement ;
+    bf:Role tdd:9Y8pKvFMJST5 ;
+    rdf:object tdd:dotvkxrkZXYu ;
+    rdf:predicate dcterms:contributor ;
+    rdf:subject tdd:NxEGxdxzJVmw .
+
+tdd:NxEGxdxzJVmw-RrMiE4RGqtt9 a rdf:Statement ;
+    wdt:P1114 "1" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
+    rdf:predicate wdt:P870 ;
+    rdf:subject tdd:NxEGxdxzJVmw .
+
+tdd:NxEGxdxzJVmw-ZAgqkfa9JSs7 a rdf:Statement ;
+    wdt:P1114 "1" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/cyw32uWwiuUQ" ;
+    rdf:predicate wdt:P870 ;
+    rdf:subject tdd:NxEGxdxzJVmw .
+
+tdd:NxEGxdxzJVmw-iyMy3WJEsroQ a rdf:Statement ;
+    bf:Role tdd:PGagqrY8C5Aa ;
+    rdf:object tdd:bbp23eR4DnZs ;
+    rdf:predicate dcterms:contributor ;
+    rdf:subject tdd:NxEGxdxzJVmw .
 
 tdd:NxEGxdxzJVmw a rdfs:Resource ;
     rdfs:label "Fleurettes. Ronde" ;

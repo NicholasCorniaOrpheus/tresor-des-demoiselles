@@ -7,23 +7,23 @@
 @prefix wdt: <http://wikidata.org/entity/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-tdd:CCYeABXF9uN3-Z6Q5qsB6MtJg a rdf:Statement ;
-    bf:electronicLocator <https://viewer.onb.ac.at/10A4EB6F/> ;
-    bf:heldBy tdd:6TWgDcxqkKDN ;
-    wdt:P291 tdd:7VQdaj7JW86d ;
-    wdt:P6108 <https://api.onb.ac.at/iiif/presentation/v3/manifest/10A4EB6F> ;
-    rdf:object "N2fb441c98a5a4c618d2e4c10bbc20826" ;
-    rdf:predicate wdt:P747 ;
-    rdf:subject tdd:CCYeABXF9uN3 ;
-    schema:datePublished "1841-01-01" ;
-    schema:url <https://search.onb.ac.at/permalink/f/sb7jht/ONB_alma21287762010003338> .
-
-tdd:CCYeABXF9uN3-ewby5xnwdCrv a rdf:Statement ;
+tdd:CCYeABXF9uN3-AyzSEDyzWa32 a rdf:Statement ;
     rdf:object tdd:NS7S3TJjbHvU ;
     rdf:predicate dcterms:isPartOf ;
     rdf:subject tdd:CCYeABXF9uN3 ;
     schema:datePublished "1841-01-01" ;
     schema:volumeNumber 9 .
+
+tdd:CCYeABXF9uN3-USXhRUGFwtfQ a rdf:Statement ;
+    bf:electronicLocator <https://viewer.onb.ac.at/10A4EB6F/> ;
+    bf:heldBy tdd:6TWgDcxqkKDN ;
+    wdt:P291 tdd:7VQdaj7JW86d ;
+    wdt:P6108 <https://api.onb.ac.at/iiif/presentation/v3/manifest/10A4EB6F> ;
+    rdf:object "N1768b1f785bd4462b015f0b23cbab450" ;
+    rdf:predicate wdt:P747 ;
+    rdf:subject tdd:CCYeABXF9uN3 ;
+    schema:datePublished "1841-01-01" ;
+    schema:url <https://search.onb.ac.at/permalink/f/sb7jht/ONB_alma21287762010003338> .
 
 tdd:CCYeABXF9uN3 a rdfs:Resource ;
     rdfs:label "Journal des demoiselles (1841)" ;

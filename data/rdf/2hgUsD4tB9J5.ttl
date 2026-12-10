@@ -7,33 +7,33 @@
 @prefix tdd: <https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-tdd:2hgUsD4tB9J5-7zgvdcitQEiq a rdf:Statement ;
+tdd:2hgUsD4tB9J5-7jRrREFvKSxk a rdf:Statement ;
     wdt:P1114 "1" ;
     rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
     rdf:predicate wdt:P870 ;
     rdf:subject tdd:2hgUsD4tB9J5 .
 
-tdd:2hgUsD4tB9J5-ZAYmWEZv7ohi a rdf:Statement ;
+tdd:2hgUsD4tB9J5-eYZy8EB3X5JB a rdf:Statement ;
+    bf:Note "Edition belge." ;
+    bf:heldBy tdd:iKoQN6jW4jjj ;
+    wdt:P291 tdd:BxHoLQMESXU2 ;
+    rdf:object "N2d7de577c1434d3f9cd3769496ff3777" ;
+    rdf:predicate wdt:P747 ;
+    rdf:subject tdd:2hgUsD4tB9J5 ;
+    schema:datePublished "1855-09" ;
+    schema:url <https://catalog.b-bc.org/cgi-bin/koha/opac-detail.pl?biblionumber=88853> .
+
+tdd:2hgUsD4tB9J5-eoFKVzZNuDxJ a rdf:Statement ;
     rdf:object tdd:5vMfYTL9wGVi ;
     rdf:predicate dcterms:isPartOf ;
     rdf:subject tdd:2hgUsD4tB9J5 ;
     schema:datePublished "1855-09" .
 
-tdd:2hgUsD4tB9J5-eJ6MBpz4Hntp a rdf:Statement ;
+tdd:2hgUsD4tB9J5-nDWKztZBinZh a rdf:Statement ;
     bf:Role tdd:9Y8pKvFMJST5 ;
     rdf:object tdd:ku7b5p7YSdzi ;
     rdf:predicate dcterms:contributor ;
     rdf:subject tdd:2hgUsD4tB9J5 .
-
-tdd:2hgUsD4tB9J5-kpw22zC9fwZi a rdf:Statement ;
-    bf:Note "Edition belge." ;
-    bf:heldBy tdd:iKoQN6jW4jjj ;
-    wdt:P291 tdd:BxHoLQMESXU2 ;
-    rdf:object "Ne063f627972740ecb839d1f9e8ff88de" ;
-    rdf:predicate wdt:P747 ;
-    rdf:subject tdd:2hgUsD4tB9J5 ;
-    schema:datePublished "1855-09" ;
-    schema:url <https://catalog.b-bc.org/cgi-bin/koha/opac-detail.pl?biblionumber=88853> .
 
 tdd:2hgUsD4tB9J5 a rdfs:Resource ;
     rdfs:label "Une larme. Mélodie sympathique variée" ;

@@ -6,32 +6,32 @@
 @prefix tdd: <https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-tdd:Z7RsjHQseoro-ALi9BiBaW9s5 a rdf:Statement ;
-    bf:Role tdd:9Y8pKvFMJST5 ;
-    rdf:object tdd:dotvkxrkZXYu ;
-    rdf:predicate dcterms:contributor ;
-    rdf:subject tdd:Z7RsjHQseoro .
-
-tdd:Z7RsjHQseoro-PGRSAhq7KQgG a rdf:Statement ;
+tdd:Z7RsjHQseoro-8QR6EP5vpMWC a rdf:Statement ;
     bf:heldBy tdd:WYNgoYLdzNNR ;
     wdt:P291 tdd:7VQdaj7JW86d ;
-    rdf:object "Nf811bbac4e1f4a11af88ae05d60a4f62" ;
+    rdf:object "N19f46262d5734fc18844e66c2fb0fe49" ;
     rdf:predicate wdt:P747 ;
     rdf:subject tdd:Z7RsjHQseoro ;
     schema:datePublished "1869" ;
     schema:url <https://strutture-provincia.primo.exlibrisgroup.com/permalink/39SBT_INST/116i12g/alma991012401689706186> .
 
-tdd:Z7RsjHQseoro-WGAKmuiJh8rc a rdf:Statement ;
+tdd:Z7RsjHQseoro-QQBh8fXxF3oz a rdf:Statement ;
     wdt:P1114 "1" ;
     rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/kc8mMg6XAXbn" ;
     rdf:predicate wdt:P870 ;
     rdf:subject tdd:Z7RsjHQseoro .
 
-tdd:Z7RsjHQseoro-oY7SvKzXWQip a rdf:Statement ;
+tdd:Z7RsjHQseoro-ZkfD7apiNrPz a rdf:Statement ;
     rdf:object tdd:NS7S3TJjbHvU ;
     rdf:predicate dcterms:isPartOf ;
     rdf:subject tdd:Z7RsjHQseoro ;
     schema:datePublished "1869-01" .
+
+tdd:Z7RsjHQseoro-jxjgnyK7XbkR a rdf:Statement ;
+    bf:Role tdd:9Y8pKvFMJST5 ;
+    rdf:object tdd:dotvkxrkZXYu ;
+    rdf:predicate dcterms:contributor ;
+    rdf:subject tdd:Z7RsjHQseoro .
 
 tdd:Z7RsjHQseoro a rdfs:Resource ;
     rdfs:label "Les pionniers. Choeur. Transcription pour piano à 4 mains" ;

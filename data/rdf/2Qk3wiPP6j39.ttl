@@ -7,50 +7,50 @@
 @prefix wdt: <http://wikidata.org/entity/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-tdd:2Qk3wiPP6j39-523n3ahgcCEx a rdf:Statement ;
+tdd:2Qk3wiPP6j39-6H9uLJMuZfMV a rdf:Statement ;
+    bf:heldBy tdd:nvkQnSyBbvsT ;
+    wdt:P291 tdd:BxHoLQMESXU2 ;
+    rdf:object "Nea2504cd3d024ac1a36ba53afc54451b" ;
+    rdf:predicate wdt:P747 ;
+    rdf:subject tdd:2Qk3wiPP6j39 ;
+    schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22186> .
+
+tdd:2Qk3wiPP6j39-6LPxHpByH4vM a rdf:Statement ;
+    bf:Role tdd:9Y8pKvFMJST5 ;
+    rdf:object tdd:kXFWowftH5UQ ;
+    rdf:predicate dcterms:contributor ;
+    rdf:subject tdd:2Qk3wiPP6j39 .
+
+tdd:2Qk3wiPP6j39-79WwhuJEnrea a rdf:Statement ;
+    bf:heldBy tdd:RYU7rRDeh5zs ;
+    wdt:P291 tdd:BxHoLQMESXU2 ;
+    rdf:object "N4c89293956144359a0da235b6bd6e21c" ;
+    rdf:predicate wdt:P747 ;
+    rdf:subject tdd:2Qk3wiPP6j39 ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6722999> .
+
+tdd:2Qk3wiPP6j39-7nrQWiLtvUwp a rdf:Statement ;
     rdf:object tdd:HuT8aF2rGmzB ;
     rdf:predicate dcterms:isPartOf ;
     rdf:subject tdd:2Qk3wiPP6j39 ;
     schema:datePublished "1852-01-01" ;
     schema:volumeNumber 9 .
 
-tdd:2Qk3wiPP6j39-6cHZaEo6v6VL a rdf:Statement ;
-    bf:Note "Piano four-hands version. Second edition." ;
-    bf:heldBy tdd:MzUK38XpCjqB ;
-    wdt:P291 tdd:7VQdaj7JW86d ;
-    rdf:object "N99387c72acd341c88af41445481bac09" ;
-    rdf:predicate wdt:P747 ;
-    rdf:subject tdd:2Qk3wiPP6j39 ;
-    schema:datePublished "1862-01-01" ;
-    schema:url <http://ark.bnf.fr/ark:/12148/cb42884316z> .
-
-tdd:2Qk3wiPP6j39-BQxEtyCotkAe a rdf:Statement ;
-    bf:heldBy tdd:nvkQnSyBbvsT ;
-    wdt:P291 tdd:BxHoLQMESXU2 ;
-    rdf:object "N1a6143a5e46a4d26aed8de79ab746f5f" ;
-    rdf:predicate wdt:P747 ;
-    rdf:subject tdd:2Qk3wiPP6j39 ;
-    schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22186> .
-
-tdd:2Qk3wiPP6j39-Uo7i3vxpmukA a rdf:Statement ;
-    bf:Role tdd:9Y8pKvFMJST5 ;
-    rdf:object tdd:kXFWowftH5UQ ;
-    rdf:predicate dcterms:contributor ;
-    rdf:subject tdd:2Qk3wiPP6j39 .
-
-tdd:2Qk3wiPP6j39-ZJBvF9aJ9zwm a rdf:Statement ;
+tdd:2Qk3wiPP6j39-YmCNx3jk4Wvv a rdf:Statement ;
     wdt:P1114 "1" ;
     rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
     rdf:predicate wdt:P870 ;
     rdf:subject tdd:2Qk3wiPP6j39 .
 
-tdd:2Qk3wiPP6j39-ioAWFHdSgrUF a rdf:Statement ;
-    bf:heldBy tdd:RYU7rRDeh5zs ;
-    wdt:P291 tdd:BxHoLQMESXU2 ;
-    rdf:object "Nb5ba14983a6a49b5b9debc4628b7fafb" ;
+tdd:2Qk3wiPP6j39-miyKsvPxgw6h a rdf:Statement ;
+    bf:Note "Piano four-hands version. Second edition." ;
+    bf:heldBy tdd:MzUK38XpCjqB ;
+    wdt:P291 tdd:7VQdaj7JW86d ;
+    rdf:object "N090f904d6cc745b583377e5e95550a18" ;
     rdf:predicate wdt:P747 ;
     rdf:subject tdd:2Qk3wiPP6j39 ;
-    schema:url <https://anet.be/record/opacdkvc/c:lvd:6722999> .
+    schema:datePublished "1862-01-01" ;
+    schema:url <http://ark.bnf.fr/ark:/12148/cb42884316z> .
 
 tdd:2Qk3wiPP6j39 a rdfs:Resource ;
     rdfs:label "Fantaisie sur le Carillonneur" ;

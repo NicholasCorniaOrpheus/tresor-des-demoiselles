@@ -7,33 +7,33 @@
 @prefix wdt: <http://wikidata.org/entity/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-tdd:cLxWBzkiAi6b-3JuaaaENkiMd a rdf:Statement ;
+tdd:cLxWBzkiAi6b-WFpk39jL2exR a rdf:Statement ;
     rdf:object tdd:NS7S3TJjbHvU ;
     rdf:predicate dcterms:isPartOf ;
     rdf:subject tdd:cLxWBzkiAi6b ;
     schema:datePublished "1876-01-01" ;
     schema:volumeNumber 44 .
 
-tdd:cLxWBzkiAi6b-C9Kqd6rYhpFc a rdf:Statement ;
-    bf:electronicLocator <https://archive.org/details/journaldesdemoi11unkngoog> ;
-    bf:heldBy tdd:HzNj4duEtJSX ;
-    wdt:P291 tdd:7VQdaj7JW86d ;
-    rdf:object "N129a145e855b41cd8f7403531a26dccc" ;
-    rdf:predicate wdt:P747 ;
-    rdf:subject tdd:cLxWBzkiAi6b ;
-    schema:datePublished "1876-01-01" ;
-    schema:url <https://id.lib.harvard.edu/alma/990053803900203941/catalog> .
-
-tdd:cLxWBzkiAi6b-LbohfwHQfRZS a rdf:Statement ;
+tdd:cLxWBzkiAi6b-Xm7tkc78K4rb a rdf:Statement ;
     bf:electronicLocator <https://www.digitale-sammlungen.de/en/view/bsb11327125> ;
     bf:heldBy tdd:PSaEANSLWUfh ;
     wdt:P291 tdd:7VQdaj7JW86d ;
     wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb11327125/manifest> ;
-    rdf:object "N81531c1dac584553bdf508a4a57dc165" ;
+    rdf:object "N3f400d50c3584da9af564b349ea7225e" ;
     rdf:predicate wdt:P747 ;
     rdf:subject tdd:cLxWBzkiAi6b ;
     schema:datePublished "1876-01-01" ;
     schema:url <https://mdz-nbn-resolving.de/details:bsb11327125> .
+
+tdd:cLxWBzkiAi6b-dWRGy2D2Xf9A a rdf:Statement ;
+    bf:electronicLocator <https://archive.org/details/journaldesdemoi11unkngoog> ;
+    bf:heldBy tdd:HzNj4duEtJSX ;
+    wdt:P291 tdd:7VQdaj7JW86d ;
+    rdf:object "N57e9f4fac40c47ad9b26257a78aa67f6" ;
+    rdf:predicate wdt:P747 ;
+    rdf:subject tdd:cLxWBzkiAi6b ;
+    schema:datePublished "1876-01-01" ;
+    schema:url <https://id.lib.harvard.edu/alma/990053803900203941/catalog> .
 
 tdd:cLxWBzkiAi6b a rdfs:Resource ;
     rdfs:label "Journal des demoiselles (1876)" ;

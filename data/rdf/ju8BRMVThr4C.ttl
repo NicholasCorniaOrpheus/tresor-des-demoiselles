@@ -7,40 +7,40 @@
 @prefix wdt: <http://wikidata.org/entity/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-tdd:ju8BRMVThr4C-8PFa2BGhwEqM a rdf:Statement ;
-    wdt:P1114 "1" ;
-    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
-    rdf:predicate wdt:P870 ;
-    rdf:subject tdd:ju8BRMVThr4C .
-
-tdd:ju8BRMVThr4C-BEEtajybGPfU a rdf:Statement ;
+tdd:ju8BRMVThr4C-GicJAxwvaTvZ a rdf:Statement ;
     bf:Role tdd:9Y8pKvFMJST5 ;
     rdf:object tdd:nBadkY3jYgWe ;
     rdf:predicate dcterms:contributor ;
     rdf:subject tdd:ju8BRMVThr4C .
 
-tdd:ju8BRMVThr4C-SqZECc88ihKc a rdf:Statement ;
-    rdf:object tdd:NS7S3TJjbHvU ;
-    rdf:predicate dcterms:isPartOf ;
+tdd:ju8BRMVThr4C-QKqj7JbHhZ9E a rdf:Statement ;
+    wdt:P1114 "1" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
+    rdf:predicate wdt:P870 ;
+    rdf:subject tdd:ju8BRMVThr4C .
+
+tdd:ju8BRMVThr4C-ToU2Y7eKMwTh a rdf:Statement ;
+    bf:Note "au Docteur Lecadre, probaly [Adolphe Aimé Lecadre](http://www.wikidata.org/entity/Q105833783)." ;
+    bf:heldBy tdd:nvkQnSyBbvsT ;
+    wdt:P291 tdd:7VQdaj7JW86d ;
+    rdf:object "N48147a9317314cc8be8b689b088f7014" ;
+    rdf:predicate wdt:P747 ;
     rdf:subject tdd:ju8BRMVThr4C ;
     schema:datePublished "1856-01-01" ;
-    schema:volumeNumber 23 .
+    schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22186> .
 
-tdd:ju8BRMVThr4C-V5vtCepZAgNc a rdf:Statement ;
+tdd:ju8BRMVThr4C-bvZh9Rne6DDh a rdf:Statement ;
     bf:Role tdd:FM6DzoKyNv6j ;
     rdf:object tdd:GtHJaJBarc2K ;
     rdf:predicate dcterms:contributor ;
     rdf:subject tdd:ju8BRMVThr4C .
 
-tdd:ju8BRMVThr4C-YZTQxFL9iCPu a rdf:Statement ;
-    bf:Note "au Docteur Lecadre, probaly [Adolphe Aimé Lecadre](http://www.wikidata.org/entity/Q105833783)." ;
-    bf:heldBy tdd:nvkQnSyBbvsT ;
-    wdt:P291 tdd:7VQdaj7JW86d ;
-    rdf:object "Nd4228a43e1bf45fb8ca90d1f90267a5f" ;
-    rdf:predicate wdt:P747 ;
+tdd:ju8BRMVThr4C-iexGLVwfqpfT a rdf:Statement ;
+    rdf:object tdd:NS7S3TJjbHvU ;
+    rdf:predicate dcterms:isPartOf ;
     rdf:subject tdd:ju8BRMVThr4C ;
     schema:datePublished "1856-01-01" ;
-    schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22186> .
+    schema:volumeNumber 23 .
 
 tdd:ju8BRMVThr4C a rdfs:Resource ;
     rdfs:label "Mandoline. Sérénade." ;

@@ -6,43 +6,43 @@
 @prefix tdd: <https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-tdd:DvfdF5oG9Fxd-QiAGXp2pTxy5 a rdf:Statement ;
+tdd:DvfdF5oG9Fxd-7JN3tduwQMGs a rdf:Statement ;
     wdt:P1114 "1" ;
-    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/cyw32uWwiuUQ" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
     rdf:predicate wdt:P870 ;
     rdf:subject tdd:DvfdF5oG9Fxd .
 
-tdd:DvfdF5oG9Fxd-SFoNWrL5sCjk a rdf:Statement ;
-    bf:Role tdd:9Y8pKvFMJST5 ;
-    rdf:object tdd:LkygVorE45mg ;
-    rdf:predicate dcterms:contributor ;
-    rdf:subject tdd:DvfdF5oG9Fxd .
-
-tdd:DvfdF5oG9Fxd-W5ixwZ2XskSd a rdf:Statement ;
+tdd:DvfdF5oG9Fxd-Bo8Hogh9CXYM a rdf:Statement ;
     rdf:object tdd:NS7S3TJjbHvU ;
     rdf:predicate dcterms:isPartOf ;
     rdf:subject tdd:DvfdF5oG9Fxd ;
     schema:datePublished "1868-09" .
 
-tdd:DvfdF5oG9Fxd-XdzmrztJoaWE a rdf:Statement ;
-    bf:Role tdd:PGagqrY8C5Aa ;
-    rdf:object tdd:QHHdDivjLe3k ;
-    rdf:predicate dcterms:contributor ;
-    rdf:subject tdd:DvfdF5oG9Fxd .
-
-tdd:DvfdF5oG9Fxd-aqSJbuNpjbKF a rdf:Statement ;
+tdd:DvfdF5oG9Fxd-SXXtxc9xuZbN a rdf:Statement ;
     bf:heldBy tdd:WYNgoYLdzNNR ;
     wdt:P291 tdd:7VQdaj7JW86d ;
-    rdf:object "N11f39d3438204086a2e5b86c24fb82a0" ;
+    rdf:object "N60c82b6c242541de91ad4a95c7041789" ;
     rdf:predicate wdt:P747 ;
     rdf:subject tdd:DvfdF5oG9Fxd ;
     schema:datePublished "1868" ;
     schema:url <https://strutture-provincia.primo.exlibrisgroup.com/permalink/39SBT_INST/116i12g/alma991012400539706186> .
 
-tdd:DvfdF5oG9Fxd-emfQLqnDkTwW a rdf:Statement ;
+tdd:DvfdF5oG9Fxd-WsFZEXYTJkVa a rdf:Statement ;
     wdt:P1114 "1" ;
-    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/cyw32uWwiuUQ" ;
     rdf:predicate wdt:P870 ;
+    rdf:subject tdd:DvfdF5oG9Fxd .
+
+tdd:DvfdF5oG9Fxd-XoWb2qYaXMEo a rdf:Statement ;
+    bf:Role tdd:PGagqrY8C5Aa ;
+    rdf:object tdd:QHHdDivjLe3k ;
+    rdf:predicate dcterms:contributor ;
+    rdf:subject tdd:DvfdF5oG9Fxd .
+
+tdd:DvfdF5oG9Fxd-Xt7iYNjHgaaM a rdf:Statement ;
+    bf:Role tdd:9Y8pKvFMJST5 ;
+    rdf:object tdd:LkygVorE45mg ;
+    rdf:predicate dcterms:contributor ;
     rdf:subject tdd:DvfdF5oG9Fxd .
 
 tdd:DvfdF5oG9Fxd a rdfs:Resource ;

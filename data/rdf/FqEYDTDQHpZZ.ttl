@@ -7,38 +7,38 @@
 @prefix wdt: <http://wikidata.org/entity/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-tdd:FqEYDTDQHpZZ-3QWWayubVGbS a rdf:Statement ;
-    wdt:P1114 "1" ;
-    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/cyw32uWwiuUQ" ;
-    rdf:predicate wdt:P870 ;
-    rdf:subject tdd:FqEYDTDQHpZZ .
-
-tdd:FqEYDTDQHpZZ-LHzjoWHHu624 a rdf:Statement ;
+tdd:FqEYDTDQHpZZ-Et78u7Dv8u6Z a rdf:Statement ;
     rdf:object tdd:NS7S3TJjbHvU ;
     rdf:predicate dcterms:isPartOf ;
     rdf:subject tdd:FqEYDTDQHpZZ ;
     schema:datePublished "1882" ;
     schema:volumeNumber 50 .
 
-tdd:FqEYDTDQHpZZ-MD3jo4v5FxXv a rdf:Statement ;
-    bf:Role tdd:cZsa9QkDZfZY ;
-    rdf:object tdd:briR3aDucPXV ;
-    rdf:predicate dcterms:contributor ;
-    rdf:subject tdd:FqEYDTDQHpZZ .
-
-tdd:FqEYDTDQHpZZ-Ys6zj7MbEW2u a rdf:Statement ;
+tdd:FqEYDTDQHpZZ-Lxk9mYsquuZw a rdf:Statement ;
     bf:heldBy tdd:iKoQN6jW4jjj ;
     wdt:P291 tdd:7VQdaj7JW86d ;
-    rdf:object "N2ae6575d80d44099a0bcf5b10b736fcc" ;
+    rdf:object "N70ec2cfdd52844808dd061297e3f25f0" ;
     rdf:predicate wdt:P747 ;
     rdf:subject tdd:FqEYDTDQHpZZ ;
     schema:datePublished "1882-01-01" ;
     schema:url <https://catalog.b-bc.org/cgi-bin/koha/opac-detail.pl?biblionumber=157420> .
 
-tdd:FqEYDTDQHpZZ-ZWHHQpM7QBPS a rdf:Statement ;
+tdd:FqEYDTDQHpZZ-TJgar4esrUuU a rdf:Statement ;
     wdt:P1114 "1" ;
     rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
     rdf:predicate wdt:P870 ;
+    rdf:subject tdd:FqEYDTDQHpZZ .
+
+tdd:FqEYDTDQHpZZ-TvU6CURsV6nk a rdf:Statement ;
+    wdt:P1114 "1" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/cyw32uWwiuUQ" ;
+    rdf:predicate wdt:P870 ;
+    rdf:subject tdd:FqEYDTDQHpZZ .
+
+tdd:FqEYDTDQHpZZ-oWnj69MEZ99V a rdf:Statement ;
+    bf:Role tdd:cZsa9QkDZfZY ;
+    rdf:object tdd:briR3aDucPXV ;
+    rdf:predicate dcterms:contributor ;
     rdf:subject tdd:FqEYDTDQHpZZ .
 
 tdd:FqEYDTDQHpZZ a rdfs:Resource ;

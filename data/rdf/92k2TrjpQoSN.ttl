@@ -6,30 +6,30 @@
 @prefix tdd: <https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-tdd:92k2TrjpQoSN-3XG5MV2LtyC5 a rdf:Statement ;
+tdd:92k2TrjpQoSN-3AiVyYouULHj a rdf:Statement ;
     wdt:P1114 "1" ;
     rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
     rdf:predicate wdt:P870 ;
     rdf:subject tdd:92k2TrjpQoSN .
 
-tdd:92k2TrjpQoSN-R7UmRNHB3Zj5 a rdf:Statement ;
-    bf:heldBy tdd:iKoQN6jW4jjj ;
-    rdf:object "N5581e9533a174337a626c634ffd259f5" ;
-    rdf:predicate wdt:P747 ;
-    rdf:subject tdd:92k2TrjpQoSN ;
-    schema:url <https://catalog.b-bc.org/cgi-bin/koha/opac-detail.pl?biblionumber=61736> .
-
-tdd:92k2TrjpQoSN-ggCcBnaWsKWN a rdf:Statement ;
+tdd:92k2TrjpQoSN-8XmvZ8aNczBU a rdf:Statement ;
     bf:Role tdd:FM6DzoKyNv6j ;
     rdf:object tdd:jUohUDQ7mo5u ;
     rdf:predicate dcterms:contributor ;
     rdf:subject tdd:92k2TrjpQoSN .
 
-tdd:92k2TrjpQoSN-kYYta6q7ZKah a rdf:Statement ;
+tdd:92k2TrjpQoSN-JhNsau678UmE a rdf:Statement ;
     bf:Role tdd:9Y8pKvFMJST5 ;
     rdf:object tdd:MzKoxNkE4So3 ;
     rdf:predicate dcterms:contributor ;
     rdf:subject tdd:92k2TrjpQoSN .
+
+tdd:92k2TrjpQoSN-PM2rFByCwMSW a rdf:Statement ;
+    bf:heldBy tdd:iKoQN6jW4jjj ;
+    rdf:object "N0e37aeeaadd34a469ae5a3be20f23024" ;
+    rdf:predicate wdt:P747 ;
+    rdf:subject tdd:92k2TrjpQoSN ;
+    schema:url <https://catalog.b-bc.org/cgi-bin/koha/opac-detail.pl?biblionumber=61736> .
 
 tdd:92k2TrjpQoSN a rdfs:Resource ;
     rdfs:label "Prussen Schottisch" ;

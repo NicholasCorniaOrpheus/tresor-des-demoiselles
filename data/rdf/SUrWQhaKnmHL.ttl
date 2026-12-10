@@ -7,55 +7,55 @@
 @prefix wdt: <http://wikidata.org/entity/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-tdd:SUrWQhaKnmHL-4aB9g7jRVtRp a rdf:Statement ;
+tdd:SUrWQhaKnmHL-4L2Qkwr8FnXG a rdf:Statement ;
     rdf:object tdd:NS7S3TJjbHvU ;
     rdf:predicate dcterms:isPartOf ;
     rdf:subject tdd:SUrWQhaKnmHL ;
     schema:datePublished "1877-01-01" ;
     schema:volumeNumber 45 .
 
-tdd:SUrWQhaKnmHL-AVhvokQy44jv a rdf:Statement ;
-    bf:Role tdd:9Y8pKvFMJST5 ;
-    rdf:object tdd:VcpJBubpN5Jf ;
-    rdf:predicate dcterms:contributor ;
-    rdf:subject tdd:SUrWQhaKnmHL .
+tdd:SUrWQhaKnmHL-99Nj7brszmra a rdf:Statement ;
+    bf:electronicLocator <https://ks15.imslp.org/files/imglnks/usimg/5/5a/IMSLP250564-SIBLEY1802.24274.9db4-39087011142348concert.pdf> ;
+    bf:heldBy tdd:gAK3b5Jh5UVf ;
+    wdt:P291 tdd:7VQdaj7JW86d ;
+    rdf:object "Nd8ee84a51190426283a92f1beacc577f" ;
+    rdf:predicate wdt:P747 ;
+    rdf:subject tdd:SUrWQhaKnmHL ;
+    schema:datePublished "1877-01-01" ;
+    schema:url <https://imslp.org/wiki/Un_concert_chez_les_demoiselles_de_Saint-Cyr_(Bord%C3%A8se%2C_Luigi)> .
 
-tdd:SUrWQhaKnmHL-EQowjJ5gL47w a rdf:Statement ;
+tdd:SUrWQhaKnmHL-9ppw5PS3QNwy a rdf:Statement ;
     bf:heldBy tdd:iKoQN6jW4jjj ;
     wdt:P291 tdd:7VQdaj7JW86d ;
-    rdf:object "Nd34caed2992a4fd19c01a8f58e3c7147" ;
+    rdf:object "Na57d95fa01dd412d96d2185cf6e684ff" ;
     rdf:predicate wdt:P747 ;
     rdf:subject tdd:SUrWQhaKnmHL ;
     schema:datePublished "1877-01-01" ;
     schema:url <https://catalog.b-bc.org/cgi-bin/koha/opac-detail.pl?biblionumber=88151> .
 
-tdd:SUrWQhaKnmHL-HRvd8SGEwZhX a rdf:Statement ;
+tdd:SUrWQhaKnmHL-K2Zi5553wHLj a rdf:Statement ;
     wdt:P1114 "1" ;
     rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
     rdf:predicate wdt:P870 ;
     rdf:subject tdd:SUrWQhaKnmHL .
 
-tdd:SUrWQhaKnmHL-Kng8EkVoL72q a rdf:Statement ;
+tdd:SUrWQhaKnmHL-YiLs6ym5tg4z a rdf:Statement ;
     wdt:P1114 "3" ;
     rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/cyw32uWwiuUQ" ;
     rdf:predicate wdt:P870 ;
     rdf:subject tdd:SUrWQhaKnmHL .
 
-tdd:SUrWQhaKnmHL-QHZjTshdQWa7 a rdf:Statement ;
+tdd:SUrWQhaKnmHL-dnQTfG3jrPFw a rdf:Statement ;
+    bf:Role tdd:9Y8pKvFMJST5 ;
+    rdf:object tdd:VcpJBubpN5Jf ;
+    rdf:predicate dcterms:contributor ;
+    rdf:subject tdd:SUrWQhaKnmHL .
+
+tdd:SUrWQhaKnmHL-etBK73fVGfvQ a rdf:Statement ;
     bf:Role tdd:Mgp8YUwRv3Jz ;
     rdf:object tdd:NQKrs6QNuU6A ;
     rdf:predicate dcterms:contributor ;
     rdf:subject tdd:SUrWQhaKnmHL .
-
-tdd:SUrWQhaKnmHL-WZPAKEsror5R a rdf:Statement ;
-    bf:electronicLocator <https://ks15.imslp.org/files/imglnks/usimg/5/5a/IMSLP250564-SIBLEY1802.24274.9db4-39087011142348concert.pdf> ;
-    bf:heldBy tdd:gAK3b5Jh5UVf ;
-    wdt:P291 tdd:7VQdaj7JW86d ;
-    rdf:object "N2eb3250a7c464ff0a4ac325681746d73" ;
-    rdf:predicate wdt:P747 ;
-    rdf:subject tdd:SUrWQhaKnmHL ;
-    schema:datePublished "1877-01-01" ;
-    schema:url <https://imslp.org/wiki/Un_concert_chez_les_demoiselles_de_Saint-Cyr_(Bord%C3%A8se%2C_Luigi)> .
 
 tdd:SUrWQhaKnmHL a rdfs:Resource ;
     rdfs:label "Un concert chez les demoiselles de Saint-Cyr" ;

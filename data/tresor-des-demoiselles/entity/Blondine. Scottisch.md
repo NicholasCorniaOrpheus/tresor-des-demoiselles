@@ -3,7 +3,7 @@ class: Manifestation
 label:
 aliases:
 description:
-local_asset_path:
+local_asset_path: ./assets/BCTN_M941_ZZ_03
 instance_of:
   - "[[notated music]]"
 has_part:
@@ -28,5 +28,5 @@ language:
 based_on: 
 form_of_creative_work:
   - "[[schottische]]"
-image:
+image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/BCTN_M941_ZZ_03/BCTN_M941_0004R.jpg
 ---

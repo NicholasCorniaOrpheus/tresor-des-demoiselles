@@ -6,30 +6,30 @@
 @prefix tdd: <https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-tdd:Xa2kJ3jQsSsz-2fM9aJPE2KMP a rdf:Statement ;
-    wdt:P1114 "1" ;
-    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
-    rdf:predicate wdt:P870 ;
-    rdf:subject tdd:Xa2kJ3jQsSsz .
-
-tdd:Xa2kJ3jQsSsz-DVTsyHpPPHAx a rdf:Statement ;
+tdd:Xa2kJ3jQsSsz-2vvY2Nb3QgPu a rdf:Statement ;
     bf:Role tdd:9Y8pKvFMJST5 ;
     rdf:object tdd:g6GkTxFENv6x ;
     rdf:predicate dcterms:contributor ;
     rdf:subject tdd:Xa2kJ3jQsSsz .
 
-tdd:Xa2kJ3jQsSsz-H7ogofAxJ4R7 a rdf:Statement ;
+tdd:Xa2kJ3jQsSsz-5G5ydeLS29cx a rdf:Statement ;
+    wdt:P1114 "1" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
+    rdf:predicate wdt:P870 ;
+    rdf:subject tdd:Xa2kJ3jQsSsz .
+
+tdd:Xa2kJ3jQsSsz-JGfXCTxga5FT a rdf:Statement ;
+    bf:heldBy tdd:iKoQN6jW4jjj ;
+    rdf:object "Nfa208ad3eaba4ecea27a7174114c76f5" ;
+    rdf:predicate wdt:P747 ;
+    rdf:subject tdd:Xa2kJ3jQsSsz ;
+    schema:url <https://catalog.b-bc.org/cgi-bin/koha/opac-detail.pl?biblionumber=61731> .
+
+tdd:Xa2kJ3jQsSsz-o5VpJKMcQUHj a rdf:Statement ;
     bf:Role tdd:FM6DzoKyNv6j ;
     rdf:object tdd:jUohUDQ7mo5u ;
     rdf:predicate dcterms:contributor ;
     rdf:subject tdd:Xa2kJ3jQsSsz .
-
-tdd:Xa2kJ3jQsSsz-aB5HDCPsujSJ a rdf:Statement ;
-    bf:heldBy tdd:iKoQN6jW4jjj ;
-    rdf:object "N3ebb774b6ddd4fe4a8e6055d23eee079" ;
-    rdf:predicate wdt:P747 ;
-    rdf:subject tdd:Xa2kJ3jQsSsz ;
-    schema:url <https://catalog.b-bc.org/cgi-bin/koha/opac-detail.pl?biblionumber=61731> .
 
 tdd:Xa2kJ3jQsSsz a rdfs:Resource ;
     rdfs:label "Fanny. Polka pour le piano" ;

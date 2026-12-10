@@ -7,32 +7,32 @@
 @prefix wdt: <http://wikidata.org/entity/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-tdd:YuGFQRG8bw4Y-M8oXfiLyJWxK a rdf:Statement ;
+tdd:YuGFQRG8bw4Y-RKeu4SpNcwfa a rdf:Statement ;
+    wdt:P1114 "1" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
+    rdf:predicate wdt:P870 ;
+    rdf:subject tdd:YuGFQRG8bw4Y .
+
+tdd:YuGFQRG8bw4Y-Ys6TgiPqiXQg a rdf:Statement ;
+    bf:heldBy tdd:iKoQN6jW4jjj ;
+    wdt:P291 tdd:7VQdaj7JW86d ;
+    rdf:object "Nf4710c55f58c4ee4be64509a91f6260a" ;
+    rdf:predicate wdt:P747 ;
+    rdf:subject tdd:YuGFQRG8bw4Y ;
+    schema:datePublished "1890" ;
+    schema:url <https://catalog.b-bc.org/cgi-bin/koha/opac-detail.pl?biblionumber=88119> .
+
+tdd:YuGFQRG8bw4Y-Zb7dS5qyTzNY a rdf:Statement ;
     rdf:object tdd:NS7S3TJjbHvU ;
     rdf:predicate dcterms:isPartOf ;
     rdf:subject tdd:YuGFQRG8bw4Y ;
     schema:datePublished "1890" ;
     schema:volumeNumber 58 .
 
-tdd:YuGFQRG8bw4Y-VAiV5sCRW9sJ a rdf:Statement ;
-    bf:heldBy tdd:iKoQN6jW4jjj ;
-    wdt:P291 tdd:7VQdaj7JW86d ;
-    rdf:object "Na2a6e113b88f42a19319244ad04ab5ea" ;
-    rdf:predicate wdt:P747 ;
-    rdf:subject tdd:YuGFQRG8bw4Y ;
-    schema:datePublished "1890" ;
-    schema:url <https://catalog.b-bc.org/cgi-bin/koha/opac-detail.pl?biblionumber=88119> .
-
-tdd:YuGFQRG8bw4Y-Y6BKQGdYkzKj a rdf:Statement ;
+tdd:YuGFQRG8bw4Y-ackqtoqQShbM a rdf:Statement ;
     bf:Role tdd:9Y8pKvFMJST5 ;
     rdf:object tdd:26TsCae57TVa ;
     rdf:predicate dcterms:contributor ;
-    rdf:subject tdd:YuGFQRG8bw4Y .
-
-tdd:YuGFQRG8bw4Y-ax7m2QMEM9qC a rdf:Statement ;
-    wdt:P1114 "1" ;
-    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
-    rdf:predicate wdt:P870 ;
     rdf:subject tdd:YuGFQRG8bw4Y .
 
 tdd:YuGFQRG8bw4Y a rdfs:Resource ;

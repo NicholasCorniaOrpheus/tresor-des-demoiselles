@@ -7,18 +7,18 @@
 @prefix wdt: <http://wikidata.org/entity/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-tdd:m7PhAFWpDJeW-3PZh4wx8YUAS a rdf:Statement ;
+tdd:m7PhAFWpDJeW-Lrxm4ncVGLtC a rdf:Statement ;
     rdf:object tdd:NS7S3TJjbHvU ;
     rdf:predicate dcterms:isPartOf ;
     rdf:subject tdd:m7PhAFWpDJeW ;
     schema:datePublished "1861-01-01" ;
     schema:volumeNumber 29 .
 
-tdd:m7PhAFWpDJeW-GtGwEPoA6w5m a rdf:Statement ;
+tdd:m7PhAFWpDJeW-jafHULGoFSh5 a rdf:Statement ;
     bf:electronicLocator <https://archive.org/details/journaldesdemoi07unkngoog> ;
     bf:heldBy tdd:HzNj4duEtJSX ;
     wdt:P291 tdd:7VQdaj7JW86d ;
-    rdf:object "Na03aaab4e03349198d48b6c499e9ed9b" ;
+    rdf:object "N00582d76823749abbb390444cafae8a2" ;
     rdf:predicate wdt:P747 ;
     rdf:subject tdd:m7PhAFWpDJeW ;
     schema:datePublished "1861-01-01" ;

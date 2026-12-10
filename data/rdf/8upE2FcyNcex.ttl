@@ -7,33 +7,33 @@
 @prefix wdt: <http://wikidata.org/entity/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-tdd:8upE2FcyNcex-2SGkQ2hu6v2V a rdf:Statement ;
-    wdt:P1114 "1" ;
-    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
-    rdf:predicate wdt:P870 ;
-    rdf:subject tdd:8upE2FcyNcex .
-
-tdd:8upE2FcyNcex-NJ3ovSN6GQRF a rdf:Statement ;
+tdd:8upE2FcyNcex-Av6oUCvXNwaV a rdf:Statement ;
     bf:heldBy tdd:nvkQnSyBbvsT ;
     wdt:P291 tdd:7VQdaj7JW86d ;
-    rdf:object "N22ae53b8e99f4ca397fa2519b0044321" ;
+    rdf:object "N5b4df665b3d44718b2329369cf882e4a" ;
     rdf:predicate wdt:P747 ;
     rdf:subject tdd:8upE2FcyNcex ;
     schema:datePublished "1856-01-01" ;
     schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22186> .
 
-tdd:8upE2FcyNcex-VJVm3uSrVuxt a rdf:Statement ;
-    bf:Role tdd:9Y8pKvFMJST5 ;
-    rdf:object tdd:7iBtPDhpSi6a ;
-    rdf:predicate dcterms:contributor ;
-    rdf:subject tdd:8upE2FcyNcex .
-
-tdd:8upE2FcyNcex-bJQeZ9bY39pJ a rdf:Statement ;
+tdd:8upE2FcyNcex-N9X3npXVoxkM a rdf:Statement ;
     rdf:object tdd:NS7S3TJjbHvU ;
     rdf:predicate dcterms:isPartOf ;
     rdf:subject tdd:8upE2FcyNcex ;
     schema:datePublished "1856-01-01" ;
     schema:volumeNumber 23 .
+
+tdd:8upE2FcyNcex-QnEYpXDBgJcA a rdf:Statement ;
+    wdt:P1114 "1" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
+    rdf:predicate wdt:P870 ;
+    rdf:subject tdd:8upE2FcyNcex .
+
+tdd:8upE2FcyNcex-cpnqTrt7Ltau a rdf:Statement ;
+    bf:Role tdd:9Y8pKvFMJST5 ;
+    rdf:object tdd:7iBtPDhpSi6a ;
+    rdf:predicate dcterms:contributor ;
+    rdf:subject tdd:8upE2FcyNcex .
 
 tdd:8upE2FcyNcex a rdfs:Resource ;
     rdfs:label "L'Aubépine" ;

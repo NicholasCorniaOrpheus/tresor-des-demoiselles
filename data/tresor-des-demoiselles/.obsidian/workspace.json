@@ -15,7 +15,7 @@
               "type": "bases",
               "state": {
                 "file": "manifestation_list.base",
-                "viewName": "Table"
+                "viewName": "periodical"
               },
               "pinned": true,
               "icon": "lucide-table",
@@ -54,7 +54,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Berta",
+                "query": "file: blond",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -186,9 +186,25 @@
   },
   "active": "a021b60216f25b74",
   "lastOpenFiles": [
+    "entity/Ancien Noël tiré des chants religieux de la Pologne.md",
+    "entity/Blondine. Scottisch.md",
+    "entity/La danza. Tarantelle napolitaine.md",
+    "assets/BCTN_M941_ZZ_03/BCTN_M941_0004V.jpg",
+    "assets/BCTN_M941_ZZ_03/BCTN_M941_0004R.jpg",
+    "assets/BCTN_M941_ZZ_03",
+    "assets/BCTN_M941_ZZ_02/BCTN_M941_0003V.jpg",
+    "assets/BCTN_M941_ZZ_02/BCTN_M941_0003R.jpg",
+    "assets/BCTN_M941_ZZ_02/BCTN_M941_0002V.jpg",
+    "assets/BCTN_M941_ZZ_02",
+    "assets/BCTN_M941_ZZ_01/BCTN_M941_ZZscalacolore.jpg",
+    "assets/BCTN_M941_ZZ_01/BCTN_M941_0004V.jpg",
+    "assets/BCTN_M941_ZZ_01/BCTN_M941_0004R.jpg",
+    "assets/BCTN_M941_ZZ_01/BCTN_M941_0003V.jpg",
+    "assets/BCTN_M941_ZZ_01/BCTN_M941_0003R.jpg",
+    "assets/BCTN_M941_ZZ_01",
+    "manifestation_list.base",
     "entity/Ebe-Polka.md",
     "entity/Berta Rousselot.md",
-    "manifestation_list.base",
     "entity/Zeffiretto. Barcarolle.md",
     "entity/Valse brillante. Op. 34 Fr. Chopin.md",
     "entity/Un bal à Couatémas.md",
@@ -210,27 +226,11 @@
     "entity/Lucia. Scottisch di R. Negri.md",
     "entity/Lisa. Polka.md",
     "entity/Les pionniers. Choeur. Transcription pour piano à 4 mains.md",
-    "entity/Les petits sabots. Chanson bretonne.md",
-    "entity/Les noces de Nanette. Valse.md",
-    "entity/Le soir. Mélodie.md",
-    "assets/IT-ROVERETO_SM2247/027.jpg",
-    "assets/IT-ROVERETO_SM2247/026.jpg",
-    "assets/IT-ROVERETO_SM2247/025.jpg",
-    "assets/IT-ROVERETO_SM2247/024.jpg",
     "assets/IT-ROVERETO_SM2247",
-    "assets/IT-ROVERETO_SM2246/023.jpg",
-    "assets/IT-ROVERETO_SM2246/022.jpg",
-    "assets/IT-ROVERETO_SM2246/021.jpg",
-    "assets/IT-ROVERETO_SM2246/020.jpg",
     "assets/IT-ROVERETO_SM2246",
-    "assets/IT-ALA_a.Mus.100_08/IMG20261109091624.jpg",
-    "assets/IT-ALA_a.Mus.100_08/IMG20261109091611.jpg",
     "assets/IT-ALA_a.Mus.100_08",
     "assets/IT-ALA_a.Mus.100_07",
     "assets/IT-ALA_a.Mus.100_06",
-    "assets/IT-ALA_a.Mus.100_05",
-    "assets/IT-ALA_a.Mus.100_04",
-    "assets/IT-ALA_a.Mus.100_03",
-    "assets/IT-ALA_a.Mus.100_02"
+    "assets/IT-ALA_a.Mus.100_05"
   ]
 }

@@ -6,32 +6,32 @@
 @prefix tdd: <https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-tdd:QHDoUebEJgKi-8xJ4T93U9JHJ a rdf:Statement ;
-    rdf:object tdd:NS7S3TJjbHvU ;
-    rdf:predicate dcterms:isPartOf ;
-    rdf:subject tdd:QHDoUebEJgKi ;
-    schema:datePublished "1866-09" .
-
-tdd:QHDoUebEJgKi-8yZbqy7Mz5ML a rdf:Statement ;
+tdd:QHDoUebEJgKi-Cicj7vNUQAG6 a rdf:Statement ;
     bf:Role tdd:9Y8pKvFMJST5 ;
     rdf:object tdd:4bAmLVeeH4gn ;
     rdf:predicate dcterms:contributor ;
     rdf:subject tdd:QHDoUebEJgKi .
 
-tdd:QHDoUebEJgKi-9yUPnCpwwaMV a rdf:Statement ;
+tdd:QHDoUebEJgKi-a7VV9SM5kc2Q a rdf:Statement ;
     bf:heldBy tdd:LXpbq9mb5bNo ;
     wdt:P291 tdd:7VQdaj7JW86d ;
-    rdf:object "N91a3178d22d546c497730a9e689d08e2" ;
+    rdf:object "N91fa025ae2df405ca9c4365361726d39" ;
     rdf:predicate wdt:P747 ;
     rdf:subject tdd:QHDoUebEJgKi ;
     schema:datePublished "1866" ;
     schema:url <https://strutture-provincia.primo.exlibrisgroup.com/permalink/39SBT_INST/116i12g/alma991005002499706186> .
 
-tdd:QHDoUebEJgKi-CWiBwdgEqvSq a rdf:Statement ;
+tdd:QHDoUebEJgKi-e6EyWoDxZyeL a rdf:Statement ;
     wdt:P1114 "1" ;
     rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
     rdf:predicate wdt:P870 ;
     rdf:subject tdd:QHDoUebEJgKi .
+
+tdd:QHDoUebEJgKi-iLqS7wifRUi3 a rdf:Statement ;
+    rdf:object tdd:NS7S3TJjbHvU ;
+    rdf:predicate dcterms:isPartOf ;
+    rdf:subject tdd:QHDoUebEJgKi ;
+    schema:datePublished "1866-09" .
 
 tdd:QHDoUebEJgKi a rdfs:Resource ;
     rdfs:label "Amélie. Polka mazurka" ;

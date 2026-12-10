@@ -6,37 +6,37 @@
 @prefix tdd: <https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-tdd:9Rc8SbHP9LwF-9YUcFWjnrBAD a rdf:Statement ;
-    rdf:object tdd:5vMfYTL9wGVi ;
-    rdf:predicate dcterms:isPartOf ;
-    rdf:subject tdd:9Rc8SbHP9LwF ;
-    schema:datePublished "1853" .
-
-tdd:9Rc8SbHP9LwF-VcoSAqjyJvhC a rdf:Statement ;
-    wdt:P1114 "1" ;
-    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
-    rdf:predicate wdt:P870 ;
-    rdf:subject tdd:9Rc8SbHP9LwF .
-
-tdd:9Rc8SbHP9LwF-bbC8ESrtKAjH a rdf:Statement ;
+tdd:9Rc8SbHP9LwF-7FZDnx7tYgJD a rdf:Statement ;
     bf:heldBy tdd:RYU7rRDeh5zs ;
     wdt:P291 tdd:BxHoLQMESXU2 ;
-    rdf:object "N2e216fec3a5e4d629c7842c607631ceb" ;
+    rdf:object "Ne97fa9f285d44d9b910c8efa6b5b512d" ;
     rdf:predicate wdt:P747 ;
     rdf:subject tdd:9Rc8SbHP9LwF ;
     schema:datePublished "1853" ;
     schema:url <https://go.wander.be/record/opacap/c:lvd:12977361> .
 
-tdd:9Rc8SbHP9LwF-gdCreBq33jpz a rdf:Statement ;
+tdd:9Rc8SbHP9LwF-JqQSReAh9JZV a rdf:Statement ;
+    bf:Role tdd:9Y8pKvFMJST5 ;
+    rdf:object tdd:ckc24LpP764N ;
+    rdf:predicate dcterms:contributor ;
+    rdf:subject tdd:9Rc8SbHP9LwF .
+
+tdd:9Rc8SbHP9LwF-NKpPZgmyGNr2 a rdf:Statement ;
     bf:Role tdd:FM6DzoKyNv6j ;
     rdf:object tdd:3pfFtL7PyMqL ;
     rdf:predicate dcterms:contributor ;
     rdf:subject tdd:9Rc8SbHP9LwF .
 
-tdd:9Rc8SbHP9LwF-gjpjhbA8eRph a rdf:Statement ;
-    bf:Role tdd:9Y8pKvFMJST5 ;
-    rdf:object tdd:ckc24LpP764N ;
-    rdf:predicate dcterms:contributor ;
+tdd:9Rc8SbHP9LwF-XFHBkzSPWxm6 a rdf:Statement ;
+    rdf:object tdd:5vMfYTL9wGVi ;
+    rdf:predicate dcterms:isPartOf ;
+    rdf:subject tdd:9Rc8SbHP9LwF ;
+    schema:datePublished "1853" .
+
+tdd:9Rc8SbHP9LwF-bUGHdVQcFUr2 a rdf:Statement ;
+    wdt:P1114 "1" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
+    rdf:predicate wdt:P870 ;
     rdf:subject tdd:9Rc8SbHP9LwF .
 
 tdd:9Rc8SbHP9LwF a rdfs:Resource ;

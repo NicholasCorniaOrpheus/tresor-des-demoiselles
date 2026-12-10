@@ -7,59 +7,59 @@
 @prefix wdt: <http://wikidata.org/entity/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-tdd:PB4vr6chWqRK-3Moa9fUsMeVj a rdf:Statement ;
-    wdt:P1114 "1" ;
-    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/cyw32uWwiuUQ" ;
-    rdf:predicate wdt:P870 ;
-    rdf:subject tdd:PB4vr6chWqRK .
-
-tdd:PB4vr6chWqRK-3gpnVAbFTGyB a rdf:Statement ;
-    bf:electronicLocator <https://www.digitale-sammlungen.de/en/view/bsb10359990> ;
-    bf:heldBy tdd:PSaEANSLWUfh ;
-    wdt:P291 tdd:7VQdaj7JW86d ;
-    wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10359990/manifest> ;
-    rdf:object "N3cc4a43f01d64c18950ebf8c2fd92f99" ;
-    rdf:predicate wdt:P747 ;
-    rdf:subject tdd:PB4vr6chWqRK ;
-    schema:datePublished "1839-01-01" ;
-    schema:url <https://mdz-nbn-resolving.de/details:bsb10359990> .
-
-tdd:PB4vr6chWqRK-45byBv6e3cqs a rdf:Statement ;
-    bf:Role tdd:cZsa9QkDZfZY ;
-    rdf:object tdd:fVVUZGiGyTJr ;
-    rdf:predicate dcterms:contributor ;
-    rdf:subject tdd:PB4vr6chWqRK .
-
-tdd:PB4vr6chWqRK-7ZNkHqYrfFUo a rdf:Statement ;
-    bf:Role tdd:PGagqrY8C5Aa ;
-    rdf:object tdd:H83bdJHHtVPP ;
-    rdf:predicate dcterms:contributor ;
-    rdf:subject tdd:PB4vr6chWqRK .
-
-tdd:PB4vr6chWqRK-QuXTkSqCDSvW a rdf:Statement ;
-    rdf:object tdd:NS7S3TJjbHvU ;
-    rdf:predicate dcterms:isPartOf ;
-    rdf:subject tdd:PB4vr6chWqRK ;
-    schema:datePublished "1839-01-01" ;
-    schema:volumeNumber 7 .
-
-tdd:PB4vr6chWqRK-RUwPSqdMWbno a rdf:Statement ;
+tdd:PB4vr6chWqRK-5CZmXXKKMaup a rdf:Statement ;
     wdt:P1114 "1" ;
     rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/oVWVztHMuzF4" ;
     rdf:predicate wdt:P870 ;
     rdf:subject tdd:PB4vr6chWqRK .
 
-tdd:PB4vr6chWqRK-V4H3UjVJyLwv a rdf:Statement ;
+tdd:PB4vr6chWqRK-6jK4hwQiY7wq a rdf:Statement ;
+    bf:Role tdd:PGagqrY8C5Aa ;
+    rdf:object tdd:H83bdJHHtVPP ;
+    rdf:predicate dcterms:contributor ;
+    rdf:subject tdd:PB4vr6chWqRK .
+
+tdd:PB4vr6chWqRK-7vs6afBkJn95 a rdf:Statement ;
     bf:Role tdd:9Y8pKvFMJST5 ;
     rdf:object tdd:5BX54FRugrpJ ;
     rdf:predicate dcterms:contributor ;
     rdf:subject tdd:PB4vr6chWqRK .
 
-tdd:PB4vr6chWqRK-m2MQHVsJMH7g a rdf:Statement ;
+tdd:PB4vr6chWqRK-BrXktdJzTSeB a rdf:Statement ;
+    bf:Role tdd:cZsa9QkDZfZY ;
+    rdf:object tdd:fVVUZGiGyTJr ;
+    rdf:predicate dcterms:contributor ;
+    rdf:subject tdd:PB4vr6chWqRK .
+
+tdd:PB4vr6chWqRK-D5JqK8wZoRv2 a rdf:Statement ;
     wdt:P1114 "1" ;
     rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
     rdf:predicate wdt:P870 ;
     rdf:subject tdd:PB4vr6chWqRK .
+
+tdd:PB4vr6chWqRK-EmR4VCBjNCTb a rdf:Statement ;
+    wdt:P1114 "1" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/cyw32uWwiuUQ" ;
+    rdf:predicate wdt:P870 ;
+    rdf:subject tdd:PB4vr6chWqRK .
+
+tdd:PB4vr6chWqRK-FQpnHE8ptypx a rdf:Statement ;
+    bf:electronicLocator <https://www.digitale-sammlungen.de/en/view/bsb10359990> ;
+    bf:heldBy tdd:PSaEANSLWUfh ;
+    wdt:P291 tdd:7VQdaj7JW86d ;
+    wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10359990/manifest> ;
+    rdf:object "N1e24866c323e4e14aba34e4b3b2c70f0" ;
+    rdf:predicate wdt:P747 ;
+    rdf:subject tdd:PB4vr6chWqRK ;
+    schema:datePublished "1839-01-01" ;
+    schema:url <https://mdz-nbn-resolving.de/details:bsb10359990> .
+
+tdd:PB4vr6chWqRK-KyUMNXc9TCJs a rdf:Statement ;
+    rdf:object tdd:NS7S3TJjbHvU ;
+    rdf:predicate dcterms:isPartOf ;
+    rdf:subject tdd:PB4vr6chWqRK ;
+    schema:datePublished "1839-01-01" ;
+    schema:volumeNumber 7 .
 
 tdd:PB4vr6chWqRK a rdfs:Resource ;
     rdfs:label "Sans toi. Romance" ;

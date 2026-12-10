@@ -7,49 +7,49 @@
 @prefix wdt: <http://wikidata.org/entity/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-tdd:ETrdTiZTknRK-5uWz5jPryQyt a rdf:Statement ;
+tdd:ETrdTiZTknRK-B5jUShbbEs4m a rdf:Statement ;
+    wdt:P1114 "1" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/cyw32uWwiuUQ" ;
+    rdf:predicate wdt:P870 ;
+    rdf:subject tdd:ETrdTiZTknRK .
+
+tdd:ETrdTiZTknRK-BJCo6KVKkRHc a rdf:Statement ;
     rdf:object tdd:VWaxuELqVfKN ;
     rdf:predicate dcterms:isPartOf ;
     rdf:subject tdd:ETrdTiZTknRK ;
     schema:datePublished "1853-01-01" .
 
-tdd:ETrdTiZTknRK-BraPWEoqToWD a rdf:Statement ;
-    bf:Role tdd:PGagqrY8C5Aa ;
-    rdf:object tdd:Pfj3svCdi9rS ;
+tdd:ETrdTiZTknRK-KtyvhgUNsqaV a rdf:Statement ;
+    bf:heldBy tdd:nvkQnSyBbvsT ;
+    wdt:P291 tdd:BxHoLQMESXU2 ;
+    rdf:object "N3c37fd272840484981320488ad2b22a5" ;
+    rdf:predicate wdt:P747 ;
+    rdf:subject tdd:ETrdTiZTknRK ;
+    schema:datePublished "1853-01-01" ;
+    schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22186> .
+
+tdd:ETrdTiZTknRK-Lwu3xRmyzC8S a rdf:Statement ;
+    bf:Role tdd:9Y8pKvFMJST5 ;
+    rdf:object tdd:NJj4eNcAg37w ;
     rdf:predicate dcterms:contributor ;
     rdf:subject tdd:ETrdTiZTknRK .
 
-tdd:ETrdTiZTknRK-Gcpraj46ncJC a rdf:Statement ;
+tdd:ETrdTiZTknRK-Ri2SY5Sjuv7y a rdf:Statement ;
     rdf:object tdd:HuT8aF2rGmzB ;
     rdf:predicate dcterms:isPartOf ;
     rdf:subject tdd:ETrdTiZTknRK ;
     schema:datePublished "1852-01-01" ;
     schema:volumeNumber 9 .
 
-tdd:ETrdTiZTknRK-Jg4pTnzEahTy a rdf:Statement ;
-    wdt:P1114 "1" ;
-    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
-    rdf:predicate wdt:P870 ;
-    rdf:subject tdd:ETrdTiZTknRK .
-
-tdd:ETrdTiZTknRK-dhGrgVrmGmuM a rdf:Statement ;
-    bf:Role tdd:9Y8pKvFMJST5 ;
-    rdf:object tdd:NJj4eNcAg37w ;
+tdd:ETrdTiZTknRK-Y26ZopCiJQCv a rdf:Statement ;
+    bf:Role tdd:PGagqrY8C5Aa ;
+    rdf:object tdd:Pfj3svCdi9rS ;
     rdf:predicate dcterms:contributor ;
     rdf:subject tdd:ETrdTiZTknRK .
 
-tdd:ETrdTiZTknRK-e9cfUXMfubPZ a rdf:Statement ;
-    bf:heldBy tdd:nvkQnSyBbvsT ;
-    wdt:P291 tdd:BxHoLQMESXU2 ;
-    rdf:object "N70d397e2c4204a15b9e5346b91f9ed64" ;
-    rdf:predicate wdt:P747 ;
-    rdf:subject tdd:ETrdTiZTknRK ;
-    schema:datePublished "1853-01-01" ;
-    schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22186> .
-
-tdd:ETrdTiZTknRK-hgWM4VgMWcFR a rdf:Statement ;
+tdd:ETrdTiZTknRK-iEPTQ59MZPHS a rdf:Statement ;
     wdt:P1114 "1" ;
-    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/cyw32uWwiuUQ" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
     rdf:predicate wdt:P870 ;
     rdf:subject tdd:ETrdTiZTknRK .
 

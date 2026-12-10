@@ -6,64 +6,64 @@
 @prefix tdd: <https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-tdd:XwYiW33wT56o-44Xna2kGxqcs a rdf:Statement ;
+tdd:XwYiW33wT56o-6R7E85QKqSLG a rdf:Statement ;
     bf:heldBy tdd:MzUK38XpCjqB ;
     wdt:P291 tdd:7VQdaj7JW86d ;
-    rdf:object "Nfee98e33475d4ccf9210d85be5a2f1ad" ;
+    rdf:object "N606b8d0d0a594b25a325cd3d32be5c65" ;
     rdf:predicate wdt:P747 ;
     rdf:subject tdd:XwYiW33wT56o ;
     schema:datePublished "1851-01-01" ;
     schema:url <http://ark.bnf.fr/ark:/12148/cb42913217h> .
 
-tdd:XwYiW33wT56o-8jhqcGNrywXk a rdf:Statement ;
-    bf:Role tdd:PGagqrY8C5Aa ;
-    rdf:object tdd:CRKTdiKE8hR7 ;
-    rdf:predicate dcterms:contributor ;
-    rdf:subject tdd:XwYiW33wT56o .
+tdd:XwYiW33wT56o-CJRrabNSqJXn a rdf:Statement ;
+    bf:Note "Part of Le Mélomane, journal de chant No. 54, vol. 3" ;
+    bf:heldBy tdd:iKoQN6jW4jjj ;
+    wdt:P291 tdd:dcRsGEWm6xtE ;
+    rdf:object "N428dc99f836a4c4bbd69655407f16831" ;
+    rdf:predicate wdt:P747 ;
+    rdf:subject tdd:XwYiW33wT56o ;
+    schema:datePublished "1852-01-01" ;
+    schema:url <https://catalog.b-bc.org/cgi-bin/koha/opac-detail.pl?biblionumber=183654> .
 
-tdd:XwYiW33wT56o-JDo8YTtYWcmv a rdf:Statement ;
+tdd:XwYiW33wT56o-CTnZ3BEQEka9 a rdf:Statement ;
     bf:heldBy tdd:nvkQnSyBbvsT ;
     wdt:P291 tdd:BxHoLQMESXU2 ;
-    rdf:object "N95536563959f4f738d78f6780b3b3995" ;
+    rdf:object "Nc54cf8d97d4e49729824cbcd4986013c" ;
     rdf:predicate wdt:P747 ;
     rdf:subject tdd:XwYiW33wT56o ;
     schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22186> .
 
-tdd:XwYiW33wT56o-XVKGh8nDEUWL a rdf:Statement ;
-    bf:heldBy tdd:RYU7rRDeh5zs ;
-    wdt:P291 tdd:BxHoLQMESXU2 ;
-    rdf:object "N37c6f9d052c0406396970bc135085e14" ;
-    rdf:predicate wdt:P747 ;
-    rdf:subject tdd:XwYiW33wT56o ;
-    schema:url <https://anet.be/record/opacdkvc/c:lvd:15287383> .
-
-tdd:XwYiW33wT56o-gbJbgmHoeUYW a rdf:Statement ;
-    wdt:P1114 "1" ;
-    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/cyw32uWwiuUQ" ;
-    rdf:predicate wdt:P870 ;
-    rdf:subject tdd:XwYiW33wT56o .
-
-tdd:XwYiW33wT56o-ixLcuRammuXm a rdf:Statement ;
-    wdt:P1114 "1" ;
-    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
-    rdf:predicate wdt:P870 ;
-    rdf:subject tdd:XwYiW33wT56o .
-
-tdd:XwYiW33wT56o-nHRvct49XG2F a rdf:Statement ;
+tdd:XwYiW33wT56o-DXWAfCxwqZzp a rdf:Statement ;
     bf:Role tdd:9Y8pKvFMJST5 ;
     rdf:object tdd:mscfQWWqDRcw ;
     rdf:predicate dcterms:contributor ;
     rdf:subject tdd:XwYiW33wT56o .
 
-tdd:XwYiW33wT56o-oMnyA5C4BYEN a rdf:Statement ;
-    bf:Note "Part of Le Mélomane, journal de chant No. 54, vol. 3" ;
-    bf:heldBy tdd:iKoQN6jW4jjj ;
-    wdt:P291 tdd:dcRsGEWm6xtE ;
-    rdf:object "N1846991df03145e384909e2935126a5e" ;
+tdd:XwYiW33wT56o-FNfPGRKwf5RS a rdf:Statement ;
+    bf:Role tdd:PGagqrY8C5Aa ;
+    rdf:object tdd:CRKTdiKE8hR7 ;
+    rdf:predicate dcterms:contributor ;
+    rdf:subject tdd:XwYiW33wT56o .
+
+tdd:XwYiW33wT56o-MknwUG2YADHL a rdf:Statement ;
+    wdt:P1114 "1" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/cyw32uWwiuUQ" ;
+    rdf:predicate wdt:P870 ;
+    rdf:subject tdd:XwYiW33wT56o .
+
+tdd:XwYiW33wT56o-TjvAPsXFnMsC a rdf:Statement ;
+    wdt:P1114 "1" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
+    rdf:predicate wdt:P870 ;
+    rdf:subject tdd:XwYiW33wT56o .
+
+tdd:XwYiW33wT56o-oEVj4zPeHuwc a rdf:Statement ;
+    bf:heldBy tdd:RYU7rRDeh5zs ;
+    wdt:P291 tdd:BxHoLQMESXU2 ;
+    rdf:object "Nb257a541e0924b6fad43f11d930ac9c6" ;
     rdf:predicate wdt:P747 ;
     rdf:subject tdd:XwYiW33wT56o ;
-    schema:datePublished "1852-01-01" ;
-    schema:url <https://catalog.b-bc.org/cgi-bin/koha/opac-detail.pl?biblionumber=183654> .
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:15287383> .
 
 tdd:XwYiW33wT56o a rdfs:Resource ;
     rdfs:label "L'emploi de ma journée" ;

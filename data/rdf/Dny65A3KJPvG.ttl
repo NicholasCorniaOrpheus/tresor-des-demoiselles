@@ -7,59 +7,59 @@
 @prefix wdt: <http://wikidata.org/entity/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-tdd:Dny65A3KJPvG-FVUCKp8uMUdN a rdf:Statement ;
-    bf:Role tdd:PGagqrY8C5Aa ;
-    rdf:object tdd:Je7moMztSRaR ;
-    rdf:predicate dcterms:contributor ;
-    rdf:subject tdd:Dny65A3KJPvG .
-
-tdd:Dny65A3KJPvG-JomWXut4Jqi4 a rdf:Statement ;
-    bf:Role tdd:9Y8pKvFMJST5 ;
-    rdf:object tdd:5BX54FRugrpJ ;
-    rdf:predicate dcterms:contributor ;
-    rdf:subject tdd:Dny65A3KJPvG .
-
-tdd:Dny65A3KJPvG-TVaJu6FBqbLy a rdf:Statement ;
-    bf:Role tdd:cZsa9QkDZfZY ;
-    rdf:object tdd:fVVUZGiGyTJr ;
-    rdf:predicate dcterms:contributor ;
-    rdf:subject tdd:Dny65A3KJPvG .
-
-tdd:Dny65A3KJPvG-Z3bWLPFtTX5g a rdf:Statement ;
-    bf:electronicLocator <https://www.digitale-sammlungen.de/en/view/bsb10359989> ;
-    bf:heldBy tdd:PSaEANSLWUfh ;
-    wdt:P291 tdd:7VQdaj7JW86d ;
-    wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10359989/manifest> ;
-    rdf:object "Nf90bee3e10b44a3d8ee4f248754c74c3" ;
-    rdf:predicate wdt:P747 ;
-    rdf:subject tdd:Dny65A3KJPvG ;
-    schema:datePublished "1838-01-01" ;
-    schema:url <https://www.digitale-sammlungen.de/en/view/bsb10359989> .
-
-tdd:Dny65A3KJPvG-ZD3fT6tTqqmP a rdf:Statement ;
-    wdt:P1114 "1" ;
-    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/oVWVztHMuzF4" ;
-    rdf:predicate wdt:P870 ;
-    rdf:subject tdd:Dny65A3KJPvG .
-
-tdd:Dny65A3KJPvG-ggXFBdgtvizz a rdf:Statement ;
+tdd:Dny65A3KJPvG-3NqBGs6MtYpL a rdf:Statement ;
     wdt:P1114 "1" ;
     rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
     rdf:predicate wdt:P870 ;
     rdf:subject tdd:Dny65A3KJPvG .
 
-tdd:Dny65A3KJPvG-hFNNWJU38Xvx a rdf:Statement ;
-    wdt:P1114 "1" ;
-    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/cyw32uWwiuUQ" ;
-    rdf:predicate wdt:P870 ;
-    rdf:subject tdd:Dny65A3KJPvG .
-
-tdd:Dny65A3KJPvG-iFsSVab9wXUs a rdf:Statement ;
+tdd:Dny65A3KJPvG-89DmDroVP53t a rdf:Statement ;
     rdf:object tdd:NS7S3TJjbHvU ;
     rdf:predicate dcterms:isPartOf ;
     rdf:subject tdd:Dny65A3KJPvG ;
     schema:datePublished "1838-01-01" ;
     schema:volumeNumber 6 .
+
+tdd:Dny65A3KJPvG-NNoRKFPmAR6g a rdf:Statement ;
+    bf:electronicLocator <https://www.digitale-sammlungen.de/en/view/bsb10359989> ;
+    bf:heldBy tdd:PSaEANSLWUfh ;
+    wdt:P291 tdd:7VQdaj7JW86d ;
+    wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10359989/manifest> ;
+    rdf:object "N4b2a911bb0d44f129e15c4d636b5d980" ;
+    rdf:predicate wdt:P747 ;
+    rdf:subject tdd:Dny65A3KJPvG ;
+    schema:datePublished "1838-01-01" ;
+    schema:url <https://www.digitale-sammlungen.de/en/view/bsb10359989> .
+
+tdd:Dny65A3KJPvG-R9WRPBvwN8f3 a rdf:Statement ;
+    bf:Role tdd:cZsa9QkDZfZY ;
+    rdf:object tdd:fVVUZGiGyTJr ;
+    rdf:predicate dcterms:contributor ;
+    rdf:subject tdd:Dny65A3KJPvG .
+
+tdd:Dny65A3KJPvG-c8yvmq8ayWpB a rdf:Statement ;
+    bf:Role tdd:9Y8pKvFMJST5 ;
+    rdf:object tdd:5BX54FRugrpJ ;
+    rdf:predicate dcterms:contributor ;
+    rdf:subject tdd:Dny65A3KJPvG .
+
+tdd:Dny65A3KJPvG-hwENKffzaS2D a rdf:Statement ;
+    bf:Role tdd:PGagqrY8C5Aa ;
+    rdf:object tdd:Je7moMztSRaR ;
+    rdf:predicate dcterms:contributor ;
+    rdf:subject tdd:Dny65A3KJPvG .
+
+tdd:Dny65A3KJPvG-inpnW58otrtk a rdf:Statement ;
+    wdt:P1114 "1" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/cyw32uWwiuUQ" ;
+    rdf:predicate wdt:P870 ;
+    rdf:subject tdd:Dny65A3KJPvG .
+
+tdd:Dny65A3KJPvG-ktQxTdLAD2zJ a rdf:Statement ;
+    wdt:P1114 "1" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/oVWVztHMuzF4" ;
+    rdf:predicate wdt:P870 ;
+    rdf:subject tdd:Dny65A3KJPvG .
 
 tdd:Dny65A3KJPvG a rdfs:Resource ;
     rdfs:label "Deux Madones. Romance" ;

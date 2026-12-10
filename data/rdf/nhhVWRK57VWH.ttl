@@ -7,37 +7,37 @@
 @prefix wdt: <http://wikidata.org/entity/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-tdd:nhhVWRK57VWH-76Faw6T7rVN9 a rdf:Statement ;
+tdd:nhhVWRK57VWH-5ap5H53s3VCE a rdf:Statement ;
+    bf:heldBy tdd:RYU7rRDeh5zs ;
+    wdt:P291 tdd:BxHoLQMESXU2 ;
+    rdf:object "N13c016e398924802a608f114028aaaec" ;
+    rdf:predicate wdt:P747 ;
+    rdf:subject tdd:nhhVWRK57VWH ;
+    schema:datePublished "1833" ;
+    schema:url <https://anet.be/record/ap/opacap/c:lvd:12977270> .
+
+tdd:nhhVWRK57VWH-XAPTy8DhDB2e a rdf:Statement ;
+    bf:Role tdd:FM6DzoKyNv6j ;
+    rdf:object tdd:jUohUDQ7mo5u ;
+    rdf:predicate dcterms:contributor ;
+    rdf:subject tdd:nhhVWRK57VWH .
+
+tdd:nhhVWRK57VWH-XRWJFDqV5fBG a rdf:Statement ;
     wdt:P1114 "1" ;
     rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
     rdf:predicate wdt:P870 ;
     rdf:subject tdd:nhhVWRK57VWH .
 
-tdd:nhhVWRK57VWH-AStbZRY3PgXd a rdf:Statement ;
+tdd:nhhVWRK57VWH-btrTwSuZTZN6 a rdf:Statement ;
     rdf:object tdd:NS7S3TJjbHvU ;
     rdf:predicate dcterms:isPartOf ;
     rdf:subject tdd:nhhVWRK57VWH ;
     schema:datePublished "1833" ;
     schema:volumeNumber 1 .
 
-tdd:nhhVWRK57VWH-DeJ3Wv8ib8kk a rdf:Statement ;
-    bf:heldBy tdd:RYU7rRDeh5zs ;
-    wdt:P291 tdd:BxHoLQMESXU2 ;
-    rdf:object "N7dbf61428a85444c952f1cf45d813f1f" ;
-    rdf:predicate wdt:P747 ;
-    rdf:subject tdd:nhhVWRK57VWH ;
-    schema:datePublished "1833" ;
-    schema:url <https://anet.be/record/ap/opacap/c:lvd:12977270> .
-
-tdd:nhhVWRK57VWH-ZMfJHjUPgr3U a rdf:Statement ;
+tdd:nhhVWRK57VWH-fcXKYV4UBco9 a rdf:Statement ;
     bf:Role tdd:9Y8pKvFMJST5 ;
     rdf:object tdd:ffGPdUcNKsB8 ;
-    rdf:predicate dcterms:contributor ;
-    rdf:subject tdd:nhhVWRK57VWH .
-
-tdd:nhhVWRK57VWH-fBmvkMKbbesd a rdf:Statement ;
-    bf:Role tdd:FM6DzoKyNv6j ;
-    rdf:object tdd:jUohUDQ7mo5u ;
     rdf:predicate dcterms:contributor ;
     rdf:subject tdd:nhhVWRK57VWH .
 

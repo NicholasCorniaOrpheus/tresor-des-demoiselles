@@ -7,19 +7,19 @@
 @prefix wdt: <http://wikidata.org/entity/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-tdd:9g6aJgeHzqPk-MBctNs4Lihyt a rdf:Statement ;
+tdd:9g6aJgeHzqPk-DD7C2nuuyAA5 a rdf:Statement ;
     rdf:object tdd:NS7S3TJjbHvU ;
     rdf:predicate dcterms:isPartOf ;
     rdf:subject tdd:9g6aJgeHzqPk ;
     schema:datePublished "1844-01-01" ;
     schema:volumeNumber 12 .
 
-tdd:9g6aJgeHzqPk-notwZTAbKEtK a rdf:Statement ;
+tdd:9g6aJgeHzqPk-HjiJi4rseYWz a rdf:Statement ;
     bf:Note "The publication date listed in Internet Archive is wrong. According to the digitization, it is 1844." ;
     bf:electronicLocator <https://archive.org/details/journaldesdemois00pari> ;
     bf:heldBy tdd:GpjEsTdNqATu ;
     wdt:P291 tdd:7VQdaj7JW86d ;
-    rdf:object "N651b7ab53b984d5f95dab6daec56675e" ;
+    rdf:object "N961fee3776b44d83be1d32e5a906eba1" ;
     rdf:predicate wdt:P747 ;
     rdf:subject tdd:9g6aJgeHzqPk ;
     schema:datePublished "1844-01-01" ;

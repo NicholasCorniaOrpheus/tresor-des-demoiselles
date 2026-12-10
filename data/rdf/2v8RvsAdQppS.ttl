@@ -7,35 +7,35 @@
 @prefix wdt: <http://wikidata.org/entity/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-tdd:2v8RvsAdQppS-9rZzF5iThiwk a rdf:Statement ;
+tdd:2v8RvsAdQppS-E2uzL8EavRrW a rdf:Statement ;
     bf:Role tdd:FM6DzoKyNv6j ;
     rdf:object tdd:jUohUDQ7mo5u ;
     rdf:predicate dcterms:contributor ;
     rdf:subject tdd:2v8RvsAdQppS .
 
-tdd:2v8RvsAdQppS-FstKpF8cBUD3 a rdf:Statement ;
-    bf:heldBy tdd:RYU7rRDeh5zs ;
-    wdt:P291 tdd:BxHoLQMESXU2 ;
-    rdf:object "Nc46cf220a4194e949e0ba4561025d0ac" ;
-    rdf:predicate wdt:P747 ;
-    rdf:subject tdd:2v8RvsAdQppS ;
-    schema:datePublished "1833" ;
-    schema:url <https://anet.be/record/ap/opacap/c:lvd:12977376> .
-
-tdd:2v8RvsAdQppS-Ld2TPdyQNSDJ a rdf:Statement ;
+tdd:2v8RvsAdQppS-FnKZ55uBJyfv a rdf:Statement ;
     rdf:object tdd:NS7S3TJjbHvU ;
     rdf:predicate dcterms:isPartOf ;
     rdf:subject tdd:2v8RvsAdQppS ;
     schema:datePublished "1833" ;
     schema:volumeNumber 1 .
 
-tdd:2v8RvsAdQppS-MECukw4aRRgf a rdf:Statement ;
+tdd:2v8RvsAdQppS-Z2W5qoCR47Fr a rdf:Statement ;
+    bf:heldBy tdd:RYU7rRDeh5zs ;
+    wdt:P291 tdd:BxHoLQMESXU2 ;
+    rdf:object "N8272d46a6d314ab6b4623d3caef33251" ;
+    rdf:predicate wdt:P747 ;
+    rdf:subject tdd:2v8RvsAdQppS ;
+    schema:datePublished "1833" ;
+    schema:url <https://anet.be/record/ap/opacap/c:lvd:12977376> .
+
+tdd:2v8RvsAdQppS-gyMA9QAYzd3T a rdf:Statement ;
     bf:Role tdd:9Y8pKvFMJST5 ;
     rdf:object tdd:ffGPdUcNKsB8 ;
     rdf:predicate dcterms:contributor ;
     rdf:subject tdd:2v8RvsAdQppS .
 
-tdd:2v8RvsAdQppS-ixcXdk4eJ8qr a rdf:Statement ;
+tdd:2v8RvsAdQppS-jJDTvNKBfy4e a rdf:Statement ;
     wdt:P1114 "1" ;
     rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
     rdf:predicate wdt:P870 ;

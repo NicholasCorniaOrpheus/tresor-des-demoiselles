@@ -7,50 +7,50 @@
 @prefix wdt: <http://wikidata.org/entity/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-tdd:6CfxBFVtuyuN-29jxfUpqk3mY a rdf:Statement ;
-    bf:Role tdd:Mgp8YUwRv3Jz ;
-    rdf:object tdd:2RzaB8E5rKtz ;
-    rdf:predicate dcterms:contributor ;
-    rdf:subject tdd:6CfxBFVtuyuN .
-
-tdd:6CfxBFVtuyuN-2qn46CFnLvB9 a rdf:Statement ;
-    wdt:P1114 "1" ;
-    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/XydSWTaz2cRs" ;
+tdd:6CfxBFVtuyuN-8MQSiKiDHjYD a rdf:Statement ;
+    wdt:P1114 "4" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/cyw32uWwiuUQ" ;
     rdf:predicate wdt:P870 ;
     rdf:subject tdd:6CfxBFVtuyuN .
 
-tdd:6CfxBFVtuyuN-623qHgyC4y8d a rdf:Statement ;
-    bf:Role tdd:9Y8pKvFMJST5 ;
-    rdf:object tdd:M5XPBvFV3pSm ;
-    rdf:predicate dcterms:contributor ;
-    rdf:subject tdd:6CfxBFVtuyuN .
-
-tdd:6CfxBFVtuyuN-8d6eM9r9YPGp a rdf:Statement ;
-    bf:heldBy tdd:RYU7rRDeh5zs ;
-    wdt:P291 tdd:7VQdaj7JW86d ;
-    rdf:object "N540d3e51bce843d7b7555352cbadb256" ;
-    rdf:predicate wdt:P747 ;
-    rdf:subject tdd:6CfxBFVtuyuN ;
-    schema:datePublished "1863" ;
-    schema:url <https://anet.be/record/ap/opacap/c:lvd:13225495> .
-
-tdd:6CfxBFVtuyuN-ZZJZVdpYEn45 a rdf:Statement ;
-    wdt:P1114 "1" ;
-    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
-    rdf:predicate wdt:P870 ;
-    rdf:subject tdd:6CfxBFVtuyuN .
-
-tdd:6CfxBFVtuyuN-aGhJdjRhuKGB a rdf:Statement ;
+tdd:6CfxBFVtuyuN-ES9GBtfm8VKF a rdf:Statement ;
     rdf:object tdd:HuT8aF2rGmzB ;
     rdf:predicate dcterms:isPartOf ;
     rdf:subject tdd:6CfxBFVtuyuN ;
     schema:datePublished "1863" ;
     schema:volumeNumber 20 .
 
-tdd:6CfxBFVtuyuN-bTRu7TXvDmRA a rdf:Statement ;
-    wdt:P1114 "4" ;
-    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/cyw32uWwiuUQ" ;
+tdd:6CfxBFVtuyuN-EqQoAfKrRmnX a rdf:Statement ;
+    wdt:P1114 "1" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/XydSWTaz2cRs" ;
     rdf:predicate wdt:P870 ;
+    rdf:subject tdd:6CfxBFVtuyuN .
+
+tdd:6CfxBFVtuyuN-FcSmLxxk4NJx a rdf:Statement ;
+    bf:heldBy tdd:RYU7rRDeh5zs ;
+    wdt:P291 tdd:7VQdaj7JW86d ;
+    rdf:object "Nc8ecf90bcb474416a3c13f40dea23127" ;
+    rdf:predicate wdt:P747 ;
+    rdf:subject tdd:6CfxBFVtuyuN ;
+    schema:datePublished "1863" ;
+    schema:url <https://anet.be/record/ap/opacap/c:lvd:13225495> .
+
+tdd:6CfxBFVtuyuN-Gx3eWkvTcUjT a rdf:Statement ;
+    wdt:P1114 "1" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
+    rdf:predicate wdt:P870 ;
+    rdf:subject tdd:6CfxBFVtuyuN .
+
+tdd:6CfxBFVtuyuN-U3FhGTrpgaNp a rdf:Statement ;
+    bf:Role tdd:9Y8pKvFMJST5 ;
+    rdf:object tdd:M5XPBvFV3pSm ;
+    rdf:predicate dcterms:contributor ;
+    rdf:subject tdd:6CfxBFVtuyuN .
+
+tdd:6CfxBFVtuyuN-WUExqsj2V7qY a rdf:Statement ;
+    bf:Role tdd:Mgp8YUwRv3Jz ;
+    rdf:object tdd:2RzaB8E5rKtz ;
+    rdf:predicate dcterms:contributor ;
     rdf:subject tdd:6CfxBFVtuyuN .
 
 tdd:6CfxBFVtuyuN a rdfs:Resource ;

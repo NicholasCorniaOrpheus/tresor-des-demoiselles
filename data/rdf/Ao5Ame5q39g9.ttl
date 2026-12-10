@@ -7,33 +7,33 @@
 @prefix wdt: <http://wikidata.org/entity/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-tdd:Ao5Ame5q39g9-5h2SHB7KwPWv a rdf:Statement ;
-    bf:heldBy tdd:nvkQnSyBbvsT ;
-    wdt:P291 tdd:7VQdaj7JW86d ;
-    rdf:object "Nb6c51d4c16df4d42ae8e4f20b2d8c166" ;
-    rdf:predicate wdt:P747 ;
-    rdf:subject tdd:Ao5Ame5q39g9 ;
-    schema:datePublished "1856-03-01" ;
-    schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22186> .
-
-tdd:Ao5Ame5q39g9-FW4gnZFZ2F3w a rdf:Statement ;
-    bf:Role tdd:9Y8pKvFMJST5 ;
-    rdf:object tdd:Ewn4kBPzhWzy ;
-    rdf:predicate dcterms:contributor ;
-    rdf:subject tdd:Ao5Ame5q39g9 .
-
-tdd:Ao5Ame5q39g9-WCWw9rdR2iXv a rdf:Statement ;
-    wdt:P1114 "1" ;
-    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
-    rdf:predicate wdt:P870 ;
-    rdf:subject tdd:Ao5Ame5q39g9 .
-
-tdd:Ao5Ame5q39g9-d5kpQD4X5FnW a rdf:Statement ;
+tdd:Ao5Ame5q39g9-CUqBVQQkGAoK a rdf:Statement ;
     rdf:object tdd:NS7S3TJjbHvU ;
     rdf:predicate dcterms:isPartOf ;
     rdf:subject tdd:Ao5Ame5q39g9 ;
     schema:datePublished "1856-03-01" ;
     schema:volumeNumber 24 .
+
+tdd:Ao5Ame5q39g9-GibmY4SXutvN a rdf:Statement ;
+    bf:Role tdd:9Y8pKvFMJST5 ;
+    rdf:object tdd:Ewn4kBPzhWzy ;
+    rdf:predicate dcterms:contributor ;
+    rdf:subject tdd:Ao5Ame5q39g9 .
+
+tdd:Ao5Ame5q39g9-Ne3f7Yb746MA a rdf:Statement ;
+    bf:heldBy tdd:nvkQnSyBbvsT ;
+    wdt:P291 tdd:7VQdaj7JW86d ;
+    rdf:object "N9d14101875f944caaec2df75d3b4f5b7" ;
+    rdf:predicate wdt:P747 ;
+    rdf:subject tdd:Ao5Ame5q39g9 ;
+    schema:datePublished "1856-03-01" ;
+    schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22186> .
+
+tdd:Ao5Ame5q39g9-ZNZ29CMTTeiK a rdf:Statement ;
+    wdt:P1114 "1" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
+    rdf:predicate wdt:P870 ;
+    rdf:subject tdd:Ao5Ame5q39g9 .
 
 tdd:Ao5Ame5q39g9 a rdfs:Resource ;
     rdfs:label "Le Corbeille de roses" ;

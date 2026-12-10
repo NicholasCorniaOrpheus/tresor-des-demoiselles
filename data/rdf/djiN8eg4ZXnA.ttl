@@ -6,23 +6,23 @@
 @prefix tdd: <https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-tdd:djiN8eg4ZXnA-5UJcALESuKBp a rdf:Statement ;
-    bf:Note "The original French publication issue has not been retrieved yet." ;
-    rdf:object tdd:NS7S3TJjbHvU ;
-    rdf:predicate wdt:P144 ;
-    rdf:subject tdd:djiN8eg4ZXnA .
-
-tdd:djiN8eg4ZXnA-DZ3EcFt56Uso a rdf:Statement ;
+tdd:djiN8eg4ZXnA-AV7dMhUVKmRC a rdf:Statement ;
     wdt:P1114 "1" ;
     rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
     rdf:predicate wdt:P870 ;
     rdf:subject tdd:djiN8eg4ZXnA .
 
-tdd:djiN8eg4ZXnA-cqAwwJqqgAyU a rdf:Statement ;
+tdd:djiN8eg4ZXnA-Pse3u2FEptuc a rdf:Statement ;
     rdf:object tdd:PfFwbkAMA4Wu ;
     rdf:predicate dcterms:isPartOf ;
     rdf:subject tdd:djiN8eg4ZXnA ;
     schema:datePublished "1863" .
+
+tdd:djiN8eg4ZXnA-gFtPwpyHesaT a rdf:Statement ;
+    bf:Note "The original French publication issue has not been retrieved yet." ;
+    rdf:object tdd:NS7S3TJjbHvU ;
+    rdf:predicate wdt:P144 ;
+    rdf:subject tdd:djiN8eg4ZXnA .
 
 tdd:djiN8eg4ZXnA a rdfs:Resource ;
     rdfs:label "Vals. Est.a dal J.l Des Demoiselles" ;

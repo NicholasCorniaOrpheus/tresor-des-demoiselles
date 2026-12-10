@@ -7,37 +7,37 @@
 @prefix wdt: <http://wikidata.org/entity/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-tdd:Q5YfCM4bBtmP-7hMTuprbDdBx a rdf:Statement ;
-    bf:Role tdd:cZsa9QkDZfZY ;
-    rdf:object tdd:3v4q5PWHnZcN ;
-    rdf:predicate dcterms:contributor ;
-    rdf:subject tdd:Q5YfCM4bBtmP .
-
-tdd:Q5YfCM4bBtmP-NX6J7kVv2rWR a rdf:Statement ;
-    bf:Role tdd:9Y8pKvFMJST5 ;
-    rdf:object tdd:PBr2jjFrFXnm ;
-    rdf:predicate dcterms:contributor ;
-    rdf:subject tdd:Q5YfCM4bBtmP .
-
-tdd:Q5YfCM4bBtmP-Tv2awSEwWeyK a rdf:Statement ;
+tdd:Q5YfCM4bBtmP-9BAJscsheawZ a rdf:Statement ;
     rdf:object tdd:NS7S3TJjbHvU ;
     rdf:predicate dcterms:isPartOf ;
     rdf:subject tdd:Q5YfCM4bBtmP ;
     schema:datePublished "1838-01-01" ;
     schema:volumeNumber 6 .
 
-tdd:Q5YfCM4bBtmP-iqtBBunYvZfg a rdf:Statement ;
+tdd:Q5YfCM4bBtmP-K79p9e8xbbsT a rdf:Statement ;
+    bf:Role tdd:9Y8pKvFMJST5 ;
+    rdf:object tdd:PBr2jjFrFXnm ;
+    rdf:predicate dcterms:contributor ;
+    rdf:subject tdd:Q5YfCM4bBtmP .
+
+tdd:Q5YfCM4bBtmP-QVwavVDJEF4U a rdf:Statement ;
+    bf:Role tdd:cZsa9QkDZfZY ;
+    rdf:object tdd:3v4q5PWHnZcN ;
+    rdf:predicate dcterms:contributor ;
+    rdf:subject tdd:Q5YfCM4bBtmP .
+
+tdd:Q5YfCM4bBtmP-YJLyGk5jX2tc a rdf:Statement ;
     bf:electronicLocator <https://www.digitale-sammlungen.de/en/view/bsb10359989> ;
     bf:heldBy tdd:PSaEANSLWUfh ;
     wdt:P291 tdd:7VQdaj7JW86d ;
     wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10359989/manifest> ;
-    rdf:object "N1a56cfca84244d1f865e6a8443d6b8f4" ;
+    rdf:object "Nd50e62d342c5459ba5f1cc086636b692" ;
     rdf:predicate wdt:P747 ;
     rdf:subject tdd:Q5YfCM4bBtmP ;
     schema:datePublished "1838-01-01" ;
     schema:url <https://www.digitale-sammlungen.de/en/view/bsb10359989> .
 
-tdd:Q5YfCM4bBtmP-muByXBZG8xhW a rdf:Statement ;
+tdd:Q5YfCM4bBtmP-cw9uTKk2TeCC a rdf:Statement ;
     wdt:P1114 "1" ;
     rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
     rdf:predicate wdt:P870 ;

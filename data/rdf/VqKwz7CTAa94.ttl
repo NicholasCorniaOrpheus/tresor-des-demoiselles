@@ -7,32 +7,32 @@
 @prefix wdt: <http://wikidata.org/entity/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-tdd:VqKwz7CTAa94-5jdp9h6VVoYc a rdf:Statement ;
+tdd:VqKwz7CTAa94-LVSRB6eNueAj a rdf:Statement ;
     bf:heldBy tdd:nvkQnSyBbvsT ;
     wdt:P291 tdd:7VQdaj7JW86d ;
-    rdf:object "Nf0175aadcc3c46249c210954fd049a2c" ;
+    rdf:object "Ne0f8f0c8dc104e739fd99a3f642ee30c" ;
     rdf:predicate wdt:P747 ;
     rdf:subject tdd:VqKwz7CTAa94 ;
     schema:datePublished "1857-01-01" ;
     schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22186> .
 
-tdd:VqKwz7CTAa94-Ggim4VJG7dKZ a rdf:Statement ;
+tdd:VqKwz7CTAa94-VQKPRXwB5xpe a rdf:Statement ;
+    wdt:P1114 "1" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
+    rdf:predicate wdt:P870 ;
+    rdf:subject tdd:VqKwz7CTAa94 .
+
+tdd:VqKwz7CTAa94-YrSvW77dfMy2 a rdf:Statement ;
     rdf:object tdd:NS7S3TJjbHvU ;
     rdf:predicate dcterms:isPartOf ;
     rdf:subject tdd:VqKwz7CTAa94 ;
     schema:datePublished "1857-01-01" ;
     schema:volumeNumber 25 .
 
-tdd:VqKwz7CTAa94-KKP7YvrN2SYH a rdf:Statement ;
+tdd:VqKwz7CTAa94-bWctzMEeNsQ6 a rdf:Statement ;
     bf:Role tdd:9Y8pKvFMJST5 ;
     rdf:object tdd:YKxiqAW7Evgt ;
     rdf:predicate dcterms:contributor ;
-    rdf:subject tdd:VqKwz7CTAa94 .
-
-tdd:VqKwz7CTAa94-LW3eegpZS7ft a rdf:Statement ;
-    wdt:P1114 "1" ;
-    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
-    rdf:predicate wdt:P870 ;
     rdf:subject tdd:VqKwz7CTAa94 .
 
 tdd:VqKwz7CTAa94 a rdfs:Resource ;

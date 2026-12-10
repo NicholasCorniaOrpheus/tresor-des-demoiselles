@@ -6,19 +6,19 @@
 @prefix tdd: <https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-tdd:PfFwbkAMA4Wu-7yoFCkgqrGu5 a rdf:Statement ;
+tdd:PfFwbkAMA4Wu-Ht3pPaNWLeBS a rdf:Statement ;
     rdf:object tdd:GuSrgxhzDCRB ;
     rdf:predicate wdt:P131 ;
     rdf:subject tdd:PfFwbkAMA4Wu ;
     schema:address "Cont S. Paolo, 7" .
 
-tdd:PfFwbkAMA4Wu-C3tVRvWxcA9A a rdf:Statement ;
+tdd:PfFwbkAMA4Wu-TAMZUpiuJWKj a rdf:Statement ;
     rdf:object tdd:GuSrgxhzDCRB ;
     rdf:predicate wdt:P131 ;
     rdf:subject tdd:PfFwbkAMA4Wu ;
     schema:address "Via St. Vittore 40, Martiri N. 9 (rosso)" .
 
-tdd:PfFwbkAMA4Wu-fnJif8JNCgz2 a rdf:Statement ;
+tdd:PfFwbkAMA4Wu-VHVXqcme3jee a rdf:Statement ;
     rdf:object tdd:GuSrgxhzDCRB ;
     rdf:predicate wdt:P131 ;
     rdf:subject tdd:PfFwbkAMA4Wu ;

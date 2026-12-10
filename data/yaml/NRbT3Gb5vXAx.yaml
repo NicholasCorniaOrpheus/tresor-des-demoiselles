@@ -52,10 +52,12 @@ statements:
     - value: https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/7xkioCTJrXxL
       label: tarantella
 assets:
-  local_asset_path:
-  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/manifestation.png
-  iiif: []
-  bibtex: ""
+  local_asset_path: ./assets/BCTN_M941_ZZ_02
+  image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/BCTN_M941_ZZ_02/BCTN_M941_0002V.jpg
+  jpg:
+    - BCTN_M941_0002V.jpg
+    - BCTN_M941_0003R.jpg
+    - BCTN_M941_0003V.jpg
   graph: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/graph/NRbT3Gb5vXAx.json
 content:
   markdown_content: ""

@@ -7,22 +7,22 @@
 @prefix wdt: <http://wikidata.org/entity/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-tdd:T5ASCKwAeK8X-CNZW8rTksmUg a rdf:Statement ;
-    bf:electronicLocator <https://archive.org/details/journaldesdemoi01unkngoog> ;
-    bf:heldBy tdd:HzNj4duEtJSX ;
-    wdt:P291 tdd:7VQdaj7JW86d ;
-    rdf:object "Nfb881e7a7d81458ba0a41c56e3bf4091" ;
-    rdf:predicate wdt:P747 ;
-    rdf:subject tdd:T5ASCKwAeK8X ;
-    schema:datePublished "1853-01-01" ;
-    schema:url <https://id.lib.harvard.edu/alma/990053803900203941/catalog> .
-
-tdd:T5ASCKwAeK8X-P362MZkWrNzn a rdf:Statement ;
+tdd:T5ASCKwAeK8X-Zwtudc9ye9rW a rdf:Statement ;
     rdf:object tdd:NS7S3TJjbHvU ;
     rdf:predicate dcterms:isPartOf ;
     rdf:subject tdd:T5ASCKwAeK8X ;
     schema:datePublished "1853-01-01" ;
     schema:volumeNumber 21 .
+
+tdd:T5ASCKwAeK8X-oSaCtScv9ANB a rdf:Statement ;
+    bf:electronicLocator <https://archive.org/details/journaldesdemoi01unkngoog> ;
+    bf:heldBy tdd:HzNj4duEtJSX ;
+    wdt:P291 tdd:7VQdaj7JW86d ;
+    rdf:object "N19e8d2659105464299038d0e6112f6d2" ;
+    rdf:predicate wdt:P747 ;
+    rdf:subject tdd:T5ASCKwAeK8X ;
+    schema:datePublished "1853-01-01" ;
+    schema:url <https://id.lib.harvard.edu/alma/990053803900203941/catalog> .
 
 tdd:T5ASCKwAeK8X a rdfs:Resource ;
     rdfs:label "Journal des demoiselles (1853)" ;

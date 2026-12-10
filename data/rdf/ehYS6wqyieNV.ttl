@@ -7,39 +7,39 @@
 @prefix wdt: <http://wikidata.org/entity/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-tdd:ehYS6wqyieNV-DyvZFuf8XBkB a rdf:Statement ;
+tdd:ehYS6wqyieNV-58mC55KYZePg a rdf:Statement ;
+    bf:Role tdd:9Y8pKvFMJST5 ;
+    rdf:object tdd:26TsCae57TVa ;
+    rdf:predicate dcterms:contributor ;
+    rdf:subject tdd:ehYS6wqyieNV .
+
+tdd:ehYS6wqyieNV-68yM2YftLcez a rdf:Statement ;
     bf:heldBy tdd:iKoQN6jW4jjj ;
     wdt:P291 tdd:7VQdaj7JW86d ;
-    rdf:object "N0bbca301d95a451ab81006bf2c056e28" ;
+    rdf:object "Neee55e6c7b7b499fa047496cbfab907e" ;
     rdf:predicate wdt:P747 ;
     rdf:subject tdd:ehYS6wqyieNV ;
     schema:datePublished "1876-01-01" ;
     schema:url <https://catalog.b-bc.org/cgi-bin/koha/opac-detail.pl?biblionumber=89100> .
 
-tdd:ehYS6wqyieNV-EfNbLKUBDo6R a rdf:Statement ;
+tdd:ehYS6wqyieNV-9krq4XMrBPq3 a rdf:Statement ;
+    wdt:P1114 "1" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
+    rdf:predicate wdt:P870 ;
+    rdf:subject tdd:ehYS6wqyieNV .
+
+tdd:ehYS6wqyieNV-Za4zN5wcv7fh a rdf:Statement ;
     rdf:object tdd:NS7S3TJjbHvU ;
     rdf:predicate dcterms:isPartOf ;
     rdf:subject tdd:ehYS6wqyieNV ;
     schema:datePublished "1876-01-01" ;
     schema:volumeNumber 44 .
 
-tdd:ehYS6wqyieNV-F68P4Y8WTmZt a rdf:Statement ;
-    wdt:P1114 "1" ;
-    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
-    rdf:predicate wdt:P870 ;
-    rdf:subject tdd:ehYS6wqyieNV .
-
-tdd:ehYS6wqyieNV-N432MQYv8av4 a rdf:Statement ;
-    bf:Role tdd:9Y8pKvFMJST5 ;
-    rdf:object tdd:26TsCae57TVa ;
-    rdf:predicate dcterms:contributor ;
-    rdf:subject tdd:ehYS6wqyieNV .
-
-tdd:ehYS6wqyieNV-QvCarRsCYFMc a rdf:Statement ;
+tdd:ehYS6wqyieNV-gUg96mYmM5AZ a rdf:Statement ;
     bf:Note "3 sonatines for piano, Op. 20" ;
     bf:heldBy tdd:MzUK38XpCjqB ;
     wdt:P291 tdd:7VQdaj7JW86d ;
-    rdf:object "N7990eef2ec624bbda7b3b6d1c4e936f9" ;
+    rdf:object "Nc63c10884357485382351f6000124e40" ;
     rdf:predicate wdt:P747 ;
     rdf:subject tdd:ehYS6wqyieNV ;
     schema:datePublished "1872-01-01" ;

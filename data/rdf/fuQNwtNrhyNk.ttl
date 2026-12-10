@@ -7,33 +7,33 @@
 @prefix wdt: <http://wikidata.org/entity/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-tdd:fuQNwtNrhyNk-4qvLsXkS54PE a rdf:Statement ;
-    wdt:P1114 "1" ;
-    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
-    rdf:predicate wdt:P870 ;
-    rdf:subject tdd:fuQNwtNrhyNk .
-
-tdd:fuQNwtNrhyNk-9264YEuyi2q6 a rdf:Statement ;
-    bf:Role tdd:9Y8pKvFMJST5 ;
-    rdf:object tdd:26TsCae57TVa ;
-    rdf:predicate dcterms:contributor ;
-    rdf:subject tdd:fuQNwtNrhyNk .
-
-tdd:fuQNwtNrhyNk-AbdLesqiHd5h a rdf:Statement ;
-    bf:heldBy tdd:iKoQN6jW4jjj ;
-    wdt:P291 tdd:7VQdaj7JW86d ;
-    rdf:object "N3d1e8a49649b4a39ab29b1442baa8df0" ;
-    rdf:predicate wdt:P747 ;
-    rdf:subject tdd:fuQNwtNrhyNk ;
-    schema:datePublished "1884" ;
-    schema:url <https://catalog.b-bc.org/cgi-bin/koha/opac-detail.pl?biblionumber=88118> .
-
-tdd:fuQNwtNrhyNk-LfeWjkCg3DSi a rdf:Statement ;
+tdd:fuQNwtNrhyNk-M9dajMbYqBcy a rdf:Statement ;
     rdf:object tdd:NS7S3TJjbHvU ;
     rdf:predicate dcterms:isPartOf ;
     rdf:subject tdd:fuQNwtNrhyNk ;
     schema:datePublished "1884" ;
     schema:volumeNumber 52 .
+
+tdd:fuQNwtNrhyNk-MQPeLypmKF9K a rdf:Statement ;
+    wdt:P1114 "1" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
+    rdf:predicate wdt:P870 ;
+    rdf:subject tdd:fuQNwtNrhyNk .
+
+tdd:fuQNwtNrhyNk-RhEGzv3nHJjJ a rdf:Statement ;
+    bf:Role tdd:9Y8pKvFMJST5 ;
+    rdf:object tdd:26TsCae57TVa ;
+    rdf:predicate dcterms:contributor ;
+    rdf:subject tdd:fuQNwtNrhyNk .
+
+tdd:fuQNwtNrhyNk-dMm53WdrauoY a rdf:Statement ;
+    bf:heldBy tdd:iKoQN6jW4jjj ;
+    wdt:P291 tdd:7VQdaj7JW86d ;
+    rdf:object "Nd8f18948794d4843ad9afa6421128596" ;
+    rdf:predicate wdt:P747 ;
+    rdf:subject tdd:fuQNwtNrhyNk ;
+    schema:datePublished "1884" ;
+    schema:url <https://catalog.b-bc.org/cgi-bin/koha/opac-detail.pl?biblionumber=88118> .
 
 tdd:fuQNwtNrhyNk a rdfs:Resource ;
     rdfs:label "Danse villageoise. air de danse antique" ;

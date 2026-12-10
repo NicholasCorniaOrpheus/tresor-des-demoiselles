@@ -6,34 +6,34 @@
 @prefix tdd: <https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-tdd:iRikf9ADyHgY-DX82m9jGq8Yp a rdf:Statement ;
-    wdt:P1114 "1" ;
-    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
-    rdf:predicate wdt:P870 ;
-    rdf:subject tdd:iRikf9ADyHgY .
-
-tdd:iRikf9ADyHgY-aPfUsaoUiXqZ a rdf:Statement ;
-    rdf:object tdd:NS7S3TJjbHvU ;
-    rdf:predicate dcterms:isPartOf ;
-    rdf:subject tdd:iRikf9ADyHgY ;
-    schema:datePublished "1869-03" .
-
-tdd:iRikf9ADyHgY-brQXGykYwpET a rdf:Statement ;
-    bf:Role tdd:9Y8pKvFMJST5 ;
-    rdf:object tdd:iSimXAKtZnp4 ;
-    rdf:predicate dcterms:contributor ;
-    rdf:subject tdd:iRikf9ADyHgY .
-
-tdd:iRikf9ADyHgY-e8wQfSkvmqnC a rdf:Statement ;
+tdd:iRikf9ADyHgY-9kWr454REFBV a rdf:Statement ;
     bf:heldBy tdd:WYNgoYLdzNNR ;
     wdt:P291 tdd:7VQdaj7JW86d ;
-    rdf:object "N8d98a0d86431434c8f91b8ebf920ec64" ;
+    rdf:object "N76e4ec18382a47928027cd8d4843b254" ;
     rdf:predicate wdt:P747 ;
     rdf:subject tdd:iRikf9ADyHgY ;
     schema:datePublished "1869" ;
     schema:url <https://strutture-provincia.primo.exlibrisgroup.com/permalink/39SBT_INST/116i12g/alma991012401879706186> .
 
-tdd:iRikf9ADyHgY-ignNgXjeJ3GD a rdf:Statement ;
+tdd:iRikf9ADyHgY-WMb6jTuZcHwS a rdf:Statement ;
+    rdf:object tdd:NS7S3TJjbHvU ;
+    rdf:predicate dcterms:isPartOf ;
+    rdf:subject tdd:iRikf9ADyHgY ;
+    schema:datePublished "1869-03" .
+
+tdd:iRikf9ADyHgY-ZvRouHYw3jLf a rdf:Statement ;
+    wdt:P1114 "1" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
+    rdf:predicate wdt:P870 ;
+    rdf:subject tdd:iRikf9ADyHgY .
+
+tdd:iRikf9ADyHgY-eKywT4n7bsm5 a rdf:Statement ;
+    bf:Role tdd:9Y8pKvFMJST5 ;
+    rdf:object tdd:iSimXAKtZnp4 ;
+    rdf:predicate dcterms:contributor ;
+    rdf:subject tdd:iRikf9ADyHgY .
+
+tdd:iRikf9ADyHgY-jvkn7wZ3FzdS a rdf:Statement ;
     bf:Role tdd:PGagqrY8C5Aa ;
     rdf:object tdd:4Z9bCRmwDbS7 ;
     rdf:predicate dcterms:contributor ;

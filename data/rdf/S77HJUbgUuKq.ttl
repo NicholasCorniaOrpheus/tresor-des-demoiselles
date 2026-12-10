@@ -7,49 +7,49 @@
 @prefix wdt: <http://wikidata.org/entity/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-tdd:S77HJUbgUuKq-BTU23cZJ7EJZ a rdf:Statement ;
-    wdt:P1114 "1" ;
-    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/cyw32uWwiuUQ" ;
-    rdf:predicate wdt:P870 ;
-    rdf:subject tdd:S77HJUbgUuKq .
-
-tdd:S77HJUbgUuKq-G9FYdDAzen7j a rdf:Statement ;
-    bf:electronicLocator <https://www.digitale-sammlungen.de/en/view/bsb10359990> ;
-    bf:heldBy tdd:PSaEANSLWUfh ;
-    wdt:P291 tdd:7VQdaj7JW86d ;
-    wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10359990/manifest> ;
-    rdf:object "N63588f4a6e9843079fbfc259c8100c16" ;
-    rdf:predicate wdt:P747 ;
-    rdf:subject tdd:S77HJUbgUuKq ;
-    schema:datePublished "1839-01-01" ;
-    schema:url <https://mdz-nbn-resolving.de/details:bsb10359990> .
-
-tdd:S77HJUbgUuKq-HChDTQWnpNfp a rdf:Statement ;
-    bf:Role tdd:PGagqrY8C5Aa ;
-    rdf:object tdd:XudZsfnJCkRh ;
-    rdf:predicate dcterms:contributor ;
-    rdf:subject tdd:S77HJUbgUuKq .
-
-tdd:S77HJUbgUuKq-Z6sZTbGci5Zm a rdf:Statement ;
+tdd:S77HJUbgUuKq-2tcjqZcYVcsw a rdf:Statement ;
     rdf:object tdd:NS7S3TJjbHvU ;
     rdf:predicate dcterms:isPartOf ;
     rdf:subject tdd:S77HJUbgUuKq ;
     schema:datePublished "1839-01-01" ;
     schema:volumeNumber 7 .
 
-tdd:S77HJUbgUuKq-fKJ9Y9mD9E8F a rdf:Statement ;
-    wdt:P1114 "1" ;
-    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
-    rdf:predicate wdt:P870 ;
+tdd:S77HJUbgUuKq-FxkeGnXXtpHU a rdf:Statement ;
+    bf:Role tdd:PGagqrY8C5Aa ;
+    rdf:object tdd:XudZsfnJCkRh ;
+    rdf:predicate dcterms:contributor ;
     rdf:subject tdd:S77HJUbgUuKq .
 
-tdd:S77HJUbgUuKq-kLKsngDZ49zu a rdf:Statement ;
+tdd:S77HJUbgUuKq-RTr3Namia8gx a rdf:Statement ;
     bf:Role tdd:9Y8pKvFMJST5 ;
     rdf:object tdd:5KtRTRb3rbmX ;
     rdf:predicate dcterms:contributor ;
     rdf:subject tdd:S77HJUbgUuKq .
 
-tdd:S77HJUbgUuKq-mcdkRo4rk6bf a rdf:Statement ;
+tdd:S77HJUbgUuKq-RVEwMWvQf9bN a rdf:Statement ;
+    wdt:P1114 "1" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
+    rdf:predicate wdt:P870 ;
+    rdf:subject tdd:S77HJUbgUuKq .
+
+tdd:S77HJUbgUuKq-SKZntVtyVVTs a rdf:Statement ;
+    wdt:P1114 "1" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/cyw32uWwiuUQ" ;
+    rdf:predicate wdt:P870 ;
+    rdf:subject tdd:S77HJUbgUuKq .
+
+tdd:S77HJUbgUuKq-huaBxBPPfM5c a rdf:Statement ;
+    bf:electronicLocator <https://www.digitale-sammlungen.de/en/view/bsb10359990> ;
+    bf:heldBy tdd:PSaEANSLWUfh ;
+    wdt:P291 tdd:7VQdaj7JW86d ;
+    wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10359990/manifest> ;
+    rdf:object "N83bc4e9549f149bdb69f545dbd33c30f" ;
+    rdf:predicate wdt:P747 ;
+    rdf:subject tdd:S77HJUbgUuKq ;
+    schema:datePublished "1839-01-01" ;
+    schema:url <https://mdz-nbn-resolving.de/details:bsb10359990> .
+
+tdd:S77HJUbgUuKq-iyBeX2KMxUFK a rdf:Statement ;
     wdt:P1114 "1" ;
     rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/oVWVztHMuzF4" ;
     rdf:predicate wdt:P870 ;

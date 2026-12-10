@@ -6,23 +6,23 @@
 @prefix tdd: <https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-tdd:NS7S3TJjbHvU-HjgwfkMVmoEQ a rdf:Statement ;
-    bf:Role tdd:nQTxNAy4WtLK ;
-    rdf:object tdd:VahNSkW7JbTC ;
-    rdf:predicate dcterms:contributor ;
-    rdf:subject tdd:NS7S3TJjbHvU .
+tdd:NS7S3TJjbHvU-AVpR4vDPctp5 a rdf:Statement ;
+    rdf:object tdd:7VQdaj7JW86d ;
+    rdf:predicate wdt:P131 ;
+    rdf:subject tdd:NS7S3TJjbHvU ;
+    schema:address "Boulevard des Italiens, 1" .
 
-tdd:NS7S3TJjbHvU-XgrpkK8Udt8c a rdf:Statement ;
+tdd:NS7S3TJjbHvU-RBjzF2sV2z9c a rdf:Statement ;
     rdf:object tdd:7VQdaj7JW86d ;
     rdf:predicate wdt:P131 ;
     rdf:subject tdd:NS7S3TJjbHvU ;
     schema:address "14, Rue Drouot" .
 
-tdd:NS7S3TJjbHvU-YnvYKGPWcgrz a rdf:Statement ;
-    rdf:object tdd:7VQdaj7JW86d ;
-    rdf:predicate wdt:P131 ;
-    rdf:subject tdd:NS7S3TJjbHvU ;
-    schema:address "Boulevard des Italiens, 1" .
+tdd:NS7S3TJjbHvU-nMSeTuXeH2sf a rdf:Statement ;
+    bf:Role tdd:nQTxNAy4WtLK ;
+    rdf:object tdd:VahNSkW7JbTC ;
+    rdf:predicate dcterms:contributor ;
+    rdf:subject tdd:NS7S3TJjbHvU .
 
 tdd:NS7S3TJjbHvU a rdfs:Resource ;
     rdfs:label "Journal des demoiselles" ;

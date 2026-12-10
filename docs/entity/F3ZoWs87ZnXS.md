@@ -4,10 +4,10 @@
 [JSON :material-code-json:](https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/json/F3ZoWs87ZnXS.json){ .md-button }
 [RDF :material-vector-link:](https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/rdf/F3ZoWs87ZnXS.ttl){ .md-button }
 [CSV :material-table:](https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/csv/F3ZoWs87ZnXS.csv){ .md-button }
-[:material-github: assets folder](https://github.com/NicholasCorniaOrpheus/tresor-des-demoiselles/tree/main/data/tresor-des-demoiselles/assets/BCTN_M941_ZZ){ .md-button }
+[:material-github: assets folder](https://github.com/NicholasCorniaOrpheus/tresor-des-demoiselles/tree/main/data/tresor-des-demoiselles/assets/BCTN_M941_ZZ_01){ .md-button }
 
 
-<img src="https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/BCTN_M941_ZZ/BCTN_M941_0001R.jpg" width="200" height="300" style="float:left; margin-right:20px; border: 1px solid #eee;">
+<img src="https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/BCTN_M941_ZZ_01/BCTN_M941_0001R.jpg" width="200" height="300" style="float:left; margin-right:20px; border: 1px solid #eee;">
 !!! note "metadata"
     - class: Manifestation
     - label: Ancien Noël tiré des chants religieux de la Pologne
@@ -125,8 +125,8 @@
       window.kbGraphConfig = window.kbGraphConfig || {};
       window.kbGraphConfig.assets = {
         base_github_url: "https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/",
-        local_path: "assets/BCTN_M941_ZZ/",
-        images: ["BCTN_M941_0001R.jpg", "BCTN_M941_0001V.jpg", "BCTN_M941_0002R.jpg", "BCTN_M941_0002V.jpg", "BCTN_M941_0003R.jpg", "BCTN_M941_0003V.jpg", "BCTN_M941_0004R.jpg", "BCTN_M941_0004V.jpg", "BCTN_M941_ZZscalacolore.jpg"],
+        local_path: "assets/BCTN_M941_ZZ_01/",
+        images: ["BCTN_M941_0001R.jpg", "BCTN_M941_0001V.jpg", "BCTN_M941_0002R.jpg"],
         iiif: ""
       };
     </script>

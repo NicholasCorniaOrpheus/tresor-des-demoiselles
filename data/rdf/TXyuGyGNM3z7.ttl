@@ -6,28 +6,28 @@
 @prefix tdd: <https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-tdd:TXyuGyGNM3z7-CBEKrHVGrC5F a rdf:Statement ;
+tdd:TXyuGyGNM3z7-MdGDN7SZpebh a rdf:Statement ;
     rdf:object tdd:PfFwbkAMA4Wu ;
     rdf:predicate dcterms:isPartOf ;
     rdf:subject tdd:TXyuGyGNM3z7 ;
     schema:datePublished "1859-01" .
 
-tdd:TXyuGyGNM3z7-F3cz2UUo5pAB a rdf:Statement ;
+tdd:TXyuGyGNM3z7-Nq8FAA78Lufx a rdf:Statement ;
     bf:heldBy tdd:WYNgoYLdzNNR ;
     wdt:P291 tdd:GuSrgxhzDCRB ;
-    rdf:object "Ndebede0bf49846d58baa0bcad865cbc7" ;
+    rdf:object "N47049c495e8148978095c44adc9ede46" ;
     rdf:predicate wdt:P747 ;
     rdf:subject tdd:TXyuGyGNM3z7 ;
     schema:datePublished "1859" ;
     schema:url <https://strutture-provincia.primo.exlibrisgroup.com/permalink/39SBT_INST/116i12g/alma991012446989706186> .
 
-tdd:TXyuGyGNM3z7-NwqpwN3SZtwk a rdf:Statement ;
+tdd:TXyuGyGNM3z7-ZnDWEsBUffPE a rdf:Statement ;
     wdt:P1114 "1" ;
     rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
     rdf:predicate wdt:P870 ;
     rdf:subject tdd:TXyuGyGNM3z7 .
 
-tdd:TXyuGyGNM3z7-V6kBrYY4A9H5 a rdf:Statement ;
+tdd:TXyuGyGNM3z7-gxpKampZ6DpD a rdf:Statement ;
     bf:Role tdd:9Y8pKvFMJST5 ;
     rdf:object tdd:jD5hNbBz25A4 ;
     rdf:predicate dcterms:contributor ;

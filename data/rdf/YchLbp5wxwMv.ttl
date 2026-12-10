@@ -6,21 +6,21 @@
 @prefix tdd: <https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-tdd:YchLbp5wxwMv-BmqSGbQSbRG2 a rdf:Statement ;
+tdd:YchLbp5wxwMv-9QMzwob6btsB a rdf:Statement ;
     bf:heldBy tdd:RYU7rRDeh5zs ;
     wdt:P291 tdd:BxHoLQMESXU2 ;
-    rdf:object "N54652da291264a329587221272951144" ;
+    rdf:object "N45057382b42740e5aad1e360f41d916c" ;
     rdf:predicate wdt:P747 ;
     rdf:subject tdd:YchLbp5wxwMv ;
     schema:url <https://go.wander.be/record/opacap/c:lvd:12977282> .
 
-tdd:YchLbp5wxwMv-XvKW8b5FfV5Q a rdf:Statement ;
+tdd:YchLbp5wxwMv-Ad9XGtzeFv74 a rdf:Statement ;
     bf:Role tdd:FM6DzoKyNv6j ;
     rdf:object tdd:jUohUDQ7mo5u ;
     rdf:predicate dcterms:contributor ;
     rdf:subject tdd:YchLbp5wxwMv .
 
-tdd:YchLbp5wxwMv-dsvMU26gNRmD a rdf:Statement ;
+tdd:YchLbp5wxwMv-LVovs8dDLorr a rdf:Statement ;
     wdt:P1114 "1" ;
     rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
     rdf:predicate wdt:P870 ;

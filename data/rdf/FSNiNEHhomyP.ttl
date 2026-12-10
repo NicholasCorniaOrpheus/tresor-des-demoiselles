@@ -6,28 +6,28 @@
 @prefix tdd: <https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-tdd:FSNiNEHhomyP-6rY9qF7Pum7o a rdf:Statement ;
-    rdf:object tdd:NS7S3TJjbHvU ;
-    rdf:predicate dcterms:isPartOf ;
-    rdf:subject tdd:FSNiNEHhomyP ;
-    schema:datePublished "1868-01" .
-
-tdd:FSNiNEHhomyP-7UB9A88DNhqc a rdf:Statement ;
-    bf:Role tdd:9Y8pKvFMJST5 ;
-    rdf:object tdd:PEzYptShKCkg ;
-    rdf:predicate dcterms:contributor ;
-    rdf:subject tdd:FSNiNEHhomyP .
-
-tdd:FSNiNEHhomyP-Rh3bjRWFzGAP a rdf:Statement ;
+tdd:FSNiNEHhomyP-G7KAeR3K9ond a rdf:Statement ;
     bf:heldBy tdd:WYNgoYLdzNNR ;
     wdt:P291 tdd:7VQdaj7JW86d ;
-    rdf:object "Ndca59b4e76ea4d5ba8b3276c46328349" ;
+    rdf:object "N71976a20096a444ab158c560e6a59703" ;
     rdf:predicate wdt:P747 ;
     rdf:subject tdd:FSNiNEHhomyP ;
     schema:datePublished "1868" ;
     schema:url <https://strutture-provincia.primo.exlibrisgroup.com/permalink/39SBT_INST/116i12g/alma991012396419706186> .
 
-tdd:FSNiNEHhomyP-fQcC7w75KUi6 a rdf:Statement ;
+tdd:FSNiNEHhomyP-X9T4UDKrSfBU a rdf:Statement ;
+    bf:Role tdd:9Y8pKvFMJST5 ;
+    rdf:object tdd:PEzYptShKCkg ;
+    rdf:predicate dcterms:contributor ;
+    rdf:subject tdd:FSNiNEHhomyP .
+
+tdd:FSNiNEHhomyP-chjKFxKXu5gH a rdf:Statement ;
+    rdf:object tdd:NS7S3TJjbHvU ;
+    rdf:predicate dcterms:isPartOf ;
+    rdf:subject tdd:FSNiNEHhomyP ;
+    schema:datePublished "1868-01" .
+
+tdd:FSNiNEHhomyP-k9oSMSYfLPhh a rdf:Statement ;
     wdt:P1114 "1" ;
     rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
     rdf:predicate wdt:P870 ;

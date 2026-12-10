@@ -6,44 +6,44 @@
 @prefix tdd: <https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-tdd:gLFPG899X7sw-Juro64vZRvqe a rdf:Statement ;
-    rdf:object tdd:NS7S3TJjbHvU ;
-    rdf:predicate dcterms:isPartOf ;
-    rdf:subject tdd:gLFPG899X7sw ;
-    schema:datePublished "1868-11" .
-
-tdd:gLFPG899X7sw-Ts7yorH9si4w a rdf:Statement ;
-    bf:heldBy tdd:WYNgoYLdzNNR ;
-    wdt:P291 tdd:7VQdaj7JW86d ;
-    rdf:object "N4cbb9d715f0c4f0682fd52c408482e96" ;
-    rdf:predicate wdt:P747 ;
-    rdf:subject tdd:gLFPG899X7sw ;
-    schema:datePublished "1868" ;
-    schema:url <https://strutture-provincia.primo.exlibrisgroup.com/permalink/39SBT_INST/116i12g/alma991012400889706186> .
-
-tdd:gLFPG899X7sw-UPomSyWSms6X a rdf:Statement ;
-    wdt:P1114 "1" ;
-    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/cyw32uWwiuUQ" ;
-    rdf:predicate wdt:P870 ;
+tdd:gLFPG899X7sw-4dMjZSiMiefT a rdf:Statement ;
+    bf:Role tdd:9Y8pKvFMJST5 ;
+    rdf:object tdd:8XSuzc4cjCmp ;
+    rdf:predicate dcterms:contributor ;
     rdf:subject tdd:gLFPG899X7sw .
 
-tdd:gLFPG899X7sw-W4BgUneCpjmu a rdf:Statement ;
-    wdt:P1114 "1" ;
-    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
-    rdf:predicate wdt:P870 ;
-    rdf:subject tdd:gLFPG899X7sw .
-
-tdd:gLFPG899X7sw-cimcfYWkK8xG a rdf:Statement ;
+tdd:gLFPG899X7sw-FMJyVS6Xqx69 a rdf:Statement ;
     bf:Role tdd:3yS9agtba9rA ;
     rdf:object tdd:4Z9bCRmwDbS7 ;
     rdf:predicate dcterms:contributor ;
     rdf:subject tdd:gLFPG899X7sw .
 
-tdd:gLFPG899X7sw-hMrrZbJrWiVo a rdf:Statement ;
-    bf:Role tdd:9Y8pKvFMJST5 ;
-    rdf:object tdd:8XSuzc4cjCmp ;
-    rdf:predicate dcterms:contributor ;
+tdd:gLFPG899X7sw-J6Juhkeb3C9j a rdf:Statement ;
+    bf:heldBy tdd:WYNgoYLdzNNR ;
+    wdt:P291 tdd:7VQdaj7JW86d ;
+    rdf:object "N303ac728e27a4c5da2910cc13aab19bb" ;
+    rdf:predicate wdt:P747 ;
+    rdf:subject tdd:gLFPG899X7sw ;
+    schema:datePublished "1868" ;
+    schema:url <https://strutture-provincia.primo.exlibrisgroup.com/permalink/39SBT_INST/116i12g/alma991012400889706186> .
+
+tdd:gLFPG899X7sw-NSMF5GbYQvX7 a rdf:Statement ;
+    wdt:P1114 "1" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
+    rdf:predicate wdt:P870 ;
     rdf:subject tdd:gLFPG899X7sw .
+
+tdd:gLFPG899X7sw-eua4NVenwzES a rdf:Statement ;
+    wdt:P1114 "1" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/cyw32uWwiuUQ" ;
+    rdf:predicate wdt:P870 ;
+    rdf:subject tdd:gLFPG899X7sw .
+
+tdd:gLFPG899X7sw-nKNdcfZeW6g6 a rdf:Statement ;
+    rdf:object tdd:NS7S3TJjbHvU ;
+    rdf:predicate dcterms:isPartOf ;
+    rdf:subject tdd:gLFPG899X7sw ;
+    schema:datePublished "1868-11" .
 
 tdd:gLFPG899X7sw a rdfs:Resource ;
     rdfs:label "Le soir. Mélodie" ;

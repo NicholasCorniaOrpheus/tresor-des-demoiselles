@@ -3,7 +3,7 @@ class: Manifestation
 label:
 aliases:
 description:
-local_asset_path: ./assets/BCTN_M941_ZZ
+local_asset_path: ./assets/BCTN_M941_ZZ_01
 instance_of:
   - "[[notated music]]"
 has_part:
@@ -32,5 +32,5 @@ about:
 language: "[[French]]"
 based_on:
 form_of_creative_work: "[[religious chant]]"
-image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/BCTN_M941_ZZ/BCTN_M941_0001R.jpg
+image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/BCTN_M941_ZZ_01/BCTN_M941_0001R.jpg
 ---

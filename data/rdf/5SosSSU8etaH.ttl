@@ -6,38 +6,38 @@
 @prefix tdd: <https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-tdd:5SosSSU8etaH-76on9kg3KrTU a rdf:Statement ;
-    rdf:object tdd:NS7S3TJjbHvU ;
-    rdf:predicate dcterms:isPartOf ;
-    rdf:subject tdd:5SosSSU8etaH ;
-    schema:datePublished "1867-09" .
-
-tdd:5SosSSU8etaH-7TSZ2fWtg67V a rdf:Statement ;
-    wdt:P1114 "1" ;
-    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
-    rdf:predicate wdt:P870 ;
-    rdf:subject tdd:5SosSSU8etaH .
-
-tdd:5SosSSU8etaH-BHdshpbRjc4z a rdf:Statement ;
+tdd:5SosSSU8etaH-AgDHaW49rN5Y a rdf:Statement ;
     bf:Role tdd:9Y8pKvFMJST5 ;
     rdf:object tdd:PEzYptShKCkg ;
     rdf:predicate dcterms:contributor ;
     rdf:subject tdd:5SosSSU8etaH .
 
-tdd:5SosSSU8etaH-M5qUx2iApqot a rdf:Statement ;
+tdd:5SosSSU8etaH-EEX6TKYbEGGr a rdf:Statement ;
+    wdt:P1114 "1" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
+    rdf:predicate wdt:P870 ;
+    rdf:subject tdd:5SosSSU8etaH .
+
+tdd:5SosSSU8etaH-RqLTnHEBg8mR a rdf:Statement ;
     bf:heldBy tdd:WYNgoYLdzNNR ;
     wdt:P291 tdd:7VQdaj7JW86d ;
-    rdf:object "Nf1be14fce08a4385b5a830b7284272d2" ;
+    rdf:object "Nf45526baa2874797bfe87ea4a0917e82" ;
     rdf:predicate wdt:P747 ;
     rdf:subject tdd:5SosSSU8etaH ;
     schema:datePublished "1867" ;
     schema:url <https://strutture-provincia.primo.exlibrisgroup.com/permalink/39SBT_INST/116i12g/alma991012395759706186> .
 
-tdd:5SosSSU8etaH-dSMUBi4hwJ2U a rdf:Statement ;
+tdd:5SosSSU8etaH-dANWQT6uEK2o a rdf:Statement ;
     bf:Role tdd:FM6DzoKyNv6j ;
     rdf:object tdd:jJR8QbUjykJp ;
     rdf:predicate dcterms:contributor ;
     rdf:subject tdd:5SosSSU8etaH .
+
+tdd:5SosSSU8etaH-oAHNRR5vES2i a rdf:Statement ;
+    rdf:object tdd:NS7S3TJjbHvU ;
+    rdf:predicate dcterms:isPartOf ;
+    rdf:subject tdd:5SosSSU8etaH ;
+    schema:datePublished "1867-09" .
 
 tdd:5SosSSU8etaH a rdfs:Resource ;
     rdfs:label "Edeghem. Polka" ;

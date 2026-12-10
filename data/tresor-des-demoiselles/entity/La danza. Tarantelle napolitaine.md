@@ -3,7 +3,7 @@ class: Manifestation
 label:
 aliases:
 description: Dediée à M.me Denise
-local_asset_path:
+local_asset_path: ./assets/BCTN_M941_ZZ_02
 instance_of:
   - "[[notated music]]"
 has_part:
@@ -31,5 +31,5 @@ language:
 based_on:
 form_of_creative_work:
   - "[[tarantella]]"
-image:
+image: https://raw.githubusercontent.com/NicholasCorniaOrpheus/tresor-des-demoiselles/main/data/tresor-des-demoiselles/assets/BCTN_M941_ZZ_02/BCTN_M941_0002V.jpg
 ---

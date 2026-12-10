@@ -6,32 +6,32 @@
 @prefix tdd: <https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-tdd:7JdM4F3DJVwj-BP37YciftU4K a rdf:Statement ;
-    wdt:P1114 "1" ;
-    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
-    rdf:predicate wdt:P870 ;
-    rdf:subject tdd:7JdM4F3DJVwj .
-
-tdd:7JdM4F3DJVwj-F6oZhsKzDSkt a rdf:Statement ;
+tdd:7JdM4F3DJVwj-2NTnNYKY9KUP a rdf:Statement ;
     bf:Role tdd:9Y8pKvFMJST5 ;
     rdf:object tdd:FiYhQVAhpR5M ;
     rdf:predicate dcterms:contributor ;
     rdf:subject tdd:7JdM4F3DJVwj .
 
-tdd:7JdM4F3DJVwj-bCq6DHzaUARq a rdf:Statement ;
-    bf:heldBy tdd:nvkQnSyBbvsT ;
-    wdt:P291 tdd:BxHoLQMESXU2 ;
-    rdf:object "N1eb331f18aeb4bae9585dc5e5b3e8df2" ;
-    rdf:predicate wdt:P747 ;
-    rdf:subject tdd:7JdM4F3DJVwj ;
-    schema:datePublished "1853-01-01" ;
-    schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22186> .
-
-tdd:7JdM4F3DJVwj-j4yVhr4q4Z8K a rdf:Statement ;
+tdd:7JdM4F3DJVwj-3dRKCwsWUDXv a rdf:Statement ;
     rdf:object tdd:VWaxuELqVfKN ;
     rdf:predicate dcterms:isPartOf ;
     rdf:subject tdd:7JdM4F3DJVwj ;
     schema:datePublished "1853-01-01" .
+
+tdd:7JdM4F3DJVwj-PazvEzknw2NS a rdf:Statement ;
+    wdt:P1114 "1" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
+    rdf:predicate wdt:P870 ;
+    rdf:subject tdd:7JdM4F3DJVwj .
+
+tdd:7JdM4F3DJVwj-hrGsHpE9crh9 a rdf:Statement ;
+    bf:heldBy tdd:nvkQnSyBbvsT ;
+    wdt:P291 tdd:BxHoLQMESXU2 ;
+    rdf:object "N6db3c6a5b5a5492b847c4aa997764baf" ;
+    rdf:predicate wdt:P747 ;
+    rdf:subject tdd:7JdM4F3DJVwj ;
+    schema:datePublished "1853-01-01" ;
+    schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22186> .
 
 tdd:7JdM4F3DJVwj a rdfs:Resource ;
     rdfs:label "La Pervenche" ;

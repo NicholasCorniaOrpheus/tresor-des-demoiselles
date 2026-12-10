@@ -6,7 +6,7 @@
 @prefix tdd: <https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-tdd:6QaTc4bLvoLT-VNdA93wjBFWx a rdf:Statement ;
+tdd:6QaTc4bLvoLT-D6gPuRi7rWU9 a rdf:Statement ;
     bf:Role tdd:Tk5wRTQJ7aUs ;
     rdf:object tdd:FqAmKhQrbf5Q ;
     rdf:predicate dcterms:contributor ;

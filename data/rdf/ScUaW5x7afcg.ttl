@@ -7,71 +7,71 @@
 @prefix wdt: <http://wikidata.org/entity/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-tdd:ScUaW5x7afcg-8jMgpsTnenWT a rdf:Statement ;
-    bf:heldBy tdd:MzUK38XpCjqB ;
-    wdt:P291 tdd:7VQdaj7JW86d ;
-    rdf:object "N05ce8cb013874422b6770ba666893eb7" ;
+tdd:ScUaW5x7afcg-2CqipUcTVjaZ a rdf:Statement ;
+    bf:Note "dedicated to the Trésor des demoiselles' subscribers." ;
+    bf:heldBy tdd:RYU7rRDeh5zs ;
+    wdt:P291 tdd:BxHoLQMESXU2 ;
+    rdf:object "N7a2e1dcba03e429b9005dea28b492399" ;
     rdf:predicate wdt:P747 ;
     rdf:subject tdd:ScUaW5x7afcg ;
-    schema:datePublished "1861-01-01" ;
-    schema:url <http://ark.bnf.fr/ark:/12148/cb42940871v> .
+    schema:datePublished "1853-01-01" ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:14436621> .
 
-tdd:ScUaW5x7afcg-FymxCiRjYZ8a a rdf:Statement ;
-    bf:Role tdd:9Y8pKvFMJST5 ;
-    rdf:object tdd:o9wrXKJXFPNx ;
+tdd:ScUaW5x7afcg-2qArqgCL8ngm a rdf:Statement ;
+    wdt:P1114 "1" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
+    rdf:predicate wdt:P870 ;
+    rdf:subject tdd:ScUaW5x7afcg .
+
+tdd:ScUaW5x7afcg-6uisqFbDwxWM a rdf:Statement ;
+    bf:Role tdd:PGagqrY8C5Aa ;
+    rdf:object tdd:CXpPMVRq6JaP ;
     rdf:predicate dcterms:contributor ;
     rdf:subject tdd:ScUaW5x7afcg .
 
-tdd:ScUaW5x7afcg-GKjvqTYw3fwJ a rdf:Statement ;
+tdd:ScUaW5x7afcg-7BDqGW29ZQFG a rdf:Statement ;
     rdf:object tdd:HuT8aF2rGmzB ;
     rdf:predicate dcterms:isPartOf ;
     rdf:subject tdd:ScUaW5x7afcg ;
     schema:datePublished "1852-01-01" ;
     schema:volumeNumber 9 .
 
-tdd:ScUaW5x7afcg-JpsttwRJ9hEe a rdf:Statement ;
-    bf:Note "aux Abonnés du Trésor des Demoiselles." ;
-    bf:heldBy tdd:nvkQnSyBbvsT ;
-    wdt:P291 tdd:BxHoLQMESXU2 ;
-    rdf:object "Nbd745c8dad024fd6bc6d2462721af76b" ;
+tdd:ScUaW5x7afcg-8jobC36PwJqd a rdf:Statement ;
+    bf:heldBy tdd:MzUK38XpCjqB ;
+    wdt:P291 tdd:7VQdaj7JW86d ;
+    rdf:object "Nfa001d7456ba4dea8d7c77d4329694f9" ;
     rdf:predicate wdt:P747 ;
     rdf:subject tdd:ScUaW5x7afcg ;
-    schema:datePublished "1853-04-01" ;
-    schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22186> .
+    schema:datePublished "1861-01-01" ;
+    schema:url <http://ark.bnf.fr/ark:/12148/cb42940871v> .
 
-tdd:ScUaW5x7afcg-Psw2rm7opUP5 a rdf:Statement ;
-    wdt:P1114 "1" ;
-    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/cyw32uWwiuUQ" ;
-    rdf:predicate wdt:P870 ;
-    rdf:subject tdd:ScUaW5x7afcg .
-
-tdd:ScUaW5x7afcg-RUzm3i5948i3 a rdf:Statement ;
-    bf:Note "dedicated to the Trésor des demoiselles' subscribers." ;
-    bf:heldBy tdd:RYU7rRDeh5zs ;
-    wdt:P291 tdd:BxHoLQMESXU2 ;
-    rdf:object "N20fd4a48253f4b429cd35d1244d7a92d" ;
-    rdf:predicate wdt:P747 ;
-    rdf:subject tdd:ScUaW5x7afcg ;
-    schema:datePublished "1853-01-01" ;
-    schema:url <https://anet.be/record/opacdkvc/c:lvd:14436621> .
-
-tdd:ScUaW5x7afcg-WfVXB9qmAeZV a rdf:Statement ;
+tdd:ScUaW5x7afcg-FYbAAPUExm55 a rdf:Statement ;
     rdf:object tdd:VWaxuELqVfKN ;
     rdf:predicate dcterms:isPartOf ;
     rdf:subject tdd:ScUaW5x7afcg ;
     schema:datePublished "1853-04-01" .
 
-tdd:ScUaW5x7afcg-bS7paD8Zc6YS a rdf:Statement ;
-    bf:Role tdd:PGagqrY8C5Aa ;
-    rdf:object tdd:CXpPMVRq6JaP ;
+tdd:ScUaW5x7afcg-PR2AZ2hTR7rr a rdf:Statement ;
+    bf:Role tdd:9Y8pKvFMJST5 ;
+    rdf:object tdd:o9wrXKJXFPNx ;
     rdf:predicate dcterms:contributor ;
     rdf:subject tdd:ScUaW5x7afcg .
 
-tdd:ScUaW5x7afcg-hE5KWEVCqWuc a rdf:Statement ;
+tdd:ScUaW5x7afcg-UaTQKFU7dCMc a rdf:Statement ;
     wdt:P1114 "1" ;
-    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/cyw32uWwiuUQ" ;
     rdf:predicate wdt:P870 ;
     rdf:subject tdd:ScUaW5x7afcg .
+
+tdd:ScUaW5x7afcg-fyW2VEEF3i4K a rdf:Statement ;
+    bf:Note "aux Abonnés du Trésor des Demoiselles." ;
+    bf:heldBy tdd:nvkQnSyBbvsT ;
+    wdt:P291 tdd:BxHoLQMESXU2 ;
+    rdf:object "Ncd9be7e9a9754ab58926866f2cf09264" ;
+    rdf:predicate wdt:P747 ;
+    rdf:subject tdd:ScUaW5x7afcg ;
+    schema:datePublished "1853-04-01" ;
+    schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22186> .
 
 tdd:ScUaW5x7afcg a rdfs:Resource ;
     rdfs:label "En écoutant avec son coeur" ;

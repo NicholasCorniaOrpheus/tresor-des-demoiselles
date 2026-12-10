@@ -7,48 +7,48 @@
 @prefix wdt: <http://wikidata.org/entity/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-tdd:aWnWbABcJM3J-7rwvWeXLBTpm a rdf:Statement ;
-    bf:Role tdd:Mgp8YUwRv3Jz ;
-    rdf:object tdd:4Z9bCRmwDbS7 ;
+tdd:aWnWbABcJM3J-6n4SEF4P4e7u a rdf:Statement ;
+    bf:electronicLocator <https://gallica.bnf.fr/ark:/12148/bpt6k1281624n> ;
+    bf:heldBy tdd:MzUK38XpCjqB ;
+    wdt:P291 tdd:7VQdaj7JW86d ;
+    wdt:P6108 <https://gallica.bnf.fr/ark:/12148/bpt6k1281624n> ;
+    rdf:object "N0b3422c3566f43d8a19058297f928ed4" ;
+    rdf:predicate wdt:P747 ;
+    rdf:subject tdd:aWnWbABcJM3J ;
+    schema:datePublished "1878" ;
+    schema:url <https://catalogue.bnf.fr/ark:/12148/cb43140041g> .
+
+tdd:aWnWbABcJM3J-PDzeWmarRefb a rdf:Statement ;
+    bf:Role tdd:9Y8pKvFMJST5 ;
+    rdf:object tdd:VKzHPzJxYHNi ;
     rdf:predicate dcterms:contributor ;
     rdf:subject tdd:aWnWbABcJM3J .
 
-tdd:aWnWbABcJM3J-GkUJ5WQQ4RpC a rdf:Statement ;
+tdd:aWnWbABcJM3J-WZaepz5UMnWz a rdf:Statement ;
+    bf:heldBy tdd:iKoQN6jW4jjj ;
+    wdt:P291 tdd:7VQdaj7JW86d ;
+    rdf:object "N10f63a5dc17541f0a3cb40c7d49e498a" ;
+    rdf:predicate wdt:P747 ;
+    rdf:subject tdd:aWnWbABcJM3J ;
+    schema:datePublished "1874" ;
+    schema:url <https://catalog.b-bc.org/cgi-bin/koha/opac-detail.pl?biblionumber=70336> .
+
+tdd:aWnWbABcJM3J-mJTM2JpSxdCy a rdf:Statement ;
     rdf:object tdd:NS7S3TJjbHvU ;
     rdf:predicate dcterms:isPartOf ;
     rdf:subject tdd:aWnWbABcJM3J ;
     schema:datePublished "1874" ;
     schema:volumeNumber 42 .
 
-tdd:aWnWbABcJM3J-RTwfpDo4AndW a rdf:Statement ;
-    bf:heldBy tdd:iKoQN6jW4jjj ;
-    wdt:P291 tdd:7VQdaj7JW86d ;
-    rdf:object "Nccf56b3fe7a24f1b89820f63fc4a8e96" ;
-    rdf:predicate wdt:P747 ;
-    rdf:subject tdd:aWnWbABcJM3J ;
-    schema:datePublished "1874" ;
-    schema:url <https://catalog.b-bc.org/cgi-bin/koha/opac-detail.pl?biblionumber=70336> .
-
-tdd:aWnWbABcJM3J-YL95RhhVZbpS a rdf:Statement ;
-    bf:electronicLocator <https://gallica.bnf.fr/ark:/12148/bpt6k1281624n> ;
-    bf:heldBy tdd:MzUK38XpCjqB ;
-    wdt:P291 tdd:7VQdaj7JW86d ;
-    wdt:P6108 <https://gallica.bnf.fr/ark:/12148/bpt6k1281624n> ;
-    rdf:object "N1aac198cb4b5412e87673be5ad0c249d" ;
-    rdf:predicate wdt:P747 ;
-    rdf:subject tdd:aWnWbABcJM3J ;
-    schema:datePublished "1878" ;
-    schema:url <https://catalogue.bnf.fr/ark:/12148/cb43140041g> .
-
-tdd:aWnWbABcJM3J-c5sQe6AfAYDp a rdf:Statement ;
+tdd:aWnWbABcJM3J-mwFgzKZtJf6s a rdf:Statement ;
     wdt:P1114 "1" ;
     rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
     rdf:predicate wdt:P870 ;
     rdf:subject tdd:aWnWbABcJM3J .
 
-tdd:aWnWbABcJM3J-nDsUV37qzeFu a rdf:Statement ;
-    bf:Role tdd:9Y8pKvFMJST5 ;
-    rdf:object tdd:VKzHPzJxYHNi ;
+tdd:aWnWbABcJM3J-nft8D3TMJ423 a rdf:Statement ;
+    bf:Role tdd:Mgp8YUwRv3Jz ;
+    rdf:object tdd:4Z9bCRmwDbS7 ;
     rdf:predicate dcterms:contributor ;
     rdf:subject tdd:aWnWbABcJM3J .
 

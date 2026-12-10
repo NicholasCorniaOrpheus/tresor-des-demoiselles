@@ -7,19 +7,19 @@
 @prefix wdt: <http://wikidata.org/entity/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-tdd:gDmz3Fec5GTc-UTCeQrGTiwhK a rdf:Statement ;
+tdd:gDmz3Fec5GTc-79FCxBgwdbGN a rdf:Statement ;
     rdf:object tdd:HuT8aF2rGmzB ;
     rdf:predicate dcterms:isPartOf ;
     rdf:subject tdd:gDmz3Fec5GTc ;
     schema:datePublished "1886-01-01" ;
     schema:volumeNumber 42 .
 
-tdd:gDmz3Fec5GTc-gPnxGGYYhKLH a rdf:Statement ;
+tdd:gDmz3Fec5GTc-V7ySrW8SfmwE a rdf:Statement ;
     bf:electronicLocator <https://gallica.bnf.fr/ark:/12148/bpt6k9996748> ;
     bf:heldBy tdd:MzUK38XpCjqB ;
     wdt:P291 tdd:7VQdaj7JW86d ;
     wdt:P6108 <https://gallica.bnf.fr/iiif/ark:/12148/bpt6k9996748/manifest.json> ;
-    rdf:object "N7d49c2b56b794363a194501dfa21d2c9" ;
+    rdf:object "N8ab477e8a496434381a89e179329735d" ;
     rdf:predicate wdt:P747 ;
     rdf:subject tdd:gDmz3Fec5GTc ;
     schema:datePublished "1886-01-01" ;

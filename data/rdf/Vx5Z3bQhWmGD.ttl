@@ -6,42 +6,42 @@
 @prefix tdd: <https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-tdd:Vx5Z3bQhWmGD-ESY9sjBk8MTG a rdf:Statement ;
-    wdt:P1114 "1" ;
-    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/cyw32uWwiuUQ" ;
-    rdf:predicate wdt:P870 ;
+tdd:Vx5Z3bQhWmGD-ArKFVkqcF525 a rdf:Statement ;
+    bf:Role tdd:PGagqrY8C5Aa ;
+    rdf:object tdd:4Z9bCRmwDbS7 ;
+    rdf:predicate dcterms:contributor ;
     rdf:subject tdd:Vx5Z3bQhWmGD .
 
-tdd:Vx5Z3bQhWmGD-EdZC8osnLb7r a rdf:Statement ;
-    bf:heldBy tdd:WYNgoYLdzNNR ;
-    wdt:P291 tdd:7VQdaj7JW86d ;
-    rdf:object "N05c15aa9643247b18566aba545e15b10" ;
-    rdf:predicate wdt:P747 ;
-    rdf:subject tdd:Vx5Z3bQhWmGD ;
-    schema:datePublished "1869" ;
-    schema:url <https://strutture-provincia.primo.exlibrisgroup.com/permalink/39SBT_INST/116i12g/alma991012401289706186> .
-
-tdd:Vx5Z3bQhWmGD-HunuL5h2g3zk a rdf:Statement ;
+tdd:Vx5Z3bQhWmGD-EJK3FmywWU8W a rdf:Statement ;
     wdt:P1114 "1" ;
     rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
     rdf:predicate wdt:P870 ;
     rdf:subject tdd:Vx5Z3bQhWmGD .
 
-tdd:Vx5Z3bQhWmGD-Vrbiy2e7TTdS a rdf:Statement ;
-    bf:Role tdd:9Y8pKvFMJST5 ;
-    rdf:object tdd:ndscpsPeLQkH ;
-    rdf:predicate dcterms:contributor ;
+tdd:Vx5Z3bQhWmGD-EYqF4PgjiaaU a rdf:Statement ;
+    bf:heldBy tdd:WYNgoYLdzNNR ;
+    wdt:P291 tdd:7VQdaj7JW86d ;
+    rdf:object "N9aa2c02d11bc44d9936f7b645f781c13" ;
+    rdf:predicate wdt:P747 ;
+    rdf:subject tdd:Vx5Z3bQhWmGD ;
+    schema:datePublished "1869" ;
+    schema:url <https://strutture-provincia.primo.exlibrisgroup.com/permalink/39SBT_INST/116i12g/alma991012401289706186> .
+
+tdd:Vx5Z3bQhWmGD-fTiZth52RrYq a rdf:Statement ;
+    wdt:P1114 "1" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/cyw32uWwiuUQ" ;
+    rdf:predicate wdt:P870 ;
     rdf:subject tdd:Vx5Z3bQhWmGD .
 
-tdd:Vx5Z3bQhWmGD-dJq4ezS96ajK a rdf:Statement ;
+tdd:Vx5Z3bQhWmGD-hkkARYfoQgxM a rdf:Statement ;
     rdf:object tdd:NS7S3TJjbHvU ;
     rdf:predicate dcterms:isPartOf ;
     rdf:subject tdd:Vx5Z3bQhWmGD ;
     schema:datePublished "1869-01" .
 
-tdd:Vx5Z3bQhWmGD-n5ig3XwKDUBp a rdf:Statement ;
-    bf:Role tdd:PGagqrY8C5Aa ;
-    rdf:object tdd:4Z9bCRmwDbS7 ;
+tdd:Vx5Z3bQhWmGD-mgbQqGf2u4uw a rdf:Statement ;
+    bf:Role tdd:9Y8pKvFMJST5 ;
+    rdf:object tdd:ndscpsPeLQkH ;
     rdf:predicate dcterms:contributor ;
     rdf:subject tdd:Vx5Z3bQhWmGD .
 

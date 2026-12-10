@@ -7,43 +7,43 @@
 @prefix wdt: <http://wikidata.org/entity/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-tdd:KWMc2MyB5896-3AmXGtGxgoFP a rdf:Statement ;
-    wdt:P1114 "1" ;
-    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
-    rdf:predicate wdt:P870 ;
-    rdf:subject tdd:KWMc2MyB5896 .
-
-tdd:KWMc2MyB5896-CbbVE6d93Grd a rdf:Statement ;
-    wdt:P1114 "1" ;
-    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/cyw32uWwiuUQ" ;
-    rdf:predicate wdt:P870 ;
-    rdf:subject tdd:KWMc2MyB5896 .
-
-tdd:KWMc2MyB5896-LwQzGArLdVbf a rdf:Statement ;
-    bf:Role tdd:9Y8pKvFMJST5 ;
-    rdf:object tdd:3At93rnWJp3u ;
-    rdf:predicate dcterms:contributor ;
-    rdf:subject tdd:KWMc2MyB5896 .
-
-tdd:KWMc2MyB5896-UzZbBetaroxQ a rdf:Statement ;
+tdd:KWMc2MyB5896-3TEV5AWAasnW a rdf:Statement ;
     rdf:object tdd:VWaxuELqVfKN ;
     rdf:predicate dcterms:isPartOf ;
     rdf:subject tdd:KWMc2MyB5896 ;
     schema:volumeNumber 2 .
 
-tdd:KWMc2MyB5896-mAxPqzvEGN6m a rdf:Statement ;
+tdd:KWMc2MyB5896-3scPSa3JC4Lj a rdf:Statement ;
+    wdt:P1114 "1" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/cyw32uWwiuUQ" ;
+    rdf:predicate wdt:P870 ;
+    rdf:subject tdd:KWMc2MyB5896 .
+
+tdd:KWMc2MyB5896-Dmo5MFb3m86D a rdf:Statement ;
     bf:Role tdd:3At93rnWJp3u ;
     rdf:object tdd:PGagqrY8C5Aa ;
     rdf:predicate dcterms:contributor ;
     rdf:subject tdd:KWMc2MyB5896 .
 
-tdd:KWMc2MyB5896-mM2brmntY6Ys a rdf:Statement ;
+tdd:KWMc2MyB5896-LJTASoEnXL7s a rdf:Statement ;
     bf:heldBy tdd:RYU7rRDeh5zs ;
     wdt:P291 tdd:BxHoLQMESXU2 ;
-    rdf:object "Ne10285af98804494975b9add5e1259a6" ;
+    rdf:object "Nbf889231a3194a30985bc7b732250c94" ;
     rdf:predicate wdt:P747 ;
     rdf:subject tdd:KWMc2MyB5896 ;
     schema:url <https://anet.be/record/opacap/c:lvd:13279473> .
+
+tdd:KWMc2MyB5896-XHsBhvRxHqW6 a rdf:Statement ;
+    bf:Role tdd:9Y8pKvFMJST5 ;
+    rdf:object tdd:3At93rnWJp3u ;
+    rdf:predicate dcterms:contributor ;
+    rdf:subject tdd:KWMc2MyB5896 .
+
+tdd:KWMc2MyB5896-aNWYhbVW2xwT a rdf:Statement ;
+    wdt:P1114 "1" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
+    rdf:predicate wdt:P870 ;
+    rdf:subject tdd:KWMc2MyB5896 .
 
 tdd:KWMc2MyB5896 a rdfs:Resource ;
     rdfs:label "La brune Thérèse" ;

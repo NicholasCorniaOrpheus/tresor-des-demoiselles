@@ -7,32 +7,32 @@
 @prefix tdd: <https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/> .
 @prefix wdt: <http://wikidata.org/entity/> .
 
-tdd:FgGSNR8FMujM-TpoFK6DSbkwM a rdf:Statement ;
-    wdt:P1114 "1" ;
-    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/Un5sANwGQqnd" ;
-    rdf:predicate wdt:P870 ;
+tdd:FgGSNR8FMujM-LDgmrVghqhC6 a rdf:Statement ;
+    bf:Role tdd:cZsa9QkDZfZY ;
+    rdf:object tdd:YEJrXGtRWrUF ;
+    rdf:predicate dcterms:contributor ;
     rdf:subject tdd:FgGSNR8FMujM .
 
-tdd:FgGSNR8FMujM-cCYnxKXxPDrv a rdf:Statement ;
-    bf:Note "Edition belge." ;
-    bf:heldBy tdd:RYU7rRDeh5zs ;
-    wdt:P291 tdd:BxHoLQMESXU2 ;
-    rdf:object "N0bf9466bfad44ecab678490cff513640" ;
-    rdf:predicate wdt:P747 ;
-    rdf:subject tdd:FgGSNR8FMujM ;
-    schema:url <https://go.wander.be/record/opacap/c:lvd:15416833> .
-
-tdd:FgGSNR8FMujM-jurB6QTuZ4cd a rdf:Statement ;
+tdd:FgGSNR8FMujM-MdWaobErUGkz a rdf:Statement ;
     wdt:P1114 "1" ;
     rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/HVUSjYYisyE8" ;
     rdf:predicate wdt:P870 ;
     rdf:subject tdd:FgGSNR8FMujM .
 
-tdd:FgGSNR8FMujM-n5xJVSbBUhiN a rdf:Statement ;
-    bf:Role tdd:cZsa9QkDZfZY ;
-    rdf:object tdd:YEJrXGtRWrUF ;
-    rdf:predicate dcterms:contributor ;
+tdd:FgGSNR8FMujM-Ro5yWpALFyYa a rdf:Statement ;
+    wdt:P1114 "1" ;
+    rdf:object "https://nicholascorniaorpheus.github.io/tresor-des-demoiselles/entity/Un5sANwGQqnd" ;
+    rdf:predicate wdt:P870 ;
     rdf:subject tdd:FgGSNR8FMujM .
+
+tdd:FgGSNR8FMujM-YRDDtxEcrPYT a rdf:Statement ;
+    bf:Note "Edition belge." ;
+    bf:heldBy tdd:RYU7rRDeh5zs ;
+    wdt:P291 tdd:BxHoLQMESXU2 ;
+    rdf:object "N24befa19af8e45e0b3563887a38740b6" ;
+    rdf:predicate wdt:P747 ;
+    rdf:subject tdd:FgGSNR8FMujM ;
+    schema:url <https://go.wander.be/record/opacap/c:lvd:15416833> .
 
 tdd:FgGSNR8FMujM a rdfs:Resource ;
     rdfs:label "Le pré aux clercs. Ouverture arrangée pour le piano avec acct. de violon" ;
